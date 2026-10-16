@@ -50,7 +50,7 @@ authors:
     affiliation: "City University of Science and Information Technology (CUSIT), Peshawar, Pakistan"
 preferred-citation:
   type: article
-  title: "Detecting quantum transpiler faults that corrupt layout metadata, global phase or reproducibility while the compiled output stays correct"
+  title: "Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"
   authors:
     - family-names: Nasir
       given-names: Furqan

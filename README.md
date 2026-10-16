@@ -1,6 +1,6 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
-Reproducibility package for **"Detecting quantum transpiler faults that corrupt layout metadata, global phase or reproducibility while the compiled output stays correct"**
+Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
 (Nasir, Shah, Alam; prepared for submission to *Scientific Reports*; this is release v1.2.1). This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
