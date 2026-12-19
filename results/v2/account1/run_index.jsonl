@@ -1,0 +1,25 @@
+{"step": "make_env", "env": "q2.0.0", "pkgs": ["qiskit==2.0.0"], "rc": 0, "ok": true, "secs": 2.1, "utc": "2026-12-18T14:35:22+00:00"}
+{"step": "campaign", "env": "q2.0.0", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1408.7, "out": "campaign/qiskit-2.0.0", "utc": "2026-12-18T14:58:51+00:00"}
+{"step": "trace16201", "env": "q2.0.0", "args": [], "extra_env": {}, "rc": 0, "secs": 17.7, "out": "trace16201/qiskit-2.0.0", "utc": "2026-12-18T14:59:08+00:00"}
+{"step": "make_env", "env": "q2.0.1", "pkgs": ["qiskit==2.0.1"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T14:59:09+00:00"}
+{"step": "campaign", "env": "q2.0.1", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1405.1, "out": "campaign/qiskit-2.0.1", "utc": "2026-12-18T15:22:34+00:00"}
+{"step": "trace16201", "env": "q2.0.1", "args": [], "extra_env": {}, "rc": 0, "secs": 18.7, "out": "trace16201/qiskit-2.0.1", "utc": "2026-12-18T15:22:53+00:00"}
+{"step": "make_env", "env": "q2.4.0", "pkgs": ["qiskit==2.4.0"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T15:22:53+00:00"}
+{"step": "campaign", "env": "q2.4.0", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1219.8, "out": "campaign/qiskit-2.4.0", "utc": "2026-12-18T15:43:13+00:00"}
+{"step": "trace16201", "env": "q2.4.0", "args": [], "extra_env": {}, "rc": 0, "secs": 16.8, "out": "trace16201/qiskit-2.4.0", "utc": "2026-12-18T15:43:30+00:00"}
+{"step": "make_env", "env": "q2.4.1", "pkgs": ["qiskit==2.4.1"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T15:43:30+00:00"}
+{"step": "campaign", "env": "q2.4.1", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1215.5, "out": "campaign/qiskit-2.4.1", "utc": "2026-12-18T16:03:46+00:00"}
+{"step": "trace16201", "env": "q2.4.1", "args": [], "extra_env": {}, "rc": 0, "secs": 16.3, "out": "trace16201/qiskit-2.4.1", "utc": "2026-12-18T16:04:02+00:00"}
+{"step": "make_env", "env": "q2.4.2", "pkgs": ["qiskit==2.4.2"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T16:04:03+00:00"}
+{"step": "campaign", "env": "q2.4.2", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1213.5, "out": "campaign/qiskit-2.4.2", "utc": "2026-12-18T16:24:16+00:00"}
+{"step": "trace16201", "env": "q2.4.2", "args": [], "extra_env": {}, "rc": 0, "secs": 16.4, "out": "trace16201/qiskit-2.4.2", "utc": "2026-12-18T16:24:33+00:00"}
+{"step": "make_env", "env": "q2.5.0", "pkgs": ["qiskit==2.5.0"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T16:24:33+00:00"}
+{"step": "campaign", "env": "q2.5.0", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1202.8, "out": "campaign/qiskit-2.5.0", "utc": "2026-12-18T16:44:36+00:00"}
+{"step": "trace16201", "env": "q2.5.0", "args": [], "extra_env": {}, "rc": 0, "secs": 17.0, "out": "trace16201/qiskit-2.5.0", "utc": "2026-12-18T16:44:53+00:00"}
+{"step": "make_env", "env": "q2.5.1", "pkgs": ["qiskit==2.5.1"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T16:44:54+00:00"}
+{"step": "campaign", "env": "q2.5.1", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1214.3, "out": "campaign/qiskit-2.5.1", "utc": "2026-12-18T17:05:08+00:00"}
+{"step": "trace16201", "env": "q2.5.1", "args": [], "extra_env": {}, "rc": 0, "secs": 17.9, "out": "trace16201/qiskit-2.5.1", "utc": "2026-12-18T17:05:26+00:00"}
+{"step": "make_env", "env": "q2.5.2", "pkgs": ["qiskit==2.5.2"], "rc": 0, "ok": true, "secs": 0.5, "utc": "2026-12-18T17:05:27+00:00"}
+{"step": "campaign", "env": "q2.5.2", "args": ["--widths", "3", "4", "5", "6", "8", "--seeds", "0", "1", "2", "3", "--opts", "0", "1", "2", "3", "--topos", "line", "ring", "grid", "--budget-s", "3000"], "extra_env": {}, "rc": 0, "secs": 1208.6, "out": "campaign/qiskit-2.5.2", "utc": "2026-12-18T17:25:35+00:00"}
+{"step": "trace16201", "env": "q2.5.2", "args": [], "extra_env": {}, "rc": 0, "secs": 16.8, "out": "trace16201/qiskit-2.5.2", "utc": "2026-12-18T17:25:52+00:00"}
+{"step": "probe", "env": "q2.5.2", "args": ["--trials", "5000", "--max-n", "11"], "extra_env": {}, "rc": 0, "secs": 428.2, "out": "probe", "utc": "2026-12-18T17:33:00+00:00"}

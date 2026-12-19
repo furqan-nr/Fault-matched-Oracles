@@ -1,0 +1,258 @@
+{
+ "account": 3,
+ "utc_end": "2026-12-19T01:55:20+00:00",
+ "hours": 11.32,
+ "files": {
+  "campaign/qiskit-2.2.3/campaign.jsonl": 2160,
+  "campaign/qiskit-2.3.0/campaign.jsonl": 2160,
+  "campaign/qiskit-2.3.1/campaign.jsonl": 2160,
+  "campaign/qiskit-2.6.0/campaign.jsonl": 2160,
+  "campaign/qiskit-2.6.1/campaign.jsonl": 2160,
+  "campaign/qiskit-2.6.2/campaign.jsonl": 2160,
+  "campaign/qiskit-2.6.3/campaign.jsonl": 2160,
+  "determinism/qiskit-2.2.3/det_run_hs0_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs0_rdef_rep0.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs0_rdef_rep1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs0_rdef_rep2.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs0_rdef_rep3.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs0_rdef_rep4.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs1_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs1_rdef.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs2_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs2_rdef.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs3_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs3_rdef.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs4_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs4_rdef.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs5_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs6_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs7_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs8_r1.jsonl": 240,
+  "determinism/qiskit-2.2.3/det_run_hs9_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_rdef_rep0.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_rdef_rep1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_rdef_rep2.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_rdef_rep3.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs0_rdef_rep4.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs1_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs1_rdef.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs2_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs2_rdef.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs3_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs3_rdef.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs4_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs4_rdef.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs5_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs6_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs7_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs8_r1.jsonl": 240,
+  "determinism/qiskit-2.6.3/det_run_hs9_r1.jsonl": 240,
+  "run_index.jsonl": 83,
+  "scaling/scaling.jsonl": 171,
+  "source14730/bug/det_run_hs0.jsonl": 240,
+  "source14730/bug/det_run_hs1.jsonl": 240,
+  "source14730/bug/det_run_hs2.jsonl": 240,
+  "source14730/bug/det_run_hs3.jsonl": 240,
+  "source14730/bug/det_run_hs4.jsonl": 240,
+  "source14730/bug/det_run_hs5.jsonl": 240,
+  "source14730/bug/det_run_hs6.jsonl": 240,
+  "source14730/bug/det_run_hs7.jsonl": 240,
+  "source14730/bug/det_run_hs8.jsonl": 240,
+  "source14730/bug/det_run_hs9.jsonl": 240,
+  "source14730/fix/det_run_hs0.jsonl": 240,
+  "source14730/fix/det_run_hs1.jsonl": 240,
+  "source14730/fix/det_run_hs2.jsonl": 240,
+  "source14730/fix/det_run_hs3.jsonl": 240,
+  "source14730/fix/det_run_hs4.jsonl": 240,
+  "source14730/fix/det_run_hs5.jsonl": 240,
+  "source14730/fix/det_run_hs6.jsonl": 240,
+  "source14730/fix/det_run_hs7.jsonl": 240,
+  "source14730/fix/det_run_hs8.jsonl": 240,
+  "source14730/fix/det_run_hs9.jsonl": 240,
+  "trace16201/qiskit-2.2.3/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.3.0/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.3.1/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.6.0/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.6.1/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.6.2/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.6.3/trace16201.jsonl": 320
+ },
+ "campaign": {
+  "qiskit-2.2.3": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 2124,
+    "flag": 36
+   }
+  },
+  "qiskit-2.3.0": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1957,
+    "flag": 203
+   }
+  },
+  "qiskit-2.3.1": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1958,
+    "flag": 202
+   }
+  },
+  "qiskit-2.6.0": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1966,
+    "flag": 194
+   }
+  },
+  "qiskit-2.6.1": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1968,
+    "flag": 192
+   }
+  },
+  "qiskit-2.6.2": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1950,
+    "flag": 210
+   }
+  },
+  "qiskit-2.6.3": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 1966,
+    "flag": 194
+   }
+  }
+ }
+}

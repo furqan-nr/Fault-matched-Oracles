@@ -1,0 +1,50 @@
+{
+ "env": {
+  "qiskit": "2.6.3",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "nproc": 4,
+  "pythonhashseed": null,
+  "rayon": null,
+  "mqt.qcec": "3.12.0"
+ },
+ "base_configs": 1728,
+ "resumed": 0,
+ "written_configs": 1728,
+ "skipped_budget": 0,
+ "mutations": [
+  "clean",
+  "M01_phase_offset",
+  "M02_phase_sign",
+  "M03_phase_pi",
+  "M04_local_rz",
+  "M05_x_flip",
+  "M06_swap_final_layout",
+  "M07_swap_initial_layout",
+  "M08_drop_layout",
+  "M09_wire_swap",
+  "M10_benign_disjoint_reorder",
+  "M11_benign_commute_diag",
+  "M12_ancilla_dirty",
+  "M13_reseed_variant"
+ ],
+ "truth": {
+  "clean": "none",
+  "M01_phase_offset": "phase",
+  "M02_phase_sign": "phase",
+  "M03_phase_pi": "phase",
+  "M04_local_rz": "semantic",
+  "M05_x_flip": "semantic",
+  "M06_swap_final_layout": "layout",
+  "M07_swap_initial_layout": "layout",
+  "M08_drop_layout": "metadata_missing",
+  "M09_wire_swap": "semantic",
+  "M10_benign_disjoint_reorder": "none",
+  "M11_benign_commute_diag": "none",
+  "M12_ancilla_dirty": "semantic_ancilla",
+  "M13_reseed_variant": "repeatability"
+ },
+ "wall_s": 1312.3042855262756
+}

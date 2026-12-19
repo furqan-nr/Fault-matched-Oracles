@@ -1,0 +1,239 @@
+{
+ "account": 2,
+ "utc_end": "2026-12-18T18:18:23+00:00",
+ "hours": 3.7,
+ "files": {
+  "campaign/qiskit-2.0.2/campaign.jsonl": 2160,
+  "campaign/qiskit-2.0.3/campaign.jsonl": 2160,
+  "campaign/qiskit-2.1.0/campaign.jsonl": 2160,
+  "campaign/qiskit-2.1.1/campaign.jsonl": 2160,
+  "campaign/qiskit-2.1.2/campaign.jsonl": 2160,
+  "campaign/qiskit-2.2.0/campaign.jsonl": 2160,
+  "campaign/qiskit-2.2.1/campaign.jsonl": 2160,
+  "campaign/qiskit-2.2.2/campaign.jsonl": 2160,
+  "mutations/mutations.jsonl": 24192,
+  "run_index.jsonl": 26,
+  "trace16201/qiskit-2.0.2/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.0.3/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.1.0/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.1.1/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.1.2/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.2.0/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.2.1/trace16201.jsonl": 320,
+  "trace16201/qiskit-2.2.2/trace16201.jsonl": 320
+ },
+ "campaign": {
+  "qiskit-2.0.2": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2133,
+    "error": 27
+   },
+   "C05p": {
+    "pass": 2133,
+    "null": 27
+   },
+   "C06": {
+    "pass": 2133,
+    "flag": 27
+   },
+   "det_raw": {
+    "pass": 2160
+   }
+  },
+  "qiskit-2.0.3": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2133,
+    "error": 27
+   },
+   "C05p": {
+    "pass": 2133,
+    "null": 27
+   },
+   "C06": {
+    "pass": 2133,
+    "flag": 27
+   },
+   "det_raw": {
+    "pass": 2160
+   }
+  },
+  "qiskit-2.1.0": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2134,
+    "error": 26
+   },
+   "C05p": {
+    "pass": 2134,
+    "null": 26
+   },
+   "C06": {
+    "pass": 2134,
+    "flag": 26
+   },
+   "det_raw": {
+    "pass": 2148,
+    "flag": 12
+   }
+  },
+  "qiskit-2.1.1": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2134,
+    "error": 26
+   },
+   "C05p": {
+    "pass": 2134,
+    "null": 26
+   },
+   "C06": {
+    "pass": 2134,
+    "flag": 26
+   },
+   "det_raw": {
+    "pass": 2148,
+    "flag": 12
+   }
+  },
+  "qiskit-2.1.2": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2134,
+    "error": 26
+   },
+   "C05p": {
+    "pass": 2134,
+    "null": 26
+   },
+   "C06": {
+    "pass": 2134,
+    "flag": 26
+   },
+   "det_raw": {
+    "pass": 2160
+   }
+  },
+  "qiskit-2.2.0": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 2101,
+    "flag": 59
+   }
+  },
+  "qiskit-2.2.1": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 2136,
+    "flag": 24
+   }
+  },
+  "qiskit-2.2.2": {
+   "status": {
+    "ok": 2160
+   },
+   "C01": {
+    "pass": 2160
+   },
+   "C03": {
+    "pass": 2154,
+    "nonscalar": 6
+   },
+   "C05": {
+    "pass": 2160
+   },
+   "C05p": {
+    "pass": 2160
+   },
+   "C06": {
+    "pass": 2160
+   },
+   "det_raw": {
+    "pass": 2130,
+    "flag": 30
+   }
+  }
+ }
+}

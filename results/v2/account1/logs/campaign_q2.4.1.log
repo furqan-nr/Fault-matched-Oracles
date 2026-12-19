@@ -1,0 +1,2 @@
+
+### 2026-12-18T15:43:30+00:00 $ /usr/bin/python3 -s /kaggle/working/fmo_code/fmo2.py campaign --out "/kaggle/working/account1_results/campaign/qiskit-2.4.1" --widths 3 4 5 6 8 --seeds 0 1 2 3 --opts 0 1 2 3 --topos line ring grid --budget-s 3000

@@ -1,0 +1,19 @@
+
+### 2026-12-18T17:16:01+00:00 $ uv pip install --python /usr/bin/python3 --target /tmp/fmo_envs/q2.6.3-qcec "qiskit==2.6.3" "mqt.qcec"
+warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+Using CPython 3.13.18 interpreter at: /usr/bin/python3
+Resolved 10 packages in 233ms
+Downloading mqt-core (2.0MiB)
+ Downloaded mqt-core
+Prepared 3 packages in 95ms
+Installed 10 packages in 69ms
+ + dill==0.4.1
+ + mqt-core==3.12.0
+ + mqt-qcec==3.12.0
+ + nanobind-backend==1.0.0
+ + numpy==2.5.5
+ + qiskit==2.6.3
+ + rustworkx==0.18.1
+ + scipy==1.18.1
+ + stevedore==5.10.0
+ + typing-extensions==4.16.0

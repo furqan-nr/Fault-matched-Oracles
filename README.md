@@ -1,12 +1,12 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam; prepared for submission to *Scientific Reports*; this is release v1.2.1). This repository holds the oracle implementations, every
+(Nasir, Shah, Alam). This is release v2.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100) (release v1.2.1, this version). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** release v2.0: DOI assigned by Zenodo on release. Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -67,6 +67,30 @@ only).
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Release 2.0 additions
+
+- `kaggle/` - three self-contained notebooks (`Account1_Paper1B_v2.ipynb`, `Account2_...`, `Account3_...`)
+  and the shared harness `fmo2.py` they embed; `make_notebooks.py` regenerates them. Each runs on a free
+  Kaggle CPU session (Internet on, no dataset) and writes one `accountN_results.zip`.
+- `results/v2/account1-3/` - the executed outputs of those notebooks: one JSONL row per compilation,
+  `machine.json` (CPU, memory, Python, configuration), `envs/*.txt` (exact packages per isolated Qiskit
+  environment), `run_index.jsonl` (every step with return code and duration), `logs/`, and the exact
+  `fmo2.py` used. Contents:
+  - `campaign/qiskit-X/` - 2160 clean compilations per release for all 23 Qiskit 2.x releases
+    (2.0.0-2.6.3), each checked by operator equivalence, phase-sensitive equality, Frobenius and
+    relative-unitary phase, a layout-aware state-vector check with ancillas, clauses K0-K2, three
+    fingerprints and an in-process repeat;
+  - `trace16201/` - input-relative phase of the archived #16201 trigger on every release;
+  - `account1/probe/` - sampled-mode counterexamples, angle-boundary tests, Frobenius vs relative-unitary;
+  - `account2/mutations/mutations.jsonl.gz` - 14 change classes x 15 checks on Qiskit 2.6.3, including
+    MQT QCEC 3.12 in default and partial-equivalence configurations;
+  - `account3/determinism/`, `account3/scaling/`, `account3/source14730/` - repeatability across hash seeds
+    and threads, cost and memory versus width, and PR #14730 rebuilt from source.
+- `analysis/v2/` - `an_campaign.py` (per-release summary of the campaign), `det_detail.py` with its outputs
+  for 2.0.0 and 2.6.3 (in-process repeatability, three calls per configuration),
+  `repro_inprocess_nondeterminism.py` (minimal reproducer, Qiskit issue #17859) and
+  `trace_first_divergent_pass.py` (locates the first pass that differs between two identical calls).
 
 ## Reproduce the headline results
 

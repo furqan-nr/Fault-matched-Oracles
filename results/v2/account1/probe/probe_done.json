@@ -1,0 +1,54 @@
+{
+ "env": {
+  "qiskit": "2.5.2",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "nproc": 4,
+  "pythonhashseed": null,
+  "rayon": null,
+  "mqt.qcec": null
+ },
+ "counterexample_summary": {
+  "13": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 5000,
+   "ce2_missed": 5000,
+   "analytic_miss_prob_4_random_probes": 0.9995118081496914
+  },
+  "14": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 4999,
+   "ce2_missed": 4999,
+   "analytic_miss_prob_4_random_probes": 0.9997558817258323
+  },
+  "16": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 4999,
+   "ce2_missed": 4999,
+   "analytic_miss_prob_4_random_probes": 0.9999389662407197
+  },
+  "18": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 5000,
+   "ce2_missed": 5000,
+   "analytic_miss_prob_4_random_probes": 0.9999847412982488
+  },
+  "20": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 5000,
+   "ce2_missed": 5000,
+   "analytic_miss_prob_4_random_probes": 0.9999961853081913
+  },
+  "22": {
+   "trials": 5000,
+   "ce1_misclassified_as_global_phase": 5000,
+   "ce2_missed": 5000,
+   "analytic_miss_prob_4_random_probes": 0.9999990463260247
+  }
+ },
+ "boundary_rows": 44,
+ "boundary_mismatches": 0,
+ "frob_rel_max_abs_diff": 6.705747068735946e-14
+}

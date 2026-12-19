@@ -1,0 +1,18 @@
+
+### 2026-12-18T22:50:20+00:00 $ uv pip install --python /usr/bin/python3 --target /tmp/fmo_envs/src14730-fix "qiskit @ git+https://github.com/Qiskit/qiskit.git@d33ef5335e05523e35a29530dbc389c52c8e7bc7"
+warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+Using CPython 3.13.18 interpreter at: /usr/bin/python3
+   Updating https://github.com/Qiskit/qiskit.git (d33ef5335e05523e35a29530dbc389c52c8e7bc7)
+    Updated https://github.com/Qiskit/qiskit.git (d33ef5335e05523e35a29530dbc389c52c8e7bc7)
+Resolved 7 packages in 3.91s
+   Building qiskit @ git+https://github.com/Qiskit/qiskit.git@d33ef5335e05523e35a29530dbc389c52c8e7bc7
+      Built qiskit @ git+https://github.com/Qiskit/qiskit.git@d33ef5335e05523e35a29530dbc389c52c8e7bc7
+Prepared 1 package in 12m 03s
+Installed 7 packages in 126ms
+ + dill==0.4.1
+ + numpy==2.5.5
+ + qiskit==2.2.0 (from git+https://github.com/Qiskit/qiskit.git@d33ef5335e05523e35a29530dbc389c52c8e7bc7)
+ + rustworkx==0.18.1
+ + scipy==1.18.1
+ + stevedore==5.10.0
+ + typing-extensions==4.16.0

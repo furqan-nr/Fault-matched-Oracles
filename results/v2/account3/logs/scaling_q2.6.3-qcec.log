@@ -1,0 +1,194 @@
+
+### 2026-12-18T17:16:01+00:00 $ /usr/bin/python3 -s /kaggle/working/fmo_code/fmo2.py scaling --out "/kaggle/working/account3_results/scaling" --widths 2 3 4 5 6 7 8 9 10 12 14 16 18 20 22 26 30 40 --max-exact 12 --max-sv 22 --max-qcec 40
+K_checks 2 ghz ok 0.01859449999996876
+fp_comm 2 ghz ok 0.06803800000021454
+operator_equiv 2 ghz ok 0.9932820000000397
+phase_frobenius 2 ghz ok 1.0770829999997567
+sv_layout_check 2 ghz ok 3.0139670000002283
+qcec_verify 2 ghz ok 8.666611999999851
+K_checks 3 ghz ok 0.021069500000026053
+fp_comm 3 ghz ok 0.08124750000004788
+operator_equiv 3 ghz ok 1.1846590000001989
+phase_frobenius 3 ghz ok 1.264520999999963
+sv_layout_check 3 ghz ok 3.2079130000002287
+qcec_verify 3 ghz ok 6.005326000000366
+K_checks 4 ghz ok 0.022700500000194523
+fp_comm 4 ghz ok 0.09452250000019369
+operator_equiv 4 ghz ok 1.6398010000000518
+phase_frobenius 4 ghz ok 1.8817769999999179
+sv_layout_check 4 ghz ok 3.5582800000000248
+qcec_verify 4 ghz ok 5.734561999999777
+K_checks 5 ghz ok 0.025045499999931664
+fp_comm 5 ghz ok 0.1030249999998123
+operator_equiv 5 ghz ok 3.6741080000002313
+phase_frobenius 5 ghz ok 3.9560080000002884
+sv_layout_check 5 ghz ok 4.154589000000097
+qcec_verify 5 ghz ok 6.104677999999808
+K_checks 6 ghz ok 0.027925000000150746
+fp_comm 6 ghz ok 0.11308300000001381
+operator_equiv 6 ghz ok 13.51025299999975
+phase_frobenius 6 ghz ok 16.235580000000027
+sv_layout_check 6 ghz ok 4.522888000000336
+qcec_verify 6 ghz ok 5.928030999999834
+K_checks 7 ghz ok 0.02864850000006136
+fp_comm 7 ghz ok 0.12896899999970124
+operator_equiv 7 ghz ok 77.13288799999995
+phase_frobenius 7 ghz ok 87.23822599999976
+sv_layout_check 7 ghz ok 5.063156000000291
+qcec_verify 7 ghz ok 6.258546999999837
+K_checks 8 ghz ok 0.030368000000002837
+fp_comm 8 ghz ok 0.13469450000025418
+operator_equiv 8 ghz ok 425.7553510000003
+phase_frobenius 8 ghz ok 447.99163600000026
+sv_layout_check 8 ghz ok 5.775513000001453
+qcec_verify 8 ghz ok 6.2747220000005655
+K_checks 9 ghz ok 0.03445849999916817
+fp_comm 9 ghz ok 0.15393199999902407
+operator_equiv 9 ghz ok 2751.322388
+phase_frobenius 9 ghz ok 2834.6971075
+sv_layout_check 9 ghz ok 6.849342000000647
+qcec_verify 9 ghz ok 6.468434500002118
+K_checks 10 ghz ok 0.03464150000098698
+fp_comm 10 ghz ok 0.1554484999992667
+operator_equiv 10 ghz ok 18374.932247499997
+phase_frobenius 10 ghz ok 18762.5528055
+sv_layout_check 10 ghz ok 8.578551499994092
+qcec_verify 10 ghz ok 7.20516099998747
+K_checks 12 ghz ok 0.03855149999765217
+fp_comm 12 ghz ok 0.17884800001866097
+sv_layout_check 12 ghz ok 16.733116500006417
+qcec_verify 12 ghz ok 6.80665400001601
+K_checks 14 ghz ok 0.04202099999872644
+fp_comm 14 ghz ok 0.20035350000568997
+sv_layout_check 14 ghz ok 60.51762650000114
+qcec_verify 14 ghz ok 6.602059000002214
+K_checks 16 ghz ok 0.0456475000021328
+fp_comm 16 ghz ok 0.2185485000012477
+sv_layout_check 16 ghz ok 294.98109249999516
+qcec_verify 16 ghz ok 6.774311000000921
+K_checks 18 ghz ok 0.05017050000333256
+fp_comm 18 ghz ok 0.2371464999981754
+sv_layout_check 18 ghz ok 1752.2329949999998
+qcec_verify 18 ghz ok 6.597202999998331
+K_checks 20 ghz ok 0.05332899999643814
+fp_comm 20 ghz ok 0.2511100000077704
+sv_layout_check 20 ghz ok 9392.512810499995
+qcec_verify 20 ghz ok 7.628363000009131
+K_checks 22 ghz ok 0.05732450000550671
+fp_comm 22 ghz ok 0.27012049999086685
+qcec_verify 22 ghz ok 7.63231100000894
+K_checks 26 ghz ok 0.06982799999377676
+fp_comm 26 ghz ok 0.337944500003573
+qcec_verify 26 ghz ok 11.969861499991907
+K_checks 30 ghz ok 0.07353850000413331
+fp_comm 30 ghz ok 0.3656495000115001
+qcec_verify 30 ghz ok 12.323949000005996
+K_checks 40 ghz ok 0.09487549998254963
+fp_comm 40 ghz ok 0.4885729999841715
+qcec_verify 40 ghz ok 12.629194499993446
+K_checks 2 qft ok 0.022375000000351974
+fp_comm 2 qft ok 0.12093750000019554
+operator_equiv 2 qft ok 1.7454910000083146
+phase_frobenius 2 qft ok 1.9464439999978822
+sv_layout_check 2 qft ok 5.24032900000293
+qcec_verify 2 qft ok 7.4002780000057555
+K_checks 3 qft ok 0.025345999986825518
+fp_comm 3 qft ok 0.2086165000036999
+operator_equiv 3 qft ok 3.152833000001465
+phase_frobenius 3 qft ok 3.424386999995477
+sv_layout_check 3 qft ok 8.1489979999958
+qcec_verify 3 qft ok 7.113505000006626
+K_checks 4 qft ok 0.026474999998526982
+fp_comm 4 qft ok 0.36767650000513186
+operator_equiv 4 qft ok 7.687992000001032
+phase_frobenius 4 qft ok 7.917690999988736
+sv_layout_check 4 qft ok 16.022305999996433
+qcec_verify 4 qft ok 18.001215999987608
+K_checks 5 qft ok 0.031503000016641636
+fp_comm 5 qft ok 0.6814499999876489
+operator_equiv 5 qft ok 30.599093000006405
+phase_frobenius 5 qft ok 28.55950399998619
+sv_layout_check 5 qft ok 23.217910999989044
+qcec_verify 5 qft ok 24.953224999990198
+K_checks 6 qft ok 0.0313864999981206
+fp_comm 6 qft ok 0.9565390000005891
+operator_equiv 6 qft ok 132.2983610000108
+phase_frobenius 6 qft ok 130.22268700001405
+sv_layout_check 6 qft ok 34.66030000001297
+qcec_verify 6 qft ok 33.45729199998004
+K_checks 7 qft ok 0.03778399999987414
+fp_comm 7 qft ok 1.3896630000118648
+operator_equiv 7 qft ok 845.9556429999964
+phase_frobenius 7 qft ok 809.8865139999987
+sv_layout_check 7 qft ok 51.4806430000192
+qcec_verify 7 qft ok 54.435860000012326
+K_checks 8 qft ok 0.04008850001469
+fp_comm 8 qft ok 1.9856674999942925
+operator_equiv 8 qft ok 4736.403633999998
+phase_frobenius 8 qft ok 4785.072972999984
+sv_layout_check 8 qft ok 84.11829499999612
+qcec_verify 8 qft ok 90.31776800000557
+K_checks 9 qft ok 0.039848000014330864
+fp_comm 9 qft ok 2.815643499985754
+operator_equiv 9 qft ok 29803.17805050001
+phase_frobenius 9 qft ok 29613.406658000004
+sv_layout_check 9 qft ok 123.42607799999428
+qcec_verify 9 qft ok 134.33612500000436
+K_checks 10 qft ok 0.04252650001035363
+fp_comm 10 qft ok 3.198931500008939
+operator_equiv 10 qft ok 141489.281578
+phase_frobenius 10 qft ok 142372.231098
+sv_layout_check 10 qft ok 174.5420605000163
+qcec_verify 10 qft ok 166.87124700001732
+K_checks 12 qft ok 0.05152550005504963
+fp_comm 12 qft ok 4.69563299998299
+sv_layout_check 12 qft ok 575.9031830000367
+qcec_verify 12 qft ok 283.7078890000271
+K_checks 14 qft ok 0.05769699998836586
+fp_comm 14 qft ok 6.697847999987516
+sv_layout_check 14 qft ok 2744.8058039999523
+qcec_verify 14 qft ok 569.9852764999491
+K_checks 16 qft ok 0.06409800005258148
+fp_comm 16 qft ok 8.560625000029631
+sv_layout_check 16 qft ok 17639.759049499957
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+qcec_verify 16 qft ok 4221.715506500004
+K_checks 18 qft ok 0.06423850004466658
+fp_comm 18 qft ok 11.861745499913923
+sv_layout_check 18 qft ok 158159.8622895
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+qcec_verify 18 qft ok 14155.798428000026
+K_checks 20 qft ok 0.07550300006187172
+fp_comm 20 qft ok 14.740020999965964
+sv_layout_check 20 qft ok 1009269.0697584999
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+qcec_verify 20 qft ok 52240.89015999994
+K_checks 22 qft ok 0.08110800013128028
+fp_comm 22 qft ok 19.928286000094886
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+The ZX checker suggests that the circuits are not equivalent, but the simulation checker suggests that they are probably equivalent. Thus, no conclusion can be drawn.
+qcec_verify 22 qft ok 206183.30099399987
+K_checks 26 qft ok 0.09281049983655976
+fp_comm 26 qft ok 26.227600499851178
+qcec_verify 26 qft ok 1707892.644412
+K_checks 30 qft ok 0.09298099985244335
+fp_comm 30 qft ok 34.324413999911485
+### TIMEOUT
+qcec_verify 30 qft ok 7370745.0940525
+K_checks 40 qft ok 0.13893349932914134
+fp_comm 40 qft ok 100.00403099911637

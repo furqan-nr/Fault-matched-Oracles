@@ -245,3 +245,26 @@ python scripts/make_figures.py        # -> figures/fig1_channels.{png,pdf}, figu
 ```
 
 Both figures are drawn by code from stored result files, with no pasted images: Figure 1 reads `results/consequence_demo.json` (and stops with an error if its closed-form phase-estimation distribution disagrees with the probabilities stored there), and Figure 2 reads `results/cost_scaling_eval.json`. The PNG is 300 dpi and the PDF is vector. Sans-serif lettering uses Arial if installed and otherwise Liberation Sans or DejaVu Sans, so pixels can differ slightly between machines while content and layout are the same.
+
+## 10. Release 2.0 experiments (Kaggle notebooks, or any Linux machine with Python 3.11+)
+
+    # On Kaggle: import kaggle/AccountN_Paper1B_v2.ipynb, Internet ON, CPU, "Save & Run All".
+    # Locally, the same harness runs per release in an isolated package directory:
+    uv pip install --target envs/q2.6.3 qiskit==2.6.3 mqt.qcec
+    PYTHONPATH=envs/q2.6.3 python -s kaggle/fmo2.py campaign --out out/campaign-2.6.3
+    PYTHONPATH=envs/q2.6.3 python -s kaggle/fmo2.py mutations --out out/mutations --qcec \
+        --widths 3 4 5 6 --seeds 0 1 2 3
+    PYTHONPATH=envs/q2.6.3 python -s kaggle/fmo2.py probe --out out/probe
+    PYTHONHASHSEED=0 PYTHONPATH=envs/q2.6.3 python -s kaggle/fmo2.py determinism --out out/det --run-id hs0
+    PYTHONPATH=envs/q2.6.3 python -s kaggle/fmo2.py scaling --out out/scaling --widths 2 4 8 12 16 20
+
+    # Summaries and the repeatability reproducer
+    python analysis/v2/an_campaign.py            # run from results/v2/.. after adjusting the glob
+    PYTHONPATH=envs/q2.6.3 python -s analysis/v2/det_detail.py 2.6.3
+    PYTHONPATH=envs/q2.6.3 python -s analysis/v2/repro_inprocess_nondeterminism.py   # prints 2 on 2.4.0-2.6.3
+    PYTHONPATH=envs/q2.6.3 python -s analysis/v2/trace_first_divergent_pass.py       # first divergence: VF2Layout
+
+Expected outputs are the files under `results/v2/`. Timings depend on the machine; `machine.json` records
+the one used (4-core Intel Xeon 2.2 GHz, Python 3.13). PR #14730 needs a Rust toolchain to build from source;
+see the last cell of the Account 3 notebook.
+

@@ -1,0 +1,18 @@
+{
+ "env": {
+  "qiskit": "2.2.0",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "nproc": 4,
+  "pythonhashseed": null,
+  "rayon": null,
+  "mqt.qcec": null
+ },
+ "grid": 2160,
+ "resumed": 0,
+ "written": 2160,
+ "skipped_budget": 0,
+ "wall_s": 1346.8404786586761
+}

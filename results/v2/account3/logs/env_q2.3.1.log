@@ -1,0 +1,16 @@
+
+### 2026-12-18T15:19:25+00:00 $ uv pip install --python /usr/bin/python3 --target /tmp/fmo_envs/q2.3.1 "qiskit==2.3.1"
+warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+Using CPython 3.13.18 interpreter at: /usr/bin/python3
+Resolved 7 packages in 172ms
+Downloading qiskit (8.4MiB)
+ Downloaded qiskit
+Prepared 1 package in 207ms
+Installed 7 packages in 45ms
+ + dill==0.4.1
+ + numpy==2.5.5
+ + qiskit==2.3.1
+ + rustworkx==0.18.1
+ + scipy==1.18.1
+ + stevedore==5.10.0
+ + typing-extensions==4.16.0
