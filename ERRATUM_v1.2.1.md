@@ -1,6 +1,6 @@
 # Erratum for release v1.2.1 (DOI 10.5281/zenodo.23279100)
 
-Release 2.0 corrects the following statements in the v1.2.1 documentation and results. Each item
+Release 1.3.0 corrects the following statements in the v1.2.1 documentation and results. Each item
 points to the evidence in this repository.
 
 1. **Contract checker clause K2.** In Qiskit 2.x, `TranspileLayout.final_index_layout()` is computed

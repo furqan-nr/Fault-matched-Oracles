@@ -246,7 +246,7 @@ python scripts/make_figures.py        # -> figures/fig1_channels.{png,pdf}, figu
 
 Both figures are drawn by code from stored result files, with no pasted images: Figure 1 reads `results/consequence_demo.json` (and stops with an error if its closed-form phase-estimation distribution disagrees with the probabilities stored there), and Figure 2 reads `results/cost_scaling_eval.json`. The PNG is 300 dpi and the PDF is vector. Sans-serif lettering uses Arial if installed and otherwise Liberation Sans or DejaVu Sans, so pixels can differ slightly between machines while content and layout are the same.
 
-## 10. Release 2.0 experiments (Kaggle notebooks, or any Linux machine with Python 3.11+)
+## 10. Release 1.3.0 experiments (Kaggle notebooks, or any Linux machine with Python 3.11+)
 
     # On Kaggle: import kaggle/AccountN_Paper1B_v2.ipynb, Internet ON, CPU, "Save & Run All".
     # Locally, the same harness runs per release in an isolated package directory:

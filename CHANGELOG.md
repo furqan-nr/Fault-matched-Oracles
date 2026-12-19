@@ -1,4 +1,4 @@
-# Release 2.0 (to be tagged)
+# Release 1.3.0 (2026-12-19, DOI 10.5281/zenodo.25418668)
 
 Added
 - `kaggle/`: three self-contained Kaggle notebooks (Account 1-3) and the shared harness `fmo2.py`.

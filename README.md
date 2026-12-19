@@ -1,12 +1,12 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam). This is release v2.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+(Nasir, Shah, Alam). This is release v1.3.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** release v2.0: DOI assigned by Zenodo on release. Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668) (release v1.3.0, this version). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -68,7 +68,7 @@ only).
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
 
-## Release 2.0 additions
+## Release 1.3.0 additions
 
 - `kaggle/` - three self-contained notebooks (`Account1_Paper1B_v2.ipynb`, `Account2_...`, `Account3_...`)
   and the shared harness `fmo2.py` they embed; `make_notebooks.py` regenerates them. Each runs on a free
