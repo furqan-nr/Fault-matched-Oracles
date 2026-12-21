@@ -1,0 +1,1262 @@
+[
+{
+"seed": 0,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 0,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 0,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 0,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 0,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 0,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 0,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 1,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 1,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 1,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 1,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 1,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 1,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 1,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 2,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 2,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 2,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 2,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 2,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 2,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 2,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 3,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 3,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 3,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 3,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 3,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 3,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 3,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 4,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 4,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 4,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 4,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 4,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 4,
+"err": "Z with 5 controls",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 4,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 5,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 5,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 5,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 5,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 5,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 5,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 5,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 6,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 6,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 6,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 6,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 6,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 6,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 6,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 7,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 7,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 7,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 7,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 7,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 7,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 7,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 8,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 8,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 8,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 8,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 8,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 8,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 8,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 9,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 9,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 9,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 9,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 9,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 9,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 9,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 10,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 10,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 10,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 10,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 10,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 10,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 10,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 11,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 11,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 11,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 11,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 11,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 11,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 11,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 12,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 12,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 12,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 12,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 12,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 12,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 12,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 13,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 13,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 13,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 13,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 13,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 13,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 13,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 14,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 14,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 14,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 14,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 14,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 14,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 14,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 15,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 15,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 15,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 15,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 15,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 15,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 15,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 16,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 16,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 16,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 16,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 16,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 16,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 16,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 17,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 17,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 17,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 17,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 17,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 17,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 17,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 18,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 18,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 18,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 18,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 18,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 18,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 18,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 19,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 19,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 19,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 19,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 19,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 19,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 19,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 20,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 20,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 20,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 20,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 20,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 20,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 20,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 21,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 21,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 21,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 21,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 21,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 21,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 21,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 22,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 22,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 22,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 22,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 22,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 22,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 22,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 23,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 23,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 23,
+"err": "RZ(0.01) on one qubit",
+"released": "reject",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 23,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 23,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 23,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 23,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 24,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 24,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 24,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 24,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 24,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 24,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 24,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 25,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 25,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 25,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 25,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 25,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 25,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 25,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 26,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 26,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 26,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 26,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 26,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 26,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 26,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 27,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 27,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 27,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 27,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 27,
+"err": "CCZ on three qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 27,
+"err": "Z with 5 controls",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 27,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 28,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 28,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 28,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 28,
+"err": "CZ on two qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 28,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 28,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 28,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 29,
+"err": "none",
+"released": "accept",
+"probe": "accept"
+},
+{
+"seed": 29,
+"err": "global phase 0.3",
+"released": "reject",
+"probe": "phase"
+},
+{
+"seed": 29,
+"err": "RZ(0.01) on one qubit",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 29,
+"err": "CZ on two qubits",
+"released": "n/a",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 29,
+"err": "CCZ on three qubits",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 29,
+"err": "Z with 5 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+},
+{
+"seed": 29,
+"err": "Z with 8 controls",
+"released": "accept",
+"probe": "semantic_or_layout"
+}
+]

@@ -1,0 +1,2567 @@
+{
+ "2.0.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 641,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 451,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1310,
+    "equivalent": 130
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 34,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1276,
+    "equivalent": 128
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 316,
+    "phase": 4
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 1
+  },
+  "S": {
+   "passes": 41,
+   "rows": 1230,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 6,
+   "dag_or_layout_differs": 6,
+   "cost_differs": 0,
+   "which": [
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.0.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 642,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 450,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1310,
+    "equivalent": 130
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 34,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1276,
+    "equivalent": 128
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 316,
+    "phase": 4
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 1
+  },
+  "S": {
+   "passes": 41,
+   "rows": 1230,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 6,
+   "dag_or_layout_differs": 6,
+   "cost_differs": 0,
+   "which": [
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.0.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 641,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 451,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1305,
+    "equivalent": 135
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 34,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1271,
+    "equivalent": 133
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 316,
+    "phase": 4
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 1
+  },
+  "S": {
+   "passes": 41,
+   "rows": 1230,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 5,
+   "dag_or_layout_differs": 5,
+   "cost_differs": 0,
+   "which": [
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3"
+   ]
+  }
+ },
+ "2.0.3": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 640,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 452,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1305,
+    "equivalent": 135
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 34,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1271,
+    "equivalent": 133
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 316,
+    "phase": 4
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 1
+  },
+  "S": {
+   "passes": 41,
+   "rows": 1230,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 6,
+   "dag_or_layout_differs": 6,
+   "cost_differs": 0,
+   "which": [
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.1.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 639,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 453,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1326,
+    "equivalent": 114
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 36
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1290,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 315,
+    "phase": 5
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 42,
+   "rows": 1260,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 7,
+   "dag_or_layout_differs": 7,
+   "cost_differs": 0,
+   "which": [
+    "rand26/line/3",
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.1.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 639,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 453,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1326,
+    "equivalent": 114
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 36
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1290,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 315,
+    "phase": 5
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 42,
+   "rows": 1260,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 7,
+   "dag_or_layout_differs": 7,
+   "cost_differs": 0,
+   "which": [
+    "rand26/line/3",
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/line/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.1.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 36,
+   "tracker": 36,
+   "probe_phase": 36,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 640,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 452,
+   "agree": 1440,
+   "phase_circuits": 4,
+   "phase_cells": {
+    "cx/O2": 3,
+    "cx/O3": 3,
+    "cz/O2": 3,
+    "cz/O3": 3,
+    "rzz/O2": 12,
+    "rzz/O3": 12
+   },
+   "deltas": [
+    1.5708
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1326,
+    "equivalent": 114
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 36
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1290,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 315,
+    "phase": 5
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 42,
+   "rows": 1260,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "out_reject": 28,
+     "phase": 1,
+     "accept": 1
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LookaheadSwap": {
+     "out_reject": 25,
+     "accept": 4,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 25
+    },
+    "SabreSwap": {
+     "out_reject": 26,
+     "accept": 4
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 6,
+   "dag_or_layout_differs": 6,
+   "cost_differs": 0,
+   "which": [
+    "rand26/line/3",
+    "struct2/line/3",
+    "struct2/backend8/3",
+    "struct5/line/3",
+    "struct5/backend8/3",
+    "struct8/backend8/3"
+   ]
+  }
+ },
+ "2.2.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 635,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 457,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1319,
+    "equivalent": 121
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1313,
+    "equivalent": 119
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 44,
+   "rows": 1320,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.2.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 639,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 453,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1317,
+    "equivalent": 123
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1311,
+    "equivalent": 121
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 44,
+   "rows": 1320,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.2.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 639,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 453,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1317,
+    "equivalent": 123
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1311,
+    "equivalent": 121
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 44,
+   "rows": 1320,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.2.3": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 639,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 453,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1317,
+    "equivalent": 123
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1311,
+    "equivalent": 121
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 44,
+   "rows": 1320,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.3.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 625,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 467,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1319,
+    "equivalent": 121
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1313,
+    "equivalent": 119
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 46,
+   "rows": 1380,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.3.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 625,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 467,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1319,
+    "equivalent": 121
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1313,
+    "equivalent": 119
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 46,
+   "rows": 1380,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.4.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 625,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 467,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 122
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1312,
+    "equivalent": 120
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.4.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 625,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 467,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 122
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1312,
+    "equivalent": 120
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.4.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 625,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 467,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 122
+   },
+   "qcec_on_phase": {
+    "equivalent": 2,
+    "equivalent_up_to_global_phase": 6
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1312,
+    "equivalent": 120
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 312,
+    "phase": 8
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 2
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "CommutativeCancellation": {
+     "accept": 29,
+     "phase": 1
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 28,
+     "accept": 2
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    },
+    "TemplateOptimization": {
+     "accept": 29,
+     "phase": 1
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.5.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 6,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 309,
+    "phase": 11
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 4
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "BasicSwap": {
+     "accept": 8,
+     "phase": 22
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.5.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 6,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 309,
+    "phase": 11
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 4
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.5.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 8,
+   "tracker": 8,
+   "probe_phase": 8,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 2,
+   "phase_cells": {
+    "cx/O2": 4,
+    "cx/O3": 4
+   },
+   "deltas": [
+    3.1416
+   ],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {
+    "equivalent_up_to_global_phase": 6,
+    "equivalent": 2
+   },
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1318,
+    "equivalent": 114
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 309,
+    "phase": 11
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 4
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.6.0": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 0,
+   "tracker": 0,
+   "probe_phase": 0,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 0,
+   "phase_cells": {},
+   "deltas": [],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {},
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 320
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 0
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.6.1": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 0,
+   "tracker": 0,
+   "probe_phase": 0,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 0,
+   "phase_cells": {},
+   "deltas": [],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {},
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 320
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 0
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.6.2": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 0,
+   "tracker": 0,
+   "probe_phase": 0,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 0,
+   "phase_cells": {},
+   "deltas": [],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {},
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 320
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 0
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ },
+ "2.6.3": {
+  "P": {
+   "n": 1440,
+   "raised": 0,
+   "errors": 0,
+   "out": 0,
+   "perm": 0,
+   "dist": 0,
+   "exact": 0,
+   "tracker": 0,
+   "probe_phase": 0,
+   "probe_sem": 0,
+   "contract": 0,
+   "mr1": 614,
+   "mr1_trivial_init": 0,
+   "mr1_assessed": 1092,
+   "mr1_assessed_trivial": 469,
+   "agree": 1440,
+   "phase_circuits": 0,
+   "phase_cells": {},
+   "deltas": [],
+   "qcec": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   },
+   "qcec_on_phase": {},
+   "qcec_on_clean": {
+    "equivalent_up_to_global_phase": 1324,
+    "equivalent": 116
+   }
+  },
+  "A": {
+   "n": 320,
+   "raised": 0,
+   "probe": {
+    "accept": 320
+   },
+   "old_phase_na": 320,
+   "old_out_na": 320,
+   "contract": 0,
+   "phase_circuits": 0
+  },
+  "S": {
+   "passes": 48,
+   "rows": 1440,
+   "findings": {
+    "ApplyLayout": {
+     "raised": 30
+    },
+    "CollectCliffords": {
+     "phase": 22,
+     "accept": 8
+    },
+    "Commuting2qGateRouter": {
+     "raised": 30
+    },
+    "EnlargeWithAncilla": {
+     "raised": 30
+    },
+    "GateDirection": {
+     "raised": 29,
+     "accept": 1
+    },
+    "LitinskiTransformation": {
+     "raised": 30
+    },
+    "LookaheadSwap": {
+     "accept": 29,
+     "raised": 1
+    },
+    "OptimizeSwapBeforeMeasure": {
+     "accept": 29,
+     "out_reject": 1
+    },
+    "PadDelay": {
+     "raised": 30
+    },
+    "SabreLayout": {
+     "accept": 30,
+     "mr1_reject": 24
+    }
+   }
+  },
+  "D": {
+   "configs": 160,
+   "raw_differs": 0,
+   "dag_or_layout_differs": 0,
+   "cost_differs": 0,
+   "which": []
+  }
+ }
+}

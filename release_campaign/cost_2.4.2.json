@@ -1,0 +1,607 @@
+[
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "contract",
+"ms": 0.006609230204081631
+},
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "probe",
+"ms": 1.5497617962962955
+},
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "qcec",
+"ms": 1.444772129032257
+},
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "output_equiv",
+"ms": 0.9951006478873211
+},
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "tracker",
+"ms": 0.8922154102564112
+},
+{
+"family": "GHZ",
+"n": 4,
+"gates": 6,
+"oracle": "frobenius",
+"ms": 0.8004531800000025
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "contract",
+"ms": 0.007906910154821426
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "probe",
+"ms": 2.1036722127659653
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "qcec",
+"ms": 1.5339083749999969
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "output_equiv",
+"ms": 1.9708145625000062
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "tracker",
+"ms": 2.7577402352941096
+},
+{
+"family": "GHZ",
+"n": 6,
+"gates": 8,
+"oracle": "frobenius",
+"ms": 2.3728991111111104
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "contract",
+"ms": 0.011222982040988866
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "probe",
+"ms": 3.001994516129058
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "qcec",
+"ms": 1.695507359375001
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "output_equiv",
+"ms": 17.290526600000078
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "tracker",
+"ms": 19.206607200000114
+},
+{
+"family": "GHZ",
+"n": 8,
+"gates": 10,
+"oracle": "frobenius",
+"ms": 18.211765000000064
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "contract",
+"ms": 0.010899593547436746
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "probe",
+"ms": 3.622867052631531
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "qcec",
+"ms": 1.2156894736842052
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "output_equiv",
+"ms": 525.7306049999997
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "tracker",
+"ms": 761.9721459999997
+},
+{
+"family": "GHZ",
+"n": 10,
+"gates": 12,
+"oracle": "frobenius",
+"ms": 587.9558970000005
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "contract",
+"ms": 0.010974627580771959
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "probe",
+"ms": 4.943372714285725
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "qcec",
+"ms": 1.2934649846153745
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "output_equiv",
+"ms": 17011.331778000003
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "tracker",
+"ms": 22922.259184
+},
+{
+"family": "GHZ",
+"n": 12,
+"gates": 14,
+"oracle": "frobenius",
+"ms": 14823.530087000001
+},
+{
+"family": "GHZ",
+"n": 14,
+"gates": 16,
+"oracle": "contract",
+"ms": 0.011644003290916213
+},
+{
+"family": "GHZ",
+"n": 14,
+"gates": 16,
+"oracle": "probe",
+"ms": 9.225602090910197
+},
+{
+"family": "GHZ",
+"n": 14,
+"gates": 16,
+"oracle": "qcec",
+"ms": 1.1122708227847906
+},
+{
+"family": "GHZ",
+"n": 14,
+"gates": 16,
+"oracle": "tracker",
+"ms": 118.30726899999888
+},
+{
+"family": "GHZ",
+"n": 16,
+"gates": 18,
+"oracle": "contract",
+"ms": 0.013071584425310019
+},
+{
+"family": "GHZ",
+"n": 16,
+"gates": 18,
+"oracle": "probe",
+"ms": 35.969209000001
+},
+{
+"family": "GHZ",
+"n": 16,
+"gates": 18,
+"oracle": "qcec",
+"ms": 1.1416602658226938
+},
+{
+"family": "GHZ",
+"n": 16,
+"gates": 18,
+"oracle": "tracker",
+"ms": 521.6823100000028
+},
+{
+"family": "GHZ",
+"n": 18,
+"gates": 20,
+"oracle": "contract",
+"ms": 0.01362285381398146
+},
+{
+"family": "GHZ",
+"n": 18,
+"gates": 20,
+"oracle": "probe",
+"ms": 178.6495460000026
+},
+{
+"family": "GHZ",
+"n": 18,
+"gates": 20,
+"oracle": "qcec",
+"ms": 1.1538842222221666
+},
+{
+"family": "GHZ",
+"n": 20,
+"gates": 22,
+"oracle": "contract",
+"ms": 0.017361584982538505
+},
+{
+"family": "GHZ",
+"n": 20,
+"gates": 22,
+"oracle": "probe",
+"ms": 976.4664759999988
+},
+{
+"family": "GHZ",
+"n": 20,
+"gates": 22,
+"oracle": "qcec",
+"ms": 1.2511389459460032
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "contract",
+"ms": 0.006487092896174836
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "probe",
+"ms": 6.597507857143065
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "qcec",
+"ms": 1.8311140833334367
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "output_equiv",
+"ms": 4.161491869564687
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "tracker",
+"ms": 4.244504833333569
+},
+{
+"family": "random",
+"n": 4,
+"gates": 58,
+"oracle": "frobenius",
+"ms": 4.031339500000089
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "contract",
+"ms": 0.007661535518428039
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "probe",
+"ms": 10.342853555554951
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "qcec",
+"ms": 2.643240800000106
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "output_equiv",
+"ms": 10.766070666666868
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "tracker",
+"ms": 11.055783777777606
+},
+{
+"family": "random",
+"n": 6,
+"gates": 104,
+"oracle": "frobenius",
+"ms": 10.395064111109933
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "contract",
+"ms": 0.008796279235929853
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "probe",
+"ms": 15.458995833332287
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "qcec",
+"ms": 2.673998705882455
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "output_equiv",
+"ms": 110.53591300000676
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "tracker",
+"ms": 109.63602100000003
+},
+{
+"family": "random",
+"n": 8,
+"gates": 154,
+"oracle": "frobenius",
+"ms": 99.84459900000786
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "contract",
+"ms": 0.011200378942788042
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "probe",
+"ms": 19.269199800001502
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "qcec",
+"ms": 3.4249160714284903
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "output_equiv",
+"ms": 2187.5721540000086
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "tracker",
+"ms": 2258.8621460000127
+},
+{
+"family": "random",
+"n": 10,
+"gates": 171,
+"oracle": "frobenius",
+"ms": 2066.6531429999964
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "contract",
+"ms": 0.010848152450083056
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "probe",
+"ms": 31.68845833333952
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "qcec",
+"ms": 3.685880119999183
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "output_equiv",
+"ms": 61251.64025200001,
+"verdict": "timeout or slow"
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "tracker",
+"ms": 67290.00006399999,
+"verdict": "timeout or slow"
+},
+{
+"family": "random",
+"n": 12,
+"gates": 206,
+"oracle": "frobenius",
+"ms": 60466.80825999999,
+"verdict": "timeout or slow"
+},
+{
+"family": "random",
+"n": 14,
+"gates": 202,
+"oracle": "contract",
+"ms": 0.011919665320864097
+},
+{
+"family": "random",
+"n": 14,
+"gates": 202,
+"oracle": "probe",
+"ms": 66.11544899999444
+},
+{
+"family": "random",
+"n": 14,
+"gates": 202,
+"oracle": "qcec",
+"ms": 5.499379833335322
+},
+{
+"family": "random",
+"n": 16,
+"gates": 282,
+"oracle": "contract",
+"ms": 0.013109799770845774
+},
+{
+"family": "random",
+"n": 16,
+"gates": 282,
+"oracle": "probe",
+"ms": 320.76227499999277
+},
+{
+"family": "random",
+"n": 16,
+"gates": 282,
+"oracle": "qcec",
+"ms": 5.529235777777962
+},
+{
+"family": "random",
+"n": 18,
+"gates": 256,
+"oracle": "contract",
+"ms": 0.013864131919905787
+},
+{
+"family": "random",
+"n": 18,
+"gates": 256,
+"oracle": "probe",
+"ms": 1204.8814230000175
+},
+{
+"family": "random",
+"n": 18,
+"gates": 256,
+"oracle": "qcec",
+"ms": 6.492253133330905
+},
+{
+"family": "random",
+"n": 20,
+"gates": 262,
+"oracle": "contract",
+"ms": 0.015467310799679413
+},
+{
+"family": "random",
+"n": 20,
+"gates": 262,
+"oracle": "probe",
+"ms": 6491.900171999987
+},
+{
+"family": "random",
+"n": 20,
+"gates": 262,
+"oracle": "qcec",
+"ms": 8.17460125000006
+}
+]

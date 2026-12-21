@@ -1,0 +1,7891 @@
+{
+ "deterministic": [
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "reject",
+     "isolated_error": "KeyError: <Qubit register=(5, \"q\"), index=2>"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "reject",
+     "isolated_error": "KeyError: <Qubit register=(5, \"q\"), index=2>"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "reject",
+     "isolated_error": "KeyError: <Qubit register=(5, \"q\"), index=2>"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       1,
+       4,
+       2,
+       0,
+       3
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       2,
+       1,
+       4,
+       0,
+       3
+      ]
+     },
+     "basic": {
+      "output_equiv": "reject",
+      "distribution": "accept",
+      "exact_operator": "reject",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "not_equivalent",
+      "phase_tracker": "n/a",
+      "phase_delta": null,
+      "perm_search": "accept",
+      "probe": "semantic_or_layout",
+      "routing_permutation": [
+       4,
+       3,
+       0,
+       2,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -1.5707963267948966,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.4487989505128276,
+     "perm_search": "accept",
+     "probe": "phase",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "reject",
+     "phase_delta": 0.2999999999999998,
+     "perm_search": "accept",
+     "probe": "phase"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "reject",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "reject",
+     "phase_delta": -0.7853981633974483,
+     "perm_search": "accept",
+     "probe": "phase"
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "0",
+   "res": {
+    "14603": {
+     "full_pipeline": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "reject",
+      "qcec": "error:NotImplementedError:Unsupported gate permutation with definition None",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept"
+     },
+     "adapter": "accept"
+    },
+    "14919": {
+     "sabre": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       3,
+       4,
+       1,
+       0
+      ]
+     },
+     "lookahead": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       4,
+       3,
+       1,
+       2,
+       0
+      ]
+     },
+     "basic": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "equivalent",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "routing_permutation": [
+       2,
+       0,
+       3,
+       4,
+       1
+      ]
+     }
+    },
+    "15024": {
+     "opt0": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt1": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt2": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     },
+     "opt3": {
+      "output_equiv": "accept",
+      "distribution": "accept",
+      "exact_operator": "accept",
+      "contract": "accept",
+      "mr1": "accept",
+      "qcec": "error:RuntimeError:[addQubitRegister] Cannot add qubit register after ancillary qubits have been ad",
+      "phase_tracker": "accept",
+      "phase_delta": 0.0,
+      "perm_search": "accept",
+      "probe": "accept",
+      "adapter": "accept"
+     }
+    },
+    "14956": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent_up_to_global_phase",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "16201": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept",
+     "note": "reference is the loop body repeated three times; the input has control flow",
+     "tracker_on_input": "n/a"
+    },
+    "16215": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "accept",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    },
+    "15943": {
+     "output_equiv": "accept",
+     "distribution": "accept",
+     "exact_operator": "accept",
+     "contract": "accept",
+     "mr1": "n/a",
+     "qcec": "equivalent",
+     "phase_tracker": "accept",
+     "phase_delta": 0.0,
+     "perm_search": "accept",
+     "probe": "accept"
+    }
+   }
+  }
+ ],
+ "repeated": [
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "raised": "AttributeError: 'ConsolidateBlocks' object has no attribute 'basis_gate_name'"
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.0.3",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4",
+      "a171c1b890a4"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "61c6997fcf86",
+      "61c6997fcf86",
+      "61c6997fcf86",
+      "e11ab27e4bdf",
+      "046e506f0909",
+      "61c6997fcf86",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "046e506f0909"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "e11ab27e4bdf",
+      "61c6997fcf86",
+      "cf28af32c7d7",
+      "cf28af32c7d7",
+      "61c6997fcf86",
+      "61c6997fcf86",
+      "046e506f0909",
+      "de9bc9d7a6e0",
+      "61c6997fcf86",
+      "61c6997fcf86"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "cf28af32c7d7",
+      "61c6997fcf86",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "61c6997fcf86",
+      "046e506f0909",
+      "046e506f0909"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "046e506f0909",
+      "61c6997fcf86",
+      "61c6997fcf86",
+      "e11ab27e4bdf",
+      "61c6997fcf86",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "046e506f0909",
+      "e11ab27e4bdf",
+      "cf28af32c7d7",
+      "cf28af32c7d7",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "046e506f0909",
+      "61c6997fcf86",
+      "046e506f0909"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "046e506f0909",
+      "de9bc9d7a6e0",
+      "b7e85b7bf64f",
+      "61c6997fcf86",
+      "046e506f0909",
+      "cf28af32c7d7",
+      "046e506f0909",
+      "de9bc9d7a6e0",
+      "cf28af32c7d7",
+      "cf28af32c7d7"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "de9bc9d7a6e0",
+      "b7e85b7bf64f",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "cf28af32c7d7",
+      "cf28af32c7d7",
+      "cf28af32c7d7"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "046e506f0909",
+      "cf28af32c7d7",
+      "cf28af32c7d7",
+      "e11ab27e4bdf",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "61c6997fcf86",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "e11ab27e4bdf"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "61c6997fcf86",
+      "cf28af32c7d7",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "e11ab27e4bdf",
+      "61c6997fcf86",
+      "e11ab27e4bdf"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "b7e85b7bf64f",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "046e506f0909",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.1.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    },
+    "14763": {
+     "raised": "AttributeError: 'qiskit._accelerate.circuit.DAGCircuit' object has no attribute 'structurally_equal'"
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": false
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": false
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": false
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": false
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": false
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.2.3",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0",
+      "de9bc9d7a6e0"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.3.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "ecr"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "ryy",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.4.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.5.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.0",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.1",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.2",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "0",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "1",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "2",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "7",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  },
+  {
+   "qiskit": "2.6.3",
+   "hashseed": "13",
+   "res": {
+    "16237": {
+     "names": [
+      "rzz",
+      "cz"
+     ]
+    },
+    "14730": {
+     "raw": [
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f",
+      "b7e85b7bf64f"
+     ]
+    },
+    "15040": {
+     "structurally_equal": true
+    },
+    "14763": {
+     "structurally_unequal": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,3 +1,11 @@
+# Release 1.4.0 (2026-12-21)
+
+Added
+- `release_campaign/`: release campaign on 23 Qiskit 2.x releases (scripts, frozen protocol with hashes, raw
+  per-stage results, summary), replay of historical fault triggers per release, injected-change matrix,
+  sign-fault reach and Hadamard-test study, sampled-mode test, cost on 2.4.2, pytket study, figure scripts,
+  and the environment description (`release_campaign/environment/`).
+
 # Release 1.3.0 (2026-12-19, DOI 10.5281/zenodo.25418668)
 
 Added

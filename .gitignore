@@ -49,3 +49,6 @@ expansion/_builds/
 
 # --- release 1.3.0: keep the run logs of the Kaggle experiments ---
 !results/v2/**/logs/*.log
+
+# --- release 1.4.0: environment built by release_campaign/environment/install.sh ---
+release_campaign/env/

@@ -1,0 +1,25 @@
+[
+{
+"qiskit": "2.1.2",
+"first_changing_pass": {
+"rand3 cx CommutativeCancellation": 2,
+"rand3 cz CommutativeCancellation": 2,
+"rand3 rzz CommutativeCancellation": 2,
+"rand14 rzz CommutativeCancellation": 2,
+"rand17 rzz CommutativeCancellation": 2,
+"rand21 rzz CommutativeCancellation": 2
+}
+},
+{
+"qiskit": "2.4.2",
+"first_changing_pass": {
+"rand12 cx UnitarySynthesis": 2
+}
+},
+{
+"qiskit": "2.5.2",
+"first_changing_pass": {
+"rand12 cx TwoQubitPeepholeOptimization": 2
+}
+}
+]

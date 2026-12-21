@@ -268,3 +268,16 @@ Expected outputs are the files under `results/v2/`. Timings depend on the machin
 the one used (4-core Intel Xeon 2.2 GHz, Python 3.13). PR #14730 needs a Rust toolchain to build from source;
 see the last cell of the Account 3 notebook.
 
+## 11. Release campaign on 23 releases and related studies (release 1.4.0)
+
+See `release_campaign/README.md`. In short:
+
+    cd release_campaign
+    bash environment/install.sh        # base env (Python 3.11) + the 23 Qiskit wheels side by side
+    python campaign_run.py && python analyse.py && python finish.py
+    env/base/bin/python figures.py
+
+Expected outputs are the files already in `release_campaign/` (`summary_campaign.json`, `replay_releases.json`,
+`mutants_*.json`, `signfault_*.json`, `sampled_tier_2.4.2.json`, `cost_2.4.2.json`, `tket_*.json`).
+The protocol-hashed files can be checked with `sha256sum` against `PROTOCOL_freeze.sha256`.
+

@@ -1,12 +1,12 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam). This is release v1.3.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+(Nasir, Shah, Alam). This is release v1.4.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668) (release v1.3.0, this version). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** release v1.4.0 (this version): DOI assigned by Zenodo on release. Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -67,6 +67,14 @@ only).
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Release 1.4.0 additions
+
+- `release_campaign/` - scripts, frozen protocol (with SHA-256 hashes) and raw results of the release campaign
+  on all 23 Qiskit 2.x releases (pipeline, ancilla, single-pass and repeatability stages), the replay of the
+  historical fault triggers on every release, the injected-change matrix, the two-qubit synthesis sign-fault
+  study, the sampled-mode test at 13 qubits, cost on Qiskit 2.4.2, the pytket 2.18.1/2.18.6 study, and the
+  figure scripts. See `release_campaign/README.md`.
 
 ## Release 1.3.0 additions
 
