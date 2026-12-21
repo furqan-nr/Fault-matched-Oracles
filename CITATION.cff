@@ -8,6 +8,9 @@ type: software
 repository-code: "https://github.com/furqan-nr/Fault-matched-Oracles"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25476714"
+    description: "Archived software/data release v1.4.0 (this version), Zenodo."
+  - type: doi
     value: "10.5281/zenodo.25418668"
     description: "Archived software/data release v1.3.0, Zenodo."
   - type: doi

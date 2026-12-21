@@ -6,7 +6,7 @@ verification and evaluation script, the already-executed evidence each reported 
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** release v1.4.0 (this version): DOI assigned by Zenodo on release. Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714) (release v1.4.0, this version). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it

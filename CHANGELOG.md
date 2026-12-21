@@ -1,4 +1,4 @@
-# Release 1.4.0 (2026-12-21)
+# Release 1.4.0 (2026-12-21, DOI 10.5281/zenodo.25476714)
 
 Added
 - `release_campaign/`: release campaign on 23 Qiskit 2.x releases (scripts, frozen protocol with hashes, raw
