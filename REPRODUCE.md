@@ -281,3 +281,20 @@ Expected outputs are the files already in `release_campaign/` (`summary_campaign
 `mutants_*.json`, `signfault_*.json`, `sampled_tier_2.4.2.json`, `cost_2.4.2.json`, `tket_*.json`).
 The protocol-hashed files can be checked with `sha256sum` against `PROTOCOL_freeze.sha256`.
 
+## 12. Second-revision study and its Kaggle rerun (release 1.5.0)
+
+Run `kaggle/r2/R2_Account1.ipynb`, `R2_Account2.ipynb` and `R2_Account3.ipynb` on Kaggle (CPU, Internet on),
+or the same cells on any Linux machine with 4 cores. They build the Python 3.11 environment of
+`second_revision_study/environment/`, install the Qiskit wheels side by side (Account 3 builds the
+development branch at commit 5714156 with Rust), check the protocol hashes, run the studies and write
+`COMPARISON.md`. By hand, for one release:
+
+    cd second_revision_study
+    sha256sum -c <(tail -n +2 PROTOCOL_search.sha256)
+    PYTHONPATH=wheels/2.6.3 python search.py pipe 0 400 runs/pipe_2.6.3_0.jsonl 6
+    PYTHONPATH=wheels/2.6.3 python search.py single 0 100 runs/single_2.6.3_0.jsonl
+
+Expected outputs are the files in `second_revision_study/runs/` and `second_revision_study/suite/`.
+Each check stops after 20 s, so a slower machine records some extra TimeoutError rows; see
+`results/r2_kaggle/README.md`.
+

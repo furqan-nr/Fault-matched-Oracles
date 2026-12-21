@@ -1,0 +1,416 @@
+[
+{
+"k": "BasicSwap",
+"n": 10,
+"phase": 9,
+"gate": 8,
+"both": 8,
+"gate_only": 0,
+"phase_only": 1
+},
+{
+"k": "BasisTranslator",
+"n": 54,
+"phase": 36,
+"gate": 49,
+"both": 36,
+"gate_only": 13,
+"phase_only": 0
+},
+{
+"k": "CollectCliffords",
+"n": 0,
+"phase": 0,
+"gate": 0,
+"both": 0,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "CollectLinearFunctions",
+"n": 35,
+"phase": 14,
+"gate": 18,
+"both": 14,
+"gate_only": 4,
+"phase_only": 0
+},
+{
+"k": "CommutativeCancellation",
+"n": 60,
+"phase": 59,
+"gate": 59,
+"both": 59,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "CommutativeInverseCancellation",
+"n": 58,
+"phase": 30,
+"gate": 32,
+"both": 30,
+"gate_only": 2,
+"phase_only": 0
+},
+{
+"k": "CommutativeOptimization",
+"n": 63,
+"phase": 58,
+"gate": 63,
+"both": 58,
+"gate_only": 5,
+"phase_only": 0
+},
+{
+"k": "Commuting2qGateRouter",
+"n": 12,
+"phase": 9,
+"gate": 10,
+"both": 9,
+"gate_only": 1,
+"phase_only": 0
+},
+{
+"k": "ConsolidateBlocks",
+"n": 183,
+"phase": 29,
+"gate": 176,
+"both": 29,
+"gate_only": 147,
+"phase_only": 0
+},
+{
+"k": "ContextAwareDynamicalDecoupling",
+"n": 17,
+"phase": 3,
+"gate": 3,
+"both": 3,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "ContractIdleWiresInControlFlow",
+"n": 5,
+"phase": 5,
+"gate": 5,
+"both": 5,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "ConvertToPauliRotations",
+"n": 11,
+"phase": 10,
+"gate": 11,
+"both": 10,
+"gate_only": 1,
+"phase_only": 0
+},
+{
+"k": "ElidePermutations",
+"n": 36,
+"phase": 33,
+"gate": 36,
+"both": 33,
+"gate_only": 3,
+"phase_only": 0
+},
+{
+"k": "GateDirection",
+"n": 19,
+"phase": 8,
+"gate": 8,
+"both": 8,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "HighLevelSynthesis",
+"n": 171,
+"phase": 100,
+"gate": 118,
+"both": 100,
+"gate_only": 18,
+"phase_only": 0
+},
+{
+"k": "HoareOptimizer",
+"n": 10,
+"phase": 10,
+"gate": 10,
+"both": 10,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "InverseCancellation",
+"n": 41,
+"phase": 9,
+"gate": 12,
+"both": 9,
+"gate_only": 3,
+"phase_only": 0
+},
+{
+"k": "LinearFunctionsToPermutations",
+"n": 2,
+"phase": 2,
+"gate": 2,
+"both": 2,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "LitinskiTransformation",
+"n": 163,
+"phase": 154,
+"gate": 162,
+"both": 154,
+"gate_only": 8,
+"phase_only": 0
+},
+{
+"k": "LookaheadSwap",
+"n": 9,
+"phase": 1,
+"gate": 0,
+"both": 0,
+"gate_only": 0,
+"phase_only": 1
+},
+{
+"k": "Optimize1qGates",
+"n": 33,
+"phase": 29,
+"gate": 27,
+"both": 27,
+"gate_only": 0,
+"phase_only": 2
+},
+{
+"k": "Optimize1qGatesDecomposition",
+"n": 87,
+"phase": 22,
+"gate": 86,
+"both": 22,
+"gate_only": 64,
+"phase_only": 0
+},
+{
+"k": "Optimize1qGatesSimpleCommutation",
+"n": 6,
+"phase": 5,
+"gate": 6,
+"both": 5,
+"gate_only": 1,
+"phase_only": 0
+},
+{
+"k": "OptimizeAnnotated",
+"n": 10,
+"phase": 10,
+"gate": 10,
+"both": 10,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "OptimizeCliffordT",
+"n": 15,
+"phase": 7,
+"gate": 7,
+"both": 7,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "OptimizeCliffords",
+"n": 2,
+"phase": 2,
+"gate": 2,
+"both": 2,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "OptimizeSwapBeforeMeasure",
+"n": 15,
+"phase": 12,
+"gate": 13,
+"both": 12,
+"gate_only": 1,
+"phase_only": 0
+},
+{
+"k": "PadDelay",
+"n": 8,
+"phase": 6,
+"gate": 8,
+"both": 6,
+"gate_only": 2,
+"phase_only": 0
+},
+{
+"k": "PadDynamicalDecoupling",
+"n": 14,
+"phase": 14,
+"gate": 14,
+"both": 14,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "RemoveDiagonalGatesBeforeMeasure",
+"n": 29,
+"phase": 29,
+"gate": 29,
+"both": 29,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "RemoveFinalReset",
+"n": 3,
+"phase": 3,
+"gate": 3,
+"both": 3,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "RemoveIdentityEquivalent",
+"n": 27,
+"phase": 22,
+"gate": 20,
+"both": 20,
+"gate_only": 0,
+"phase_only": 2
+},
+{
+"k": "RemoveResetInZeroState",
+"n": 3,
+"phase": 3,
+"gate": 3,
+"both": 3,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "ResetAfterMeasureSimplification",
+"n": 6,
+"phase": 5,
+"gate": 5,
+"both": 5,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "SabreSwap",
+"n": 29,
+"phase": 18,
+"gate": 20,
+"both": 18,
+"gate_only": 2,
+"phase_only": 0
+},
+{
+"k": "Split2QUnitaries",
+"n": 35,
+"phase": 34,
+"gate": 34,
+"both": 34,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "StarPreRouting",
+"n": 18,
+"phase": 4,
+"gate": 11,
+"both": 4,
+"gate_only": 7,
+"phase_only": 0
+},
+{
+"k": "SubstitutePi4Rotations",
+"n": 3387,
+"phase": 3387,
+"gate": 3387,
+"both": 3387,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "TemplateOptimization",
+"n": 24,
+"phase": 22,
+"gate": 24,
+"both": 22,
+"gate_only": 2,
+"phase_only": 0
+},
+{
+"k": "TranslateParameterizedGates",
+"n": 1,
+"phase": 1,
+"gate": 1,
+"both": 1,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "TwoQubitPeepholeOptimization",
+"n": 237,
+"phase": 230,
+"gate": 231,
+"both": 230,
+"gate_only": 1,
+"phase_only": 0
+},
+{
+"k": "UnitarySynthesis",
+"n": 222,
+"phase": 39,
+"gate": 175,
+"both": 39,
+"gate_only": 136,
+"phase_only": 0
+},
+{
+"k": "Unroll3qOrMore",
+"n": 13,
+"phase": 4,
+"gate": 9,
+"both": 4,
+"gate_only": 5,
+"phase_only": 0
+},
+{
+"k": "UnrollCustomDefinitions",
+"n": 8,
+"phase": 6,
+"gate": 6,
+"both": 6,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "UnrollForLoops",
+"n": 5,
+"phase": 5,
+"gate": 5,
+"both": 5,
+"gate_only": 0,
+"phase_only": 0
+},
+{
+"k": "WrapAngles",
+"n": 2,
+"phase": 1,
+"gate": 1,
+"both": 1,
+"gate_only": 0,
+"phase_only": 0
+}
+]

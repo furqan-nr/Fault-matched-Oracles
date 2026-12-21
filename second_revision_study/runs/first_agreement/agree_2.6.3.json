@@ -1,0 +1,439 @@
+{
+"version": "2.6.3",
+"counts": {
+"none|accept|accept|equivalent_up_to_global_phase": 907,
+"phase|phase|phase|equivalent_up_to_global_phase": 927,
+"rz|semantic_or_layout|semantic_or_layout|not_equivalent": 1064,
+"swap|semantic_or_layout|semantic_or_layout|not_equivalent": 1050,
+"none|accept|accept|equivalent": 136,
+"phase|phase|phase|equivalent": 133,
+"no compilation": 16,
+"none|accept|phase|equivalent": 3,
+"none|accept|semantic_or_layout|not_equivalent": 3,
+"phase|phase|semantic_or_layout|not_equivalent": 3,
+"none|accept|phase|equivalent_up_to_global_phase": 15,
+"phase|phase|accept|equivalent_up_to_global_phase": 1
+},
+"bad": [
+[
+"unitary",
+5006,
+{
+"level": 2,
+"seed": 926489,
+"basis": "none",
+"topo": "line",
+"tseed": 316143
+},
+"none",
+"accept",
+"phase",
+"equivalent",
+5.6103927818144505e-18
+],
+[
+"blocks",
+5011,
+{
+"level": 2,
+"seed": 108027,
+"basis": "cz_rzz",
+"topo": "full",
+"tseed": 85325
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+1.6893359378936395e-08
+],
+[
+"blocks",
+5011,
+{
+"level": 2,
+"seed": 108027,
+"basis": "cz_rzz",
+"topo": "full",
+"tseed": 85325
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+1.5707963436882557
+],
+[
+"ctrl",
+5016,
+{
+"level": 3,
+"seed": 840229,
+"basis": "cx",
+"topo": "dir_line",
+"tseed": 10874,
+"translation_method": "translator"
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+2.6757602065578574e-08
+],
+[
+"ctrl",
+5016,
+{
+"level": 3,
+"seed": 840229,
+"basis": "cx",
+"topo": "dir_line",
+"tseed": 10874,
+"translation_method": "translator"
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+1.5707963535524987
+],
+[
+"blocks",
+5018,
+{
+"level": 3,
+"seed": 24751,
+"basis": "rzx",
+"topo": "star",
+"tseed": 789554,
+"layout_method": "dense",
+"routing_method": "lookahead",
+"translation_method": "translator"
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+-8.278647902760121e-09
+],
+[
+"blocks",
+5018,
+{
+"level": 3,
+"seed": 24751,
+"basis": "rzx",
+"topo": "star",
+"tseed": 789554,
+"layout_method": "dense",
+"routing_method": "lookahead",
+"translation_method": "translator"
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+0.0009999917213523348
+],
+[
+"clifft",
+5020,
+{
+"level": 2,
+"seed": 10165,
+"basis": "none",
+"topo": "line",
+"tseed": 716912,
+"layout_method": "trivial"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+-5.621490849563722e-16
+],
+[
+"unitary",
+5020,
+{
+"level": 0,
+"seed": 535809,
+"basis": "none",
+"topo": "full",
+"tseed": 984752,
+"layout_method": "sabre"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+4.5758336919081304e-18
+],
+[
+"unitary",
+5021,
+{
+"level": 1,
+"seed": 973249,
+"basis": "none",
+"topo": "full",
+"tseed": 219173,
+"layout_method": "trivial"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+-4.5294055723890756e-18
+],
+[
+"blocks",
+5022,
+{
+"level": 0,
+"seed": 963249,
+"basis": "none",
+"topo": "line",
+"tseed": 522695,
+"routing_method": "lookahead"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+8.757516912011474e-18
+],
+[
+"blocks",
+5024,
+{
+"level": 3,
+"seed": 713599,
+"basis": "none",
+"topo": "line",
+"tseed": 202577
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+4.3366508231199305e-16
+],
+[
+"blocks",
+5024,
+{
+"level": 2,
+"seed": 342421,
+"basis": "none",
+"topo": "line",
+"tseed": 357882,
+"layout_method": "sabre",
+"routing_method": "lookahead"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+4.337483460622276e-16
+],
+[
+"unitary",
+5027,
+{
+"level": 1,
+"seed": 553072,
+"basis": "none",
+"topo": "full",
+"tseed": 865943
+},
+"none",
+"accept",
+"phase",
+"equivalent",
+-3.72476727932891e-18
+],
+[
+"unitary",
+5028,
+{
+"level": 0,
+"seed": 471277,
+"basis": "none",
+"topo": "full",
+"tseed": 764030,
+"layout_method": "trivial",
+"routing_method": "basic"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+2.686815623538042e-18
+],
+[
+"blocks",
+5029,
+{
+"level": 2,
+"seed": 75012,
+"basis": "none",
+"topo": "line",
+"tseed": 893374,
+"layout_method": "dense"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+-2.2665430089577424e-17
+],
+[
+"blocks",
+5029,
+{
+"level": 0,
+"seed": 655141,
+"basis": "none",
+"topo": "full",
+"tseed": 327634
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+-7.160472201214392e-18
+],
+[
+"unitary",
+5032,
+{
+"level": 3,
+"seed": 433927,
+"basis": "none",
+"topo": "full",
+"tseed": 254739
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+1.0088821966222788e-16
+],
+[
+"blocks",
+5034,
+{
+"level": 0,
+"seed": 760846,
+"basis": "none",
+"topo": "line",
+"tseed": 193991
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+6.287497652906127e-18
+],
+[
+"blocks",
+5034,
+{
+"level": 0,
+"seed": 760846,
+"basis": "none",
+"topo": "line",
+"tseed": 193991
+},
+"phase",
+"phase",
+"accept",
+"equivalent_up_to_global_phase",
+0.0009999999999999129
+],
+[
+"blocks",
+5034,
+{
+"level": 2,
+"seed": 376852,
+"basis": "none",
+"topo": "full",
+"tseed": 215636,
+"routing_method": "sabre"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+6.287497652906127e-18
+],
+[
+"blocks",
+5035,
+{
+"level": 2,
+"seed": 369777,
+"basis": "none",
+"topo": "full",
+"tseed": 253239
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+5.671198263971822e-18
+],
+[
+"blocks",
+5035,
+{
+"level": 3,
+"seed": 595537,
+"basis": "none",
+"topo": "full",
+"tseed": 547221,
+"layout_method": "sabre"
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+5.671198263971822e-18
+],
+[
+"blocks",
+5038,
+{
+"level": 1,
+"seed": 809992,
+"basis": "none",
+"topo": "line",
+"tseed": 593765,
+"routing_method": "lookahead"
+},
+"none",
+"accept",
+"phase",
+"equivalent",
+-1.6108866550915998e-18
+],
+[
+"unitary",
+5039,
+{
+"level": 1,
+"seed": 704922,
+"basis": "none",
+"topo": "line",
+"tseed": 185803
+},
+"none",
+"accept",
+"phase",
+"equivalent_up_to_global_phase",
+-1.564735717084402e-16
+]
+]
+}

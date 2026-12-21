@@ -1,0 +1,32 @@
+{
+"version": "2.6.3",
+"seconds": 1440.679303407669,
+"counts": {
+"circuits": 4400,
+"accept|mixed": 2363,
+"error|mixed": 37,
+"accept|cliff": 2400,
+"accept|diag": 2388,
+"accept|clifft": 2400,
+"accept|runs": 2392,
+"accept|unitary": 2396,
+"accept|ctrl": 2330,
+"accept|annot": 2355,
+"accept|blocks": 2367,
+"error|blocks": 31,
+"accept|param": 2377,
+"accept|dyn": 2381,
+"error|param": 23,
+"error|dyn": 16,
+"error|annot": 42,
+"phase|blocks": 1,
+"error|diag": 12,
+"semantic|runs": 8,
+"error|unitary": 4,
+"error|ctrl": 62,
+"semantic|ctrl": 8,
+"semantic|blocks": 1,
+"semantic|annot": 3,
+"quantum|dyn": 3
+}
+}

@@ -1,12 +1,12 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam). This is release v1.4.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+(Nasir, Shah, Alam). This is release v1.5.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714) (release v1.4.0, this version). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714) (release v1.4.0). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -67,6 +67,16 @@ only).
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Release 1.5.0 additions
+
+- `second_revision_study/` - scripts, frozen search protocol (with SHA-256 hashes) and raw results of the
+  second-revision study: strict search of six releases and the development branch, synthesis-plugin check,
+  fault injection into Qiskit's own transpiler tests, strict equivalence checking with its agreement and
+  cost (up to 96 qubits, 64-qubit circuits). See `second_revision_study/README.md`.
+- `kaggle/r2/` - three self-contained Kaggle notebooks (Account 1-3) that rerun that study.
+- `results/r2_kaggle/` - outputs of the rerun and a per-result comparison with the original run.
+  See `results/r2_kaggle/README.md`.
 
 ## Release 1.4.0 additions
 

@@ -1,3 +1,13 @@
+# Release 1.5.0 (2026-12-21)
+
+Added
+- `second_revision_study/`: second-revision study (frozen strict search on 2.0.0, 2.1.2, 2.2.0, 2.4.2,
+  2.5.2, 2.6.3 and the development branch at 5714156, single passes, synthesis plugins, four checks, strict
+  equivalence checking and its agreement, scaling, 64-qubit circuits, fault injection into the upstream
+  transpiler tests), with its environment description.
+- `kaggle/r2/`: Kaggle notebooks (Account 1-3) and the driver `r2run.py` that rerun the study.
+- `results/r2_kaggle/`: rerun outputs, logs, package lists and `COMPARISON.md` per account.
+
 # Release 1.4.0 (2026-12-21, DOI 10.5281/zenodo.25476714)
 
 Added

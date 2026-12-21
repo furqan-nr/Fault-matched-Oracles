@@ -1,0 +1,370 @@
+[
+{
+"k": "BasicSwap",
+"n": 10,
+"phase": 9,
+"gate": 8,
+"broken_clean": 0,
+"strict": 9
+},
+{
+"k": "BasisTranslator",
+"n": 54,
+"phase": 36,
+"gate": 49,
+"broken_clean": 2,
+"strict": 37
+},
+{
+"k": "CollectCliffords",
+"n": 0,
+"phase": 0,
+"gate": 0,
+"broken_clean": 0,
+"strict": 0
+},
+{
+"k": "CollectLinearFunctions",
+"n": 35,
+"phase": 14,
+"gate": 18,
+"broken_clean": 0,
+"strict": 14
+},
+{
+"k": "CommutativeCancellation",
+"n": 60,
+"phase": 59,
+"gate": 59,
+"broken_clean": 0,
+"strict": 59
+},
+{
+"k": "CommutativeInverseCancellation",
+"n": 58,
+"phase": 30,
+"gate": 32,
+"broken_clean": 0,
+"strict": 30
+},
+{
+"k": "CommutativeOptimization",
+"n": 63,
+"phase": 58,
+"gate": 63,
+"broken_clean": 0,
+"strict": 58
+},
+{
+"k": "Commuting2qGateRouter",
+"n": 12,
+"phase": 9,
+"gate": 10,
+"broken_clean": 0,
+"strict": 9
+},
+{
+"k": "ConsolidateBlocks",
+"n": 183,
+"phase": 29,
+"gate": 176,
+"broken_clean": 0,
+"strict": 30
+},
+{
+"k": "ContextAwareDynamicalDecoupling",
+"n": 17,
+"phase": 3,
+"gate": 3,
+"broken_clean": 0,
+"strict": 3
+},
+{
+"k": "ContractIdleWiresInControlFlow",
+"n": 5,
+"phase": 5,
+"gate": 5,
+"broken_clean": 0,
+"strict": 5
+},
+{
+"k": "ConvertToPauliRotations",
+"n": 11,
+"phase": 10,
+"gate": 11,
+"broken_clean": 0,
+"strict": 10
+},
+{
+"k": "ElidePermutations",
+"n": 36,
+"phase": 33,
+"gate": 36,
+"broken_clean": 0,
+"strict": 36
+},
+{
+"k": "GateDirection",
+"n": 19,
+"phase": 8,
+"gate": 8,
+"broken_clean": 0,
+"strict": 8
+},
+{
+"k": "HighLevelSynthesis",
+"n": 171,
+"phase": 100,
+"gate": 118,
+"broken_clean": 1,
+"strict": 100
+},
+{
+"k": "HoareOptimizer",
+"n": 10,
+"phase": 10,
+"gate": 10,
+"broken_clean": 0,
+"strict": 10
+},
+{
+"k": "InverseCancellation",
+"n": 41,
+"phase": 9,
+"gate": 12,
+"broken_clean": 0,
+"strict": 9
+},
+{
+"k": "LinearFunctionsToPermutations",
+"n": 2,
+"phase": 2,
+"gate": 2,
+"broken_clean": 0,
+"strict": 2
+},
+{
+"k": "LitinskiTransformation",
+"n": 163,
+"phase": 154,
+"gate": 162,
+"broken_clean": 0,
+"strict": 154
+},
+{
+"k": "LookaheadSwap",
+"n": 9,
+"phase": 1,
+"gate": 0,
+"broken_clean": 0,
+"strict": 1
+},
+{
+"k": "Optimize1qGates",
+"n": 33,
+"phase": 29,
+"gate": 27,
+"broken_clean": 0,
+"strict": 29
+},
+{
+"k": "Optimize1qGatesDecomposition",
+"n": 87,
+"phase": 22,
+"gate": 86,
+"broken_clean": 0,
+"strict": 79
+},
+{
+"k": "Optimize1qGatesSimpleCommutation",
+"n": 6,
+"phase": 5,
+"gate": 6,
+"broken_clean": 0,
+"strict": 5
+},
+{
+"k": "OptimizeAnnotated",
+"n": 10,
+"phase": 10,
+"gate": 10,
+"broken_clean": 0,
+"strict": 10
+},
+{
+"k": "OptimizeCliffordT",
+"n": 15,
+"phase": 7,
+"gate": 7,
+"broken_clean": 0,
+"strict": 7
+},
+{
+"k": "OptimizeCliffords",
+"n": 2,
+"phase": 2,
+"gate": 2,
+"broken_clean": 0,
+"strict": 2
+},
+{
+"k": "OptimizeSwapBeforeMeasure",
+"n": 15,
+"phase": 12,
+"gate": 13,
+"broken_clean": 0,
+"strict": 12
+},
+{
+"k": "PadDelay",
+"n": 8,
+"phase": 6,
+"gate": 8,
+"broken_clean": 0,
+"strict": 6
+},
+{
+"k": "PadDynamicalDecoupling",
+"n": 14,
+"phase": 14,
+"gate": 14,
+"broken_clean": 1,
+"strict": 13
+},
+{
+"k": "RemoveDiagonalGatesBeforeMeasure",
+"n": 29,
+"phase": 29,
+"gate": 29,
+"broken_clean": 0,
+"strict": 29
+},
+{
+"k": "RemoveFinalReset",
+"n": 3,
+"phase": 3,
+"gate": 3,
+"broken_clean": 0,
+"strict": 3
+},
+{
+"k": "RemoveIdentityEquivalent",
+"n": 27,
+"phase": 22,
+"gate": 20,
+"broken_clean": 0,
+"strict": 22
+},
+{
+"k": "RemoveResetInZeroState",
+"n": 3,
+"phase": 3,
+"gate": 3,
+"broken_clean": 0,
+"strict": 3
+},
+{
+"k": "ResetAfterMeasureSimplification",
+"n": 6,
+"phase": 5,
+"gate": 5,
+"broken_clean": 0,
+"strict": 5
+},
+{
+"k": "SabreSwap",
+"n": 29,
+"phase": 18,
+"gate": 20,
+"broken_clean": 0,
+"strict": 18
+},
+{
+"k": "Split2QUnitaries",
+"n": 35,
+"phase": 34,
+"gate": 34,
+"broken_clean": 0,
+"strict": 34
+},
+{
+"k": "StarPreRouting",
+"n": 18,
+"phase": 4,
+"gate": 11,
+"broken_clean": 0,
+"strict": 11
+},
+{
+"k": "SubstitutePi4Rotations",
+"n": 3387,
+"phase": 3387,
+"gate": 3387,
+"broken_clean": 0,
+"strict": 3387
+},
+{
+"k": "TemplateOptimization",
+"n": 24,
+"phase": 22,
+"gate": 24,
+"broken_clean": 0,
+"strict": 24
+},
+{
+"k": "TranslateParameterizedGates",
+"n": 1,
+"phase": 1,
+"gate": 1,
+"broken_clean": 0,
+"strict": 1
+},
+{
+"k": "TwoQubitPeepholeOptimization",
+"n": 237,
+"phase": 230,
+"gate": 231,
+"broken_clean": 0,
+"strict": 231
+},
+{
+"k": "UnitarySynthesis",
+"n": 222,
+"phase": 39,
+"gate": 175,
+"broken_clean": 0,
+"strict": 40
+},
+{
+"k": "Unroll3qOrMore",
+"n": 13,
+"phase": 4,
+"gate": 9,
+"broken_clean": 0,
+"strict": 6
+},
+{
+"k": "UnrollCustomDefinitions",
+"n": 8,
+"phase": 6,
+"gate": 6,
+"broken_clean": 0,
+"strict": 6
+},
+{
+"k": "UnrollForLoops",
+"n": 5,
+"phase": 5,
+"gate": 5,
+"broken_clean": 0,
+"strict": 5
+},
+{
+"k": "WrapAngles",
+"n": 2,
+"phase": 1,
+"gate": 1,
+"broken_clean": 0,
+"strict": 1
+}
+]

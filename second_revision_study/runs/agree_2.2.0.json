@@ -1,0 +1,159 @@
+{
+"version": "2.2.0",
+"counts": {
+"none|accept|accept|equivalent_up_to_global_phase": 898,
+"phase|phase|phase|equivalent_up_to_global_phase": 927,
+"rz|semantic_or_layout|semantic_or_layout|not_equivalent": 1066,
+"swap|semantic_or_layout|semantic_or_layout|not_equivalent": 1052,
+"none|accept|accept|equivalent": 136,
+"phase|phase|phase|equivalent": 134,
+"none|phase|phase|equivalent_up_to_global_phase": 24,
+"no compilation": 14,
+"phase|accept|accept|equivalent_up_to_global_phase": 1,
+"none|accept|semantic_or_layout|not_equivalent": 4,
+"phase|phase|semantic_or_layout|not_equivalent": 4,
+"none|phase|phase|equivalent": 4
+},
+"bad": [
+[
+"blocks",
+5008,
+{
+"level": 2,
+"seed": 418308,
+"basis": "cz_rzz",
+"topo": "dir_line",
+"tseed": 889292,
+"layout_method": "sabre",
+"routing_method": "sabre"
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+-2.6325897773826613e-08
+],
+[
+"blocks",
+5008,
+{
+"level": 2,
+"seed": 418308,
+"basis": "cz_rzz",
+"topo": "dir_line",
+"tseed": 889292,
+"layout_method": "sabre",
+"routing_method": "sabre"
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+0.29999997367410197
+],
+[
+"blocks",
+5011,
+{
+"level": 2,
+"seed": 108027,
+"basis": "cz_rzz",
+"topo": "full",
+"tseed": 85325
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+1.689512649075159e-08
+],
+[
+"blocks",
+5011,
+{
+"level": 2,
+"seed": 108027,
+"basis": "cz_rzz",
+"topo": "full",
+"tseed": 85325
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+1.5707963436900227
+],
+[
+"ctrl",
+5016,
+{
+"level": 3,
+"seed": 840229,
+"basis": "cx",
+"topo": "dir_line",
+"tseed": 10874,
+"translation_method": "translator"
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+2.6757692391026766e-08
+],
+[
+"ctrl",
+5016,
+{
+"level": 3,
+"seed": 840229,
+"basis": "cx",
+"topo": "dir_line",
+"tseed": 10874,
+"translation_method": "translator"
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+1.5707963535525893
+],
+[
+"blocks",
+5018,
+{
+"level": 3,
+"seed": 24751,
+"basis": "rzx",
+"topo": "star",
+"tseed": 789554,
+"layout_method": "dense",
+"routing_method": "lookahead",
+"translation_method": "translator"
+},
+"none",
+"accept",
+"semantic_or_layout",
+"not_equivalent",
+-8.278638405937259e-09
+],
+[
+"blocks",
+5018,
+{
+"level": 3,
+"seed": 24751,
+"basis": "rzx",
+"topo": "star",
+"tseed": 789554,
+"layout_method": "dense",
+"routing_method": "lookahead",
+"translation_method": "translator"
+},
+"phase",
+"phase",
+"semantic_or_layout",
+"not_equivalent",
+0.0009999917213620586
+]
+]
+}
