@@ -1,0 +1,12 @@
+{"part": "fixed", "order": "qiskit order (rightmost char = qubit 0)", "b": 136428, "pred": [1.5740801997755468e-14, 8.72556524767099e-14], "verdict": ["accept", -1.4288158330100865e-15]}
+{"part": "fixed", "order": "leftmost char = qubit 0", "b": 225924, "pred": [2.3204929793713733e-10, 1.6457327843453172e-12], "verdict": ["accept", -1.4275418956259372e-15]}
+{"part": "adversary", "n": 4, "b": 6, "maxp": 0.007153906631005208, "share": 0.0, "verdict": ["semantic_or_layout", 0.98569218673799]}
+{"part": "adversary", "n": 6, "b": 4, "maxp": 0.0002121247100275462, "share": 0.0, "verdict": ["semantic_or_layout", 0.9995757505799447]}
+{"part": "adversary", "n": 8, "b": 4, "maxp": 1.534521684098917e-05, "share": 0.0, "verdict": ["semantic_or_layout", 0.9999693095663185]}
+{"part": "adversary", "n": 10, "b": 428, "maxp": 3.74764337899827e-07, "share": 0.0, "verdict": ["semantic_or_layout", 0.999999308876633]}
+{"part": "adversary", "n": 13, "b": 4372, "maxp": 9.44547536562914e-09, "share": 0.0, "verdict": ["semantic_or_layout", 0.9999999811090488]}
+{"part": "adversary", "n": 16, "b": 1062, "maxp": 4.170759979299321e-10, "share": 1.52587890625e-05, "verdict": ["accept", -1.4471388508086127e-15]}
+{"part": "adversary", "n": 18, "b": 164632, "maxp": 5.488019118844743e-11, "share": 0.003574371337890625, "verdict": ["accept", -1.4317431790169733e-15]}
+{"part": "adversary", "n": 20, "b": 168172, "maxp": 2.7458425999696815e-14, "share": 0.18311595916748047, "verdict": ["accept", -1.4288429380644028e-15]}
+{"part": "adversary", "n": 22, "b": 3183912, "maxp": 3.7999979491792467e-14, "share": 0.22135114669799805, "verdict": null}
+{"part": "adversary", "n": 24, "b": 2237740, "maxp": 2.3257779634670515e-16, "share": 0.4739198684692383, "verdict": null}

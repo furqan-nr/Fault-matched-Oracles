@@ -14,7 +14,6 @@ environment (Python 3.11) and the 23 wheels unpacked side by side.
 | Cost per call (Qiskit 2.4.2) | `cost.py` | `cost_2.4.2.json` |
 | pytket 2.18.1 and 2.18.6 | `tket_campaign.py` | `tket_2.18.1.json`, `tket_2.18.6.json` |
 | CommutativeCancellation trigger for #16402 | `t16402.py` | (printed) |
-| Figures | `figures.py`, `draw.py` | `figures/fig1-4.png` |
 
 Reproduce:
 
@@ -22,7 +21,6 @@ Reproduce:
     python campaign_run.py                      # all stages, all releases -> campaign/
     python analyse.py                           # -> summary_campaign.json
     python finish.py                            # cost, mutants, attribution, replay
-    FMO_LAB=env FMO_SRC=../src env/base/bin/python figures.py
 
 `replay_run.py` runs each script under one release: `PYTHONPATH=env/wheels/<release>`, one thread,
 a fixed `PYTHONHASHSEED`. Oracle code is imported from `../src/cart` (unchanged from release v1.2.1).

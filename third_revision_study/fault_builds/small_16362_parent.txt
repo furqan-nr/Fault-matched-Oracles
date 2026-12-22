@@ -1,0 +1,6 @@
+2.6.0.dev0 BasicSwap no swap needed [(0, 0.1, 'out gp', 0.1), (0, 0.7, 'out gp', 0.7), (1, 0.1, 'out gp', 0.2), (1, 0.7, 'out gp', 1.4), (2, 0.1, 'out gp', 0.3), (2, 0.7, 'out gp', 2.1), (3, 0.1, 'out gp', 0.4), (3, 0.7, 'out gp', 2.8), (5, 0.1, 'out gp', 0.6), (5, 0.7, 'out gp', 4.2)]
+2.6.0.dev0 BasicSwap with swaps [(1, 'in 0.1 out', 0.2), (2, 'in 0.1 out', 0.3), (3, 'in 0.1 out', 0.4), (5, 'in 0.1 out', 0.6)]
+2.6.0.dev0 16402 P(pi)P(pi) (np.float64(1.0), 0.0)
+2.6.0.dev0 14956 single-qubit pairs with phase error []
+2.6.0.dev0 14180 controlled {sx} 1.0
+2.6.0.dev0 13916 annotated CU inverse 1.0

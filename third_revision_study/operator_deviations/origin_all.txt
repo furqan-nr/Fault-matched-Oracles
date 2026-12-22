@@ -1,0 +1,184 @@
+2.0.0 M2_block_control         object WRONG 0.9239 | definition WRONG 0.9239 | after HLS WRONG 0.9239 | transpile L0 WRONG 0.9239
+2.0.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.0 M2_annotated_block       object exact | definition none stored | after HLS WRONG 0.9239 | transpile L0 exact
+2.0.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS WRONG 0.7071 | transpile L0 WRONG 0.7071
+2.0.0 M2_seed42                object exact | definition none stored | after HLS WRONG 0.3827 | transpile L0 WRONG 0.3827
+2.0.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 WRONG 0.9768
+2.0.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.0.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.1 M2_block_control         object WRONG 0.9239 | definition WRONG 0.9239 | after HLS WRONG 0.9239 | transpile L0 WRONG 0.9239
+2.0.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.1 M2_annotated_block       object exact | definition none stored | after HLS WRONG 0.9239 | transpile L0 exact
+2.0.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS WRONG 0.7071 | transpile L0 WRONG 0.7071
+2.0.1 M2_seed42                object exact | definition none stored | after HLS WRONG 0.3827 | transpile L0 WRONG 0.3827
+2.0.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 WRONG 0.9768
+2.0.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.0.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.2 M2_block_control         object WRONG 0.9239 | definition WRONG 0.9239 | after HLS WRONG 0.9239 | transpile L0 WRONG 0.9239
+2.0.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.2 M2_annotated_block       object exact | definition none stored | after HLS WRONG 0.9239 | transpile L0 exact
+2.0.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS WRONG 0.7071 | transpile L0 WRONG 0.7071
+2.0.2 M2_seed42                object exact | definition none stored | after HLS WRONG 0.3827 | transpile L0 WRONG 0.3827
+2.0.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 WRONG 0.9768
+2.0.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.0.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.3 M2_block_control         object WRONG 0.9239 | definition WRONG 0.9239 | after HLS WRONG 0.9239 | transpile L0 WRONG 0.9239
+2.0.3 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.0.3 M2_annotated_block       object exact | definition none stored | after HLS WRONG 0.9239 | transpile L0 exact
+2.0.3 M2_annotated_SX_power2   object exact | definition none stored | after HLS WRONG 0.7071 | transpile L0 WRONG 0.7071
+2.0.3 M2_seed42                object exact | definition none stored | after HLS WRONG 0.3827 | transpile L0 WRONG 0.3827
+2.0.3 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 WRONG 0.9768
+2.0.3 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.0.3 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.1.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.1.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.2 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.1.2 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.2 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.1.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.1.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.2.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.2.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.2 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.2 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.2 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.2.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.3 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.3 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.2.3 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.3 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.3 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.3 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.2.3 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.2.3 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.3.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.3.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.3.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.3.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.4.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.4.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.2 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.4.2 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.2 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.4.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.4.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.5.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.5.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.2 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.5.2 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.2 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.5.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.5.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.0 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.0 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.0 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.0 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.0 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.0 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.0 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.6.0 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.1 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.1 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.1 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.1 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.1 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.1 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.1 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.6.1 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.2 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.2 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.2 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.2 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.2 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.2 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.2 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.6.2 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.3 M2_block_control         object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.3 M2_library_CSX           object exact | definition exact | after HLS exact | transpile L0 exact
+2.6.3 M2_annotated_block       object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.3 M2_annotated_SX_power2   object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.3 M2_seed42                object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.3 M3_annotated             object exact | definition none stored | after HLS exact | transpile L0 exact
+2.6.3 M3_eager                 object WRONG 0.9768 | definition WRONG 0.9768 | after HLS WRONG 0.9768 | transpile L0 WRONG 0.9768
+2.6.3 M3_eager_control_only    object exact | definition exact | after HLS exact | transpile L0 exact

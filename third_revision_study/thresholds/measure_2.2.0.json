@@ -1,0 +1,81 @@
+[
+{
+"fam": "blocks",
+"s": 9,
+"c": {
+"level": 3,
+"seed": 978991,
+"basis": "rzx",
+"topo": "line",
+"tseed": 106317
+},
+"v": "semantic",
+"d": 0.9999999992556717,
+"version": "2.2.0",
+"gates": 1170,
+"now": [
+"semantic",
+0.9999999992556717
+],
+"max_entry": 2.489561776080452e-05,
+"max_entry_upto_phase": 2.489561776080452e-05,
+"opnorm_upto_phase": 3.871285693247836e-05,
+"global_phase": -2.2298222313036215e-12,
+"avg_infidelity": 1.4939789405588044e-09,
+"two_q": 189,
+"max_entry_level0": 2.130311598295177e-12,
+"max_entry_level1": 2.1249502623078614e-12
+},
+{
+"fam": "runs",
+"s": 16,
+"c": {
+"level": 2,
+"seed": 335007,
+"target": 402042
+},
+"v": "semantic",
+"d": 0.999999999962582,
+"version": "2.2.0",
+"gates": 19,
+"now": [
+"semantic",
+0.999999999962582
+],
+"max_entry": 7.87173756452208e-06,
+"max_entry_upto_phase": 7.871737564659479e-06,
+"opnorm_upto_phase": 1.0991219976779527e-05,
+"global_phase": -4.768754835748293e-15,
+"avg_infidelity": 1.2080736411235193e-10,
+"two_q": 3,
+"max_entry_level0": 3.5446423829873635e-14,
+"max_entry_level1": 4.265698783853661e-15
+},
+{
+"fam": "annot",
+"s": 39,
+"c": {
+"level": 2,
+"seed": 870822,
+"basis": "cx",
+"topo": "star",
+"tseed": 819808
+},
+"v": "semantic",
+"d": 0.9999999999886885,
+"version": "2.2.0",
+"gates": 493,
+"now": [
+"semantic",
+0.9999999999886885
+],
+"max_entry": 4.758204967293051e-06,
+"max_entry_upto_phase": 4.758204663210803e-06,
+"opnorm_upto_phase": 4.75820525248471e-06,
+"global_phase": 3.0406233087265716e-13,
+"avg_infidelity": 2.2642776542625143e-11,
+"two_q": 115,
+"max_entry_level0": 7.867716312338694e-14,
+"max_entry_level1": 7.031148562901066e-14
+}
+]

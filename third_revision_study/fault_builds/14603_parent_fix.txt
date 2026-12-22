@@ -1,0 +1,10 @@
+== parent
+2.2.0 two_perms Operator(input) ok: True ['1.0=|base acc', '1.0=|base acc', '0.5X|base rej', '0.5X|base rej'] z=True same
+2.2.0 perm_swap Operator(input) ok: True ['1.0=|base acc', '1.0=|base acc', '0.5X|base rej', '0.5X|base rej'] z=True same
+parent {'blocks7': 4, 'blocks18': 2, 'blocks38': 6, 'blocks9': 0, 'blocks44': 0, 'blocks61': 0, 'annot42': 0, 'annot45': 0, 'annot29': 0}
+measured circuit: [('u', [0], []), ('measure', [1], [0]), ('measure', [0], [1])] expected: clbit 0 reads 1
+== fix
+2.2.0 two_perms Operator(input) ok: True ['1.0=|base acc', '1.0=|base acc', '1.0=|base acc', '1.0=|base acc'] z=True same
+2.2.0 perm_swap Operator(input) ok: True ['1.0=|base acc', '1.0=|base acc', '1.0=|base acc', '1.0=|base acc'] z=True same
+fix {'blocks7': 0, 'blocks18': 0, 'blocks38': 0, 'blocks9': 0, 'blocks44': 0, 'blocks61': 0, 'annot42': 0, 'annot45': 0, 'annot29': 0}
+measured circuit: [('u', [0], []), ('measure', [0], [0]), ('measure', [1], [1])] expected: clbit 0 reads 1

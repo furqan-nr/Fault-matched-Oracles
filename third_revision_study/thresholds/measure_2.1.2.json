@@ -1,0 +1,29 @@
+[
+{
+"fam": "blocks",
+"s": 9,
+"c": {
+"level": 3,
+"seed": 978991,
+"basis": "rzx",
+"topo": "line",
+"tseed": 106317
+},
+"v": "semantic",
+"d": 0.9999999992540163,
+"version": "2.1.2",
+"gates": 1168,
+"now": [
+"semantic",
+0.9999999992540162
+],
+"max_entry": 3.51772931432029e-05,
+"max_entry_upto_phase": 3.51772931432029e-05,
+"opnorm_upto_phase": 3.8704645058511266e-05,
+"global_phase": -2.2492233786734327e-12,
+"avg_infidelity": 1.4939736114882862e-09,
+"two_q": 185,
+"max_entry_level0": 2.129360855131211e-12,
+"max_entry_level1": 2.1376339988173017e-12
+}
+]

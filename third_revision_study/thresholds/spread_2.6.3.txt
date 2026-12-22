@@ -1,0 +1,21 @@
+blocks 9 overlap dev 6.9e-10 spread 1.6e-07 phase 1.1e-05 
+runs 16 overlap dev 3.7e-11 spread 1.5e-05 phase -8.6e-07 
+runs 105 overlap dev 5.9e-10 spread 1.9e-06 phase 4.5e-06 
+runs 105 overlap dev 8.6e-10 spread 2.7e-06 phase 6.3e-06 
+runs 105 overlap dev 9.9e-10 spread 1.1e-05 phase 6.8e-06 
+runs 105 overlap dev 5.9e-10 spread 1.9e-06 phase 4.5e-06 
+runs 139 overlap dev 9.9e-11 spread 8.7e-06 phase 3.7e-06 
+ctrl 157 overlap dev 7.4e-09 spread 3.4e-05 phase -6.9e-06 
+ctrl 157 overlap dev 7.4e-09 spread 3.4e-05 phase -6.9e-06 
+ctrl 157 overlap dev 7.4e-09 spread 6.0e-05 phase -3.9e-06 
+ctrl 219 overlap dev 1.4e-09 spread 8.3e-05 phase -7.0e-05 
+blocks 224 overlap dev 4.5e-10 spread 9.7e-06 phase 6.3e-06 
+runs 239 overlap dev 2.0e-10 spread 1.5e-05 phase 5.9e-06 
+runs 257 overlap dev 6.7e-10 spread 1.3e-06 phase -2.2e-05 
+ctrl 259 overlap dev 3.5e-08 spread 1.2e-04 phase -5.9e-05 EXCEEDS amended
+ctrl 259 overlap dev 3.5e-08 spread 1.2e-04 phase -5.9e-05 EXCEEDS amended
+ctrl 259 overlap dev 3.5e-08 spread 1.2e-04 phase -5.9e-05 EXCEEDS amended
+annot 278 overlap dev 1.3e-09 spread 4.1e-05 phase 2.6e-05 
+annot 278 overlap dev 1.3e-09 spread 4.1e-05 phase 2.6e-05 
+annot 278 overlap dev 5.0e-10 spread 2.8e-05 phase 7.9e-06 
+ctrl 327 overlap dev 1.9e-09 spread 2.4e-05 phase 1.9e-05 

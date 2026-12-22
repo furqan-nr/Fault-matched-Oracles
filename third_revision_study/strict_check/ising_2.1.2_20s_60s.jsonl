@@ -1,0 +1,2 @@
+{"v": "2.1.2", "s": 3, "limit": 20.0, "gates": 1334, "expanded": [578, 1338], "plain": "no_information", "t_plain": 25.11, "strict": "no_information", "t_strict": 22.61}
+{"v": "2.1.2", "s": 3, "limit": 60.0, "gates": 1334, "expanded": [578, 1338], "plain": "no_information", "t_plain": 80.63, "strict": "no_information", "t_strict": 81.71}

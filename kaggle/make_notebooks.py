@@ -60,7 +60,7 @@ def sh(cmd, log, timeout=None, env=None):
 
 def machine_manifest():
     m = {'utc_start': now(), 'account': ACCOUNT, 'python': sys.version, 'platform': platform.platform(),
-         'nproc': os.cpu_count(), 'kaggle_env': {k: v for k, v in os.environ.items() if k.startswith('KAGGLE')},
+         'nproc': os.cpu_count(), 'kaggle_env': {k: v for k, v in os.environ.items() if k.startswith('KAGGLE') and 'TOKEN' not in k},
          'config': {k: v for k, v in CONFIG.items()}}
     for name, cmd in (('lscpu', 'lscpu'), ('meminfo', 'head -5 /proc/meminfo'), ('disk', 'df -h /tmp /kaggle/working'),
                       ('pip_freeze_base', f'{sys.executable} -m pip freeze')):

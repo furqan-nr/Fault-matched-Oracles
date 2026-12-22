@@ -1,0 +1,3 @@
+Qiskit 2.6.3, CollectCliffords(matrix_based=True), circuit H - gate(angle) - H on qubit 0.
+angle 1e-3: absorbed rx, ry; kept rz, p, rzz, cp, crz, UnitaryGate(Rz)
+angle 1e-6: also absorbed cp, crz.  angle 1e-8: all absorbed.  angle 1e-2: none.

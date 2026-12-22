@@ -1,0 +1,3 @@
+{"v": "2.5.2", "s": 2, "limit": 20.0, "gates": 1298, "expanded": [578, 1302], "plain": "no_information", "t_plain": 21.69, "strict": "no_information", "t_strict": 20.79}
+{"v": "2.5.2", "s": 3, "limit": 20.0, "gates": 1307, "expanded": [578, 1311], "plain": "no_information", "t_plain": 35.14, "strict": "no_information", "t_strict": 33.37}
+{"v": "2.5.2", "s": 4, "limit": 20.0, "gates": 1209, "expanded": [578, 1213], "plain": "equivalent_up_to_global_phase", "t_plain": 2.67, "strict": "accept", "t_strict": 2.32}

@@ -1,0 +1,4 @@
+import warnings; warnings.filterwarnings("ignore"); from qiskit import QuantumCircuit; from qiskit.transpiler import PassManager; from qiskit.transpiler.passes import OptimizeSwapBeforeMeasure as O; from qiskit.quantum_info import Operator; import qiskit
+a=QuantumCircuit(2); a.x(0); a.swap(0,1); b=PassManager([O()]).run(a); print(qiskit.__version__,"no measurement:",dict(b.count_ops()),"equal up to phase:",Operator(a).equiv(Operator(b)),"layout recorded:",b.layout is not None)
+a=QuantumCircuit(2,2); a.x(0); a.swap(0,1); a.measure([0,1],[0,1]); b=PassManager([O()]).run(a); print("   measured:",[(i.operation.name,[b.find_bit(q).index for q in i.qubits],[b.find_bit(c).index for c in i.clbits]) for i in b.data])
+a=QuantumCircuit(2,1); a.x(0); a.swap(0,1); a.measure(0,0); b=PassManager([O()]).run(a); print("   one wire measured:",[(i.operation.name,[b.find_bit(q).index for q in i.qubits]) for i in b.data])

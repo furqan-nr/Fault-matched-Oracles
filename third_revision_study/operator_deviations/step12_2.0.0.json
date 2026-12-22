@@ -1,0 +1,1411 @@
+[
+ {
+  "fam": "blocks",
+  "s": 7,
+  "n": 2,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "qft",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "rzx",
+    [
+     1,
+     0
+    ],
+    [
+     "2.3561944901"
+    ],
+    "None",
+    ""
+   ],
+   [
+    "permutation",
+    [
+     0,
+     1
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "rxx",
+    [
+     0,
+     1
+    ],
+    [
+     "4.5734266835"
+    ],
+    "None",
+    ""
+   ],
+   [
+    "permutation",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "cs",
+    [
+     0,
+     1
+    ],
+    [],
+    "1",
+    ""
+   ],
+   [
+    "qft",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 0.0,
+  "indep_vs_operator_ov": 0.9999999999999997,
+  "indep_vs_operator_max": 5.551115123125783e-16,
+  "cfg": [
+   {
+    "c": {
+     "level": 0,
+     "seed": 654017,
+     "basis": "rxry_cx",
+     "topo": "dir_line",
+     "tseed": 165997,
+     "layout_method": "trivial",
+     "routing_method": "sabre"
+    },
+    "indep": [
+     "accept",
+     1.8142285564922225e-15
+    ],
+    "ov_operator_vs_indepU": 0.9999999999999987
+   },
+   {
+    "c": {
+     "level": 1,
+     "seed": 127360,
+     "basis": "ecr",
+     "topo": "line+2",
+     "tseed": 449369
+    },
+    "indep": [
+     "accept",
+     -1.39885810015257e-13
+    ]
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 360905,
+     "basis": "none",
+     "topo": "full",
+     "tseed": 756150
+    },
+    "indep": [
+     "semantic",
+     0.22982041000099673
+    ],
+    "ov_operator_vs_indepU": 0.49999999999999944
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 369429,
+     "basis": "u1u2u3",
+     "topo": "dir_line",
+     "tseed": 95572,
+     "routing_method": "basic"
+    },
+    "indep": [
+     "semantic",
+     0.22982041000099723
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999997
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 597654,
+     "basis": "rxry_cx",
+     "topo": "full",
+     "tseed": 38550,
+     "routing_method": "lookahead"
+    },
+    "indep": [
+     "semantic",
+     0.22982041000099718
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999998
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 575330,
+     "target": 208166
+    },
+    "indep": [
+     "semantic",
+     0.22982041000099646
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999999
+   }
+  ]
+ },
+ {
+  "fam": "blocks",
+  "s": 9,
+  "n": 4,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "ccircuit-195_dg",
+    [
+     3,
+     2,
+     1
+    ],
+    [],
+    "1",
+    ""
+   ],
+   [
+    "rxx",
+    [
+     0,
+     2
+    ],
+    [
+     "-10.28526161"
+    ],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 1.5707963267948966,
+  "indep_vs_operator_ov": 0.9238795325112834,
+  "indep_vs_operator_max": 0.6024993720231757,
+  "cfg": [
+   {
+    "c": {
+     "level": 2,
+     "seed": 686714,
+     "basis": "u3_cz",
+     "topo": "dir_line",
+     "tseed": 65521,
+     "routing_method": "basic",
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.9338031993982311
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112823
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 451860,
+     "basis": "ecr",
+     "topo": "dir_line",
+     "tseed": 906010
+    },
+    "indep": [
+     "semantic",
+     0.9338031993982321
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112951
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 978991,
+     "basis": "rzx",
+     "topo": "line",
+     "tseed": 106317
+    },
+    "indep": [
+     "semantic",
+     0.9338020061437264
+    ],
+    "ov_operator_vs_indepU": 0.9238795318206895
+   },
+   {
+    "c": {
+     "level": 1,
+     "seed": 734266,
+     "basis": "ion",
+     "topo": "full",
+     "tseed": 155827,
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.9338031993982289
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112803
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 236974,
+     "basis": "u1u2u3",
+     "topo": "full",
+     "tseed": 69428,
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.9338031993982475
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112837
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 90015,
+     "basis": "cx",
+     "topo": "star",
+     "tseed": 158325
+    },
+    "indep": [
+     "semantic",
+     0.9338031993984979
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112856
+   }
+  ]
+ },
+ {
+  "fam": "blocks",
+  "s": 18,
+  "n": 4,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "circuit-346",
+    [
+     2,
+     3
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "crx",
+    [
+     0,
+     1
+    ],
+    [
+     "-0.001"
+    ],
+    "1",
+    ""
+   ],
+   [
+    "qft",
+    [
+     0,
+     1
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "p",
+    [
+     1
+    ],
+    [
+     "-5.741047368"
+    ],
+    "None",
+    ""
+   ],
+   [
+    "circuit-349",
+    [
+     0,
+     1,
+     2
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "permutation",
+    [
+     3,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "ry",
+    [
+     3
+    ],
+    [
+     "12.566370614"
+    ],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 1.5707963267948966,
+  "indep_vs_operator_ov": 0.9999999999999996,
+  "indep_vs_operator_max": 3.554447978966673e-16,
+  "cfg": [
+   {
+    "c": {
+     "level": 1,
+     "seed": 437711,
+     "basis": "u_cx",
+     "topo": "dir_line",
+     "tseed": 506798
+    },
+    "indep": [
+     "accept",
+     -6.436557003279067e-15
+    ],
+    "ov_operator_vs_indepU": 0.9999999999999991
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 572415,
+     "basis": "u1u2u3",
+     "topo": "line+2",
+     "tseed": 721798,
+     "layout_method": "trivial"
+    },
+    "indep": [
+     "accept",
+     -2.4588299569015182e-15
+    ]
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 440031,
+     "basis": "u_cx",
+     "topo": "dir_line",
+     "tseed": 772669,
+     "layout_method": "trivial",
+     "routing_method": "basic"
+    },
+    "indep": [
+     "semantic",
+     0.34878608234223135
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999998
+   },
+   {
+    "c": {
+     "level": 1,
+     "seed": 295384,
+     "basis": "u3_cz",
+     "topo": "line",
+     "tseed": 938861
+    },
+    "indep": [
+     "accept",
+     2.0689312707671546e-13
+    ],
+    "ov_operator_vs_indepU": 0.9999999999999991
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 862172,
+     "basis": "rzx",
+     "topo": "line",
+     "tseed": 687509
+    },
+    "indep": [
+     "semantic",
+     0.34878608234223185
+    ],
+    "ov_operator_vs_indepU": 0.49999999999999983
+   },
+   {
+    "c": {
+     "level": 1,
+     "seed": 914624,
+     "basis": "u_cx",
+     "topo": "line",
+     "tseed": 257187,
+     "layout_method": "sabre",
+     "translation_method": "translator"
+    },
+    "indep": [
+     "accept",
+     -1.5960259505548861e-15
+    ],
+    "ov_operator_vs_indepU": 0.9999999999999996
+   }
+  ]
+ },
+ {
+  "fam": "blocks",
+  "s": 38,
+  "n": 2,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "permutation",
+    [
+     0,
+     1
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "cry",
+    [
+     0,
+     1
+    ],
+    [
+     "3.1415926535"
+    ],
+    "1",
+    ""
+   ],
+   [
+    "circuit-382_dg",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "permutation",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "qft",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 0.0,
+  "indep_vs_operator_ov": 0.9999999999999996,
+  "indep_vs_operator_max": 2.482534153247273e-16,
+  "cfg": [
+   {
+    "c": {
+     "level": 2,
+     "seed": 774215,
+     "basis": "u_cx",
+     "topo": "line+2",
+     "tseed": 683276
+    },
+    "indep": [
+     "semantic",
+     0.16270111136169485
+    ]
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 305823,
+     "basis": "cx",
+     "topo": "line+2",
+     "tseed": 438367,
+     "layout_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.16270111136169513
+    ]
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 700932,
+     "basis": "rxry_cx",
+     "topo": "full",
+     "tseed": 782142,
+     "layout_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.16270111136169485
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999998
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 558692,
+     "basis": "ecr",
+     "topo": "line",
+     "tseed": 722573
+    },
+    "indep": [
+     "semantic",
+     0.16270111558280975
+    ],
+    "ov_operator_vs_indepU": 0.499999999999996
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 725774,
+     "basis": "u1u2u3",
+     "topo": "full",
+     "tseed": 759204
+    },
+    "indep": [
+     "semantic",
+     0.1627011113616949
+    ],
+    "ov_operator_vs_indepU": 0.4999999999999998
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 423623,
+     "basis": "rzx",
+     "topo": "star",
+     "tseed": 297222,
+     "layout_method": "sabre",
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.16270111136169535
+    ],
+    "ov_operator_vs_indepU": 0.49999999999999994
+   }
+  ]
+ },
+ {
+  "fam": "blocks",
+  "s": 44,
+  "n": 4,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "ccircuit-409",
+    [
+     1,
+     0,
+     2
+    ],
+    [],
+    "1",
+    ""
+   ],
+   [
+    "xx_minus_yy",
+    [
+     3,
+     1
+    ],
+    [
+     "3.6277954802",
+     "-3.557287785"
+    ],
+    "None",
+    ""
+   ],
+   [
+    "qft",
+    [
+     3,
+     0,
+     2
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "c3sx",
+    [
+     3,
+     0,
+     1,
+     2
+    ],
+    [],
+    "7",
+    ""
+   ]
+  ],
+  "gp": 3.141592653589793,
+  "indep_vs_operator_ov": 0.9238795325112852,
+  "indep_vs_operator_max": 0.33901818269303824,
+  "cfg": [
+   {
+    "c": {
+     "level": 1,
+     "seed": 348276,
+     "basis": "u3_cz",
+     "topo": "full",
+     "tseed": 643057,
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820213
+    ],
+    "ov_operator_vs_indepU": 0.923879532511287
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 795792,
+     "basis": "ion",
+     "topo": "line",
+     "tseed": 282052
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820168
+    ],
+    "ov_operator_vs_indepU": 0.923879532511284
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 721400,
+     "basis": "ion",
+     "topo": "line+2",
+     "tseed": 810161,
+     "layout_method": "trivial"
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820168
+    ]
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 393100,
+     "target": 8038
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820186
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112875
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 240532,
+     "basis": "cx",
+     "topo": "full",
+     "tseed": 661538
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820204
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112863
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 879115,
+     "basis": "u1u2u3",
+     "topo": "full",
+     "tseed": 431768
+    },
+    "indep": [
+     "semantic",
+     0.9240791991820206
+    ],
+    "ov_operator_vs_indepU": 0.9238795325112827
+   }
+  ]
+ },
+ {
+  "fam": "blocks",
+  "s": 61,
+  "n": 4,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "ccircuit-512",
+    [
+     1,
+     0,
+     3,
+     2
+    ],
+    [],
+    "1",
+    ""
+   ],
+   [
+    "sx",
+    [
+     3
+    ],
+    [],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 3.141592653589793,
+  "indep_vs_operator_ov": 0.7071067811865464,
+  "indep_vs_operator_max": 0.9999999999999991,
+  "cfg": [
+   {
+    "c": {
+     "level": 0,
+     "seed": 313942,
+     "basis": "rzx",
+     "topo": "line",
+     "tseed": 720843,
+     "routing_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.7079970071052303
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865435
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 462161,
+     "basis": "u1u2u3",
+     "topo": "line",
+     "tseed": 961654,
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.7079970071052338
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865472
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 953529,
+     "basis": "none",
+     "topo": "line",
+     "tseed": 153006
+    },
+    "indep": [
+     "accept",
+     -5.7302596133159e-19
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865464
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 800909,
+     "basis": "ecr",
+     "topo": "full",
+     "tseed": 90807,
+     "layout_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.7079970071052317
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865482
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 235647,
+     "basis": "rxry_cx",
+     "topo": "line+2",
+     "tseed": 836582,
+     "routing_method": "basic"
+    },
+    "indep": [
+     "semantic",
+     0.7079970071052327
+    ]
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 316215,
+     "basis": "none",
+     "topo": "line",
+     "tseed": 633539,
+     "layout_method": "trivial",
+     "routing_method": "sabre"
+    },
+    "indep": [
+     "accept",
+     -5.7302596133159e-19
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865464
+   }
+  ]
+ },
+ {
+  "fam": "annot",
+  "s": 29,
+  "n": 5,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "annotated",
+    [
+     1,
+     3,
+     4
+    ],
+    [],
+    "None",
+    "[PowerModifier(power=0), PowerModifier(power=4), ControlModifier(num_ctrl_qubits=1, ctrl_state=1)]"
+   ],
+   [
+    "annotated",
+    [
+     3,
+     1
+    ],
+    [
+     "0.0"
+    ],
+    "None",
+    "[ControlModifier(num_ctrl_qubits=1, ctrl_state=0), InverseModifier()]"
+   ],
+   [
+    "cz",
+    [
+     4,
+     3
+    ],
+    [],
+    "1",
+    ""
+   ],
+   [
+    "annotated",
+    [
+     3,
+     2,
+     0,
+     4,
+     1
+    ],
+    [],
+    "None",
+    "[PowerModifier(power=4), ControlModifier(num_ctrl_qubits=1, ctrl_state=0)]"
+   ],
+   [
+    "annotated",
+    [
+     4,
+     2
+    ],
+    [
+     "0.7477506229",
+     "0.001"
+    ],
+    "None",
+    "[InverseModifier()]"
+   ],
+   [
+    "annotated",
+    [
+     0,
+     4,
+     2
+    ],
+    [
+     "-7.398574404",
+     "7.1260082230",
+     "10.886284153",
+     "-4.712388980"
+    ],
+    "None",
+    "[InverseModifier(), ControlModifier(num_ctrl_qubits=1, ctrl_state=1), InverseModifier()]"
+   ],
+   [
+    "rz",
+    [
+     1
+    ],
+    [
+     "-2.427534101"
+    ],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 0.0,
+  "indep_vs_operator_ov": 1.0,
+  "indep_vs_operator_max": 1.3877787807814457e-16,
+  "cfg": [
+   {
+    "c": {
+     "level": 2,
+     "seed": 200491,
+     "basis": "none",
+     "topo": "line",
+     "tseed": 239224,
+     "layout_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.7653585997462033
+    ],
+    "ov_operator_vs_indepU": 0.7905694150420831
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 61828,
+     "basis": "u1u2u3",
+     "topo": "star",
+     "tseed": 842502
+    },
+    "indep": [
+     "semantic",
+     0.7653585997462015
+    ],
+    "ov_operator_vs_indepU": 0.7905694150420839
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 928485,
+     "basis": "p_cp",
+     "topo": "line",
+     "tseed": 86412,
+     "routing_method": "lookahead"
+    },
+    "indep": [
+     "semantic",
+     0.7653585997459844
+    ],
+    "ov_operator_vs_indepU": 0.7905694150418703
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 395007,
+     "basis": "ecr",
+     "topo": "dir_line",
+     "tseed": 709388,
+     "layout_method": "dense"
+    },
+    "indep": [
+     "semantic",
+     0.7653585997461028
+    ],
+    "ov_operator_vs_indepU": 0.7905694150421498
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 672568,
+     "target": 750260
+    },
+    "err": "TranspilerError: 'Unable to translate the operations in the circuit: [\"ccx\"] to the backend\\'s (or manually specified) target basis: {\"rz"
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 557368,
+     "basis": "ion",
+     "topo": "line+2",
+     "tseed": 48175
+    },
+    "indep": [
+     "semantic",
+     0.7653585997461704
+    ]
+   }
+  ]
+ },
+ {
+  "fam": "annot",
+  "s": 42,
+  "n": 3,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "annotated",
+    [
+     0,
+     2
+    ],
+    [],
+    "None",
+    "[PowerModifier(power=-3)]"
+   ],
+   [
+    "annotated",
+    [
+     1
+    ],
+    [
+     "-12.56637061"
+    ],
+    "None",
+    "[PowerModifier(power=-3)]"
+   ],
+   [
+    "annotated",
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     "-9.953854161"
+    ],
+    "None",
+    "[InverseModifier(), ControlModifier(num_ctrl_qubits=1, ctrl_state=0)]"
+   ],
+   [
+    "p",
+    [
+     2
+    ],
+    [
+     "-0.785398163"
+    ],
+    "None",
+    ""
+   ],
+   [
+    "annotated",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    "[InverseModifier(), PowerModifier(power=3), ControlModifier(num_ctrl_qubits=1, ctrl_state=1)]"
+   ],
+   [
+    "h",
+    [
+     1
+    ],
+    [],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 0.0,
+  "indep_vs_operator_ov": 0.9999999999999998,
+  "indep_vs_operator_max": 1.2412670766236366e-16,
+  "cfg": [
+   {
+    "c": {
+     "level": 2,
+     "seed": 946082,
+     "basis": "u1u2u3",
+     "topo": "line",
+     "tseed": 997359,
+     "routing_method": "basic"
+    },
+    "err": "AttributeError: 'AnnotatedOperation' object has no attribute 'mutable'"
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 254717,
+     "basis": "u3_cz",
+     "topo": "star",
+     "tseed": 98844,
+     "layout_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.6464290159018083
+    ],
+    "ov_operator_vs_indepU": 0.38268343236508967
+   },
+   {
+    "c": {
+     "level": 1,
+     "seed": 512986,
+     "basis": "u3_cz",
+     "topo": "line+2",
+     "tseed": 727901,
+     "layout_method": "dense",
+     "routing_method": "sabre"
+    },
+    "indep": [
+     "semantic",
+     0.6464290159018082
+    ]
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 95732,
+     "basis": "u1u2u3",
+     "topo": "full",
+     "tseed": 56434
+    },
+    "indep": [
+     "semantic",
+     0.6464290159018086
+    ],
+    "ov_operator_vs_indepU": 0.3826834323650895
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 215789,
+     "target": 284695
+    },
+    "indep": [
+     "semantic",
+     0.6464290159018085
+    ],
+    "ov_operator_vs_indepU": 0.3826834323650894
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 541339,
+     "basis": "none",
+     "topo": "full",
+     "tseed": 411113,
+     "routing_method": "lookahead"
+    },
+    "indep": [
+     "accept",
+     -3.084197266848724e-16
+    ],
+    "ov_operator_vs_indepU": 0.38268343236508895
+   }
+  ]
+ },
+ {
+  "fam": "annot",
+  "s": 45,
+  "n": 2,
+  "version": "2.0.0",
+  "ops": [
+   [
+    "annotated",
+    [
+     0,
+     1
+    ],
+    [],
+    "None",
+    "[PowerModifier(power=3), ControlModifier(num_ctrl_qubits=1, ctrl_state=0), PowerModifier(power=2)]"
+   ],
+   [
+    "x",
+    [
+     1
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "annotated",
+    [
+     0
+    ],
+    [
+     "12.566370614"
+    ],
+    "None",
+    "[PowerModifier(power=1), InverseModifier()]"
+   ],
+   [
+    "annotated",
+    [
+     0,
+     1
+    ],
+    [
+     "3.1415926535"
+    ],
+    "None",
+    "[InverseModifier(), PowerModifier(power=1), ControlModifier(num_ctrl_qubits=1, ctrl_state=0)]"
+   ],
+   [
+    "annotated",
+    [
+     0,
+     1
+    ],
+    [
+     "-2.228412720"
+    ],
+    "None",
+    "[ControlModifier(num_ctrl_qubits=1, ctrl_state=0)]"
+   ],
+   [
+    "x",
+    [
+     0
+    ],
+    [],
+    "None",
+    ""
+   ],
+   [
+    "annotated",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    "[InverseModifier(), ControlModifier(num_ctrl_qubits=1, ctrl_state=1), PowerModifier(power=2)]"
+   ],
+   [
+    "swap",
+    [
+     1,
+     0
+    ],
+    [],
+    "None",
+    ""
+   ]
+  ],
+  "gp": 0.0,
+  "indep_vs_operator_ov": 1.0,
+  "indep_vs_operator_max": 0.0,
+  "cfg": [
+   {
+    "c": {
+     "level": 2,
+     "seed": 754527,
+     "basis": "none",
+     "topo": "full",
+     "tseed": 584820,
+     "routing_method": "basic"
+    },
+    "indep": [
+     "accept",
+     -2.0376662662478184e-17
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865475
+   },
+   {
+    "c": {
+     "level": 0,
+     "seed": 303665,
+     "basis": "none",
+     "topo": "line",
+     "tseed": 548715,
+     "layout_method": "trivial",
+     "routing_method": "sabre"
+    },
+    "indep": [
+     "accept",
+     -2.0376662662478184e-17
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865475
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 192679,
+     "target": 708759
+    },
+    "indep": [
+     "semantic",
+     0.7970247836320595
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865474
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 268459,
+     "basis": "rzx",
+     "topo": "line",
+     "tseed": 545871,
+     "translation_method": "translator"
+    },
+    "indep": [
+     "semantic",
+     0.7970247836320593
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865476
+   },
+   {
+    "c": {
+     "level": 2,
+     "seed": 19704,
+     "basis": "ecr",
+     "topo": "star",
+     "tseed": 417125
+    },
+    "indep": [
+     "semantic",
+     0.7970247836320591
+    ],
+    "ov_operator_vs_indepU": 0.7071067811865474
+   },
+   {
+    "c": {
+     "level": 3,
+     "seed": 468823,
+     "basis": "r_cz",
+     "topo": "star",
+     "tseed": 309722
+    },
+    "indep": [
+     "semantic",
+     0.7970247836320602
+    ],
+    "ov_operator_vs_indepU": 0.707106781186549
+   }
+  ]
+ }
+]

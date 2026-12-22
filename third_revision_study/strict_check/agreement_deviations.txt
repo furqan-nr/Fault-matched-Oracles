@@ -1,0 +1,11 @@
+2.2.0 blocks 5008 max entry deviation (phase removed) 1.2500002787863057e-07 phase 2.1587037712933793e-12
+2.2.0 blocks 5011 max entry deviation (phase removed) 3.125122692960856e-08 phase 1.4907398232511003e-12
+2.2.0 ctrl 5016 max entry deviation (phase removed) 1.27825000997265e-07 phase -5.706546346573358e-14
+2.2.0 blocks 5018 max entry deviation (phase removed) 5.303762719983473e-08 phase -2.844946500601981e-14
+2.5.2 blocks 5011 max entry deviation (phase removed) 3.125009197960146e-08 phase 1.5204053294137765e-12
+2.5.2 ctrl 5016 max entry deviation (phase removed) 1.2782483682157612e-07 phase 7.771561172376172e-15
+2.5.2 blocks 5018 max entry deviation (phase removed) 5.303762684560325e-08 phase -3.8330449925183757e-14
+2.5.2 unitary 5039 max entry deviation (phase removed) 8.96640720546436e-06 phase -2.9143354398680803e-15
+2.6.3 blocks 5011 max entry deviation (phase removed) 3.125009197960146e-08 phase 1.5204053294137765e-12
+2.6.3 ctrl 5016 max entry deviation (phase removed) 1.2782483682157612e-07 phase 7.771561172376172e-15
+2.6.3 blocks 5018 max entry deviation (phase removed) 5.303762684560325e-08 phase -3.8330449925183757e-14

@@ -1,0 +1,7 @@
+8 inversion 367 ('semantic_or_layout', None, 0.9921875) QCEC strict semantic_or_layout
+8 phase 0.01 367 ('semantic_or_layout', None, 0.9999998054520418) QCEC strict semantic_or_layout
+8 none 0 ('accept', 0.0, 1.0) QCEC strict accept
+16 inversion 1748 TooLarge QCEC strict no_information
+16 phase 0.01 1748 TooLarge QCEC strict no_information
+16 none 0 ('accept', 0.0, 1.0) QCEC strict accept
+20 inversion 2823 TooLarge QCEC strict no_information

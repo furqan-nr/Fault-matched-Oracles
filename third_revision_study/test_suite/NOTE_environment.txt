@@ -1,0 +1,3 @@
+Environment note, 22 Dec 2026: the first run lacked z3-solver, scikit-learn and sympy, so all tests of HoareOptimizer and TemplateOptimization were skipped. The packages were installed and only these two passes were run again. The empty results are kept in res4_missing_deps.
+
+Second correction, 22 Dec 2026: the comparison with the archived run (required by the protocol) showed 16 phase and 26 gate detections fewer. Cause: pytest 9 reports a failed unittest subTest separately and marks the test itself as passed, so the plug-in counted it as "passed". The archive did not have this problem. The whole study is repeated with pytest 8; the pytest 9 results are kept in res4_pytest9 and are not used.

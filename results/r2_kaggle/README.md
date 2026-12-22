@@ -6,6 +6,7 @@ and the package versions in `../../second_revision_study/environment/requirement
 (`COMPARISON.md` prints the kernel's Python version, 3.13; the experiments ran in the 3.11 venv.)
 
 Each `accountN/COMPARISON.md` compares every count with `../../second_revision_study/`, ignoring timing.
+In those files and in the notebooks, "the supervisor's runs" means the original runs in that folder.
 
 | Account | Study | Outcome |
 |---|---|---|

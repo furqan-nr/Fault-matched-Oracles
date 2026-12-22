@@ -1,0 +1,16 @@
+missing runs []
+PRIMARY {'eligible': 1445, 'B breaks': 3, 'C breaks': 0, 'D breaks': 3, 'A finds': 1026, 'gate finds': 1180, 'gate misses': 263, 'gate no hit': 2, 'matched': 1443, 'matched phase found': 1024, 'matched gate found': 1180, 'A misses': 419, 'B finds': 73, 'C finds': 0, 'D finds': 73}
+Substitute {'eligible': 3387, 'B breaks': 0, 'C breaks': 0, 'D breaks': 0, 'A finds': 3387, 'gate finds': 3387, 'gate misses': 0, 'gate no hit': 0, 'matched': 3387, 'matched phase found': 3387, 'matched gate found': 3387}
+passes with eligible tests 44
+equal weight A phase found 0.728 gate 0.806
+phase        eligible 1445 found 1026 (71.0%) fired 1445 found|fired 1026 (71.0%) passes 44 equal-weight 72.8%
+gate         eligible 1445 found 1180 (81.7%) fired 1443 found|fired 1180 (81.8%) passes 44 equal-weight 80.6%
+phase_small  eligible 1445 found 1026 (71.0%) fired 1445 found|fired 1026 (71.0%) passes 44 equal-weight 72.8%
+phase_pi     eligible 1445 found 1018 (70.4%) fired 1445 found|fired 1018 (70.4%) passes 44 equal-weight 69.6%
+gate_front   eligible 1445 found 1188 (82.2%) fired 1443 found|fired 1188 (82.3%) passes 44 equal-weight 81.0%
+gate_x       eligible 1445 found 1186 (82.1%) fired 1443 found|fired 1186 (82.2%) passes 44 equal-weight 81.4%
+gate_drop    eligible 1445 found 1057 (73.1%) fired 1244 found|fired 1057 (85.0%) passes 44 equal-weight 66.2%
+cond_phase   eligible 1445 found 302 (20.9%) fired 404 found|fired 302 (74.8%) passes 44 equal-weight 20.5%
+cond_gate    eligible 1445 found 342 (23.7%) fired 400 found|fired 342 (85.5%) passes 44 equal-weight 21.8%
+differs from archive in eligible count [('BasisTranslator', 'n', 32, 33), ('StarPreRouting', 'n', 16, 20)]
+archive totals 1440 1025 1175 1097 3

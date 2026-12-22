@@ -1,7 +1,8 @@
 # Fault-matched oracles for output-invisible quantum transpiler faults: reproducibility package
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam). This is release v1.5.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+(Nasir, Shah, Alam; arXiv:2609.24230) **and for its revised and extended version** on 23 Qiskit releases.
+This is release v1.6.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
@@ -29,6 +30,19 @@ source on nine real, merged Qiskit transpiler regressions (three per channel), o
 families built to each channel's own invariant, and on native pytket/tket ports of the global-phase tracker and the contract checker (synthetic faults
 only).
 
+## Start here (reviewers of the extended article)
+
+    pip install qiskit==2.6.3 numpy scipy
+    python third_revision_study/check_results.py      # recomputes the main results from the stored rows
+
+- `release_campaign/`, `kaggle/` with `results/v2/`, `second_revision_study/`, `third_revision_study/`: the studies,
+  each with its README or section below, protocols with hashes, and raw rows.
+- `third_revision_study/strict_check/strict_safe.py`: the strict equivalence check to use.
+
+The extended article corrects two statements of the earlier version that this README repeats above. Output
+equivalence rejects two of the nine faults (#14919, and #14603 with a second trigger), and the main clause of the
+contract checker is an identity in Qiskit 2.x. See `ERRATUM_v1.2.1.md`.
+
 ## What's inside
 
 - `src/cart/` — the oracle library and the minimal harness the scripts below import. This paper's own
@@ -39,13 +53,12 @@ only).
   table, the per-event from-source runner and the circuit manifests the scripts import at run time;
   `cli.py` exposes `events` and `historical-run`.
 - `scripts/` — every verification and evaluation script behind a reported number, including the
-  clean-compilation phase check (`phase_spec_check.py`), the downstream-use simulations
-  (`consequence_demo.py`) and the figure script (`make_figures.py`); see `REPRODUCE.md` for which ones
+  clean-compilation phase check (`phase_spec_check.py`), and the downstream-use simulations
+  (`consequence_demo.py`); see `REPRODUCE.md` for which ones
   you can re-run directly and which need a from-source Qiskit build.
 - `expansion/` — the post hoc replication on further faults (build and probe scripts, saved results).
 - `harvest/` — the prospective harvest of later fixes: frozen protocol, the mechanical screen and its
   frozen output, probe scripts and saved results.
-- `figures/` — Figures 1 and 2 of the manuscript (PNG and vector PDF) as drawn by `scripts/make_figures.py`.
 - `docs/` — the static mapping of the tket real faults to the contract checker.
 - `results/` — the already-executed evidence: `results/source_validation/` and the `results/sv-*/`
   directories (from-source build outputs and register/phase/DAG diffs for the nine real faults plus
@@ -68,6 +81,14 @@ only).
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
 
+## Release 1.6.0 additions
+
+- `third_revision_study/` - protocols with SHA-256 hashes, scripts and raw results of the last revision: probe in finite
+  precision and rerun of all earlier probe studies, origin of the operator deviations of release 2.0.0, thresholds,
+  parent and fix builds, second strict reference, cost of the strict check, four arms of the test-suite study,
+  first differing pass in repeated calls, `check_results.py`. See `third_revision_study/README.md`.
+- Two session values were removed from `results/v2/account1-3/machine.json`; see `CHANGELOG.md`.
+
 ## Release 1.5.0 additions
 
 - `second_revision_study/` - scripts, frozen search protocol (with SHA-256 hashes) and raw results of the
@@ -83,8 +104,8 @@ only).
 - `release_campaign/` - scripts, frozen protocol (with SHA-256 hashes) and raw results of the release campaign
   on all 23 Qiskit 2.x releases (pipeline, ancilla, single-pass and repeatability stages), the replay of the
   historical fault triggers on every release, the injected-change matrix, the two-qubit synthesis sign-fault
-  study, the sampled-mode test at 13 qubits, cost on Qiskit 2.4.2, the pytket 2.18.1/2.18.6 study, and the
-  figure scripts. See `release_campaign/README.md`.
+  study, the sampled-mode test at 13 qubits, cost on Qiskit 2.4.2, and the pytket 2.18.1/2.18.6 study.
+  See `release_campaign/README.md`.
 
 ## Release 1.3.0 additions
 
@@ -129,9 +150,6 @@ only).
     # Clean-compilation phase check (2,400 correct compilations) and downstream-use simulations
     python scripts/phase_spec_check.py
     python scripts/consequence_demo.py
-
-    # Figures 1 and 2 (numpy and matplotlib only; reads results/consequence_demo.json and results/cost_scaling_eval.json)
-    python scripts/make_figures.py
 
     # Release-wheel retro-detection breadth study (pip-installs two Qiskit releases per fix, no compiler)
     python scripts/retro_detect_release.py

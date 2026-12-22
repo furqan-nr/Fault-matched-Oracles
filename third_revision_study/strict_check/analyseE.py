@@ -1,0 +1,15 @@
+import json,statistics as st,collections,csv
+R=[json.loads(l) for l in open("partE.jsonl")]; med=lambda x,i:st.median(a[i] for a in x)
+print("rows",len(R),collections.Counter((tuple(r["plain_v"]),tuple(r["strict_v"])) for r in R)); print("unstable verdict",[(r["fam"],r["n"],r["s"],r["plain_v"],r["strict_v"]) for r in R if len(r["plain_v"])>1 or len(r["strict_v"])>1])
+ok=[r for r in R if r["strict_v"]==["accept"] or r["strict_v"]==["equivalent"]]; print("decided",len(ok))
+q=lambda r:(med(r["strict"],0)+med(r["expand"],0))/med(r["plain"],0); c=lambda r:med(r["strict"],0)/med(r["plain"],0)
+def s(x): x=sorted(x); return f"median {st.median(x):.3f} IQR {x[len(x)//4]:.3f}-{x[3*len(x)//4]:.3f} max {x[-1]:.3f} n={len(x)}"
+for t,S in(("all",ok),("plain<=0.1s",[r for r in ok if med(r["plain"],0)<=.1]),("plain>0.1s",[r for r in ok if med(r["plain"],0)>.1])): print(t,"ratio with expansion",s([q(r) for r in S]),"| checker only",s([c(r) for r in S]))
+print("expansion s",s([med(r["expand"],0) for r in ok])); d=[med(r["strict"],0)+med(r["expand"],0)-med(r["plain"],0) for r in ok]; print("difference s min",min(d),"max",max(d))
+print("spread (max/min of 5) plain",s([max(a[0] for a in r["plain"])/min(a[0] for a in r["plain"]) for r in ok]))
+print("wall/process",s([med(r["strict"],0)/med(r["strict"],1) for r in ok])); print("extra gates per pair",collections.Counter(sum(r["expanded"])-sum(r["gates"]) for r in R).most_common(12)); print("growth input gates",max((r["expanded"][0]/r["gates"][0],r["fam"],r["n"]) for r in R))
+M=collections.defaultdict(dict)
+for l in open("mem.txt"): a=l.split(); M[a[0],int(a[1])][a[2]]=int(a[-1])
+print("memory MB",{k:tuple(v.values()) for k,v in M.items() if k[1] in(8,96)}); print("largest increase strict over plain",max((v["strict"]-v["plain"],k) for k,v in M.items()))
+w=csv.writer(open("task10_cost.csv","w")); w.writerow("family n seed gates_input gates_compiled gates_input_expanded gates_compiled_expanded expand_ms plain_ms strict_ms plain_cpu_ms strict_cpu_ms plain_verdict strict_verdict repeats".split())
+for r in R: w.writerow([r["fam"],r["n"],r["s"],*r["gates"],*r["expanded"],*[round(1e3*med(r[k],0),2) for k in("expand","plain","strict")],*[round(1e3*med(r[k],1),2) for k in("plain","strict")],"|".join(r["plain_v"]),"|".join(r["strict_v"]),len(r["strict"])])

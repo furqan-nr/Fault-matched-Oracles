@@ -21,3 +21,11 @@ points to the evidence in this repository.
 5. **"Faults lived only between releases"** (`data/mining_validation/RETRO_DETECT_NOTES.md`) is
    unsound: it dates the fix, not the defect. For example the two-qubit synthesis sign error is
    present in released wheels 2.5.0-2.5.2 (`results/v2/account1/campaign/`).
+
+Added in release 1.6.0:
+
+6. **"Invisible to output equivalence" holds for seven of the nine faults, not for all nine.** With the trigger used for
+   MR-1, output equivalence rejects #14919 on releases 2.0.0-2.1.1. With two permutation gates in a row it also
+   rejects #14603 on 2.0.0-2.0.2 (`release_campaign/replay_releases.json`,
+   `third_revision_study/fault_builds/14603_parent_fix.txt`).
+7. **MR-1** is valid only when the initial layout is the identity. The released code did not test this.

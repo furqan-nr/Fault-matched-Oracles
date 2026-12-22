@@ -1,0 +1,8 @@
+2.6.3 6000 6020
+2 no compilation
+538 none|accept|accept|accept
+538 one state|semantic_or_layout|semantic_or_layout|semantic_or_layout
+538 phase|phase|phase|phase
+538 rz|semantic_or_layout|semantic_or_layout|semantic_or_layout
+532 swap|semantic_or_layout|semantic_or_layout|semantic_or_layout
+disagree 0

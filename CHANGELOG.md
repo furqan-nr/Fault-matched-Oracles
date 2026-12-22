@@ -1,3 +1,27 @@
+# Release 1.6.0 (2026-12-22)
+
+Added
+- `third_revision_study/`: protocols, scripts and raw results of the last revision of the extended article,
+  and `check_results.py` (recomputes the main results from the stored rows).
+
+Changed
+- `results/v2/account{1,2,3}/machine.json`: the values of `KAGGLE_DATA_PROXY_TOKEN` and `KAGGLE_USER_SECRETS_TOKEN`,
+  two values of the notebook session, are replaced by a note. No other field changed and no result uses them.
+  `kaggle/make_notebooks.py` and the three notebooks no longer record such variables.
+- README, REPRODUCE, CITATION and `ERRATUM_v1.2.1.md` describe the extended article.
+
+Removed
+- The scripts that draw the figures of the articles, and the drawn figures (`scripts/make_figures.py`, `figures/`,
+  `release_campaign/figures.py`, `draw.py` and `figures/`). They reproduce no result. The data behind them stay.
+
+Known limits of earlier files
+- `second_revision_study/strict_qcec.py` accepts circuits with symbolic parameters even when the stored phase is wrong.
+  Use `third_revision_study/strict_check/strict_safe.py`. No reported result is affected.
+- The probe of release 1.4.0 (two product states) misses a phase inversion on one basis state in about 12% of
+  cases at 20 qubits. All studies that used it were repeated with the revised pair, and no verdict changed.
+
+Release 1.5.0 was not published on its own. Its content is part of this release.
+
 # Release 1.5.0 (2026-12-21)
 
 Added

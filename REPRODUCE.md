@@ -1,14 +1,15 @@
 # Reproducibility package
 
 This archive accompanies the manuscript **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
-(Nasir, Shah, Alam; prepared for submission to *Scientific Reports*; this is release v1.2.1).
+(Nasir, Shah, Alam; arXiv:2609.24230) and its revised and extended version. This is release v1.6.0. Sections 1 to 9
+describe the earlier version; the later sections and `third_revision_study/` describe the extended one.
 
 - Repository: https://github.com/furqan-nr/Fault-matched-Oracles
-- Archive (DOI): [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100) (release v1.2.1, this version). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- Archive (DOI): [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100) (release v1.2.1). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - License: MIT (see `LICENSE`)
 
-This repository is the reproduction artifact only; the manuscript text is maintained separately,
-and its two figures are redrawn here by `scripts/make_figures.py`. It is independent of, and does not duplicate, the companion prevalence study's own
+This repository is the reproduction artifact only; the manuscript text and its figures are
+maintained separately. It is independent of, and does not duplicate, the companion prevalence study's own
 repository (https://github.com/furqan-nr/quantum-observability), which this paper cites once for
 its measured invisible-fault rate.
 
@@ -19,11 +20,10 @@ src/cart/oracles/     this paper's oracle implementations (contract_differ, meta
                        global_phase, semantic) and the mutation operators in
                        src/cart/events/mutations.py; the rest of src/cart/ is shared
                        harness infrastructure the scripts import at run time
-scripts/               verification/evaluation entry points and the figure script (see below)
+scripts/               verification/evaluation entry points (see below)
 results/               already-executed evidence every reported number traces to
 environment/           build/setup protocol and locked harness requirements
 expansion/ harvest/    post hoc replication and prospective harvest (scripts, protocol, saved results)
-figures/               Figures 1 and 2 (PNG and vector PDF) as drawn by scripts/make_figures.py
 docs/                  static tket real-fault mapping
 data/events/           H1-H5 historical-event ledger
 data/mining_validation/ curated mining-study files this paper's own claims cite
@@ -191,10 +191,9 @@ Table and section numbers refer to the main text and to the Supplementary Inform
 | Table 4, clean compilations (phase), 2,400 + 12, and SI Section S7.1 (Table S9) | `phase_spec_check.py` | `results/phase_spec_check.json` | anchor Qiskit 2.4.2 |
 | SI Section S2.2, composition-order probe | `composition_order_probe.py` | `results/composition_order_probe.json` (2.4.2), `results/composition_order_probe_qiskit2.5.2.json` | anchor Qiskit / 2.5.2 |
 | Results, simulated consequences (phase estimation, readout) and SI Section S7.2 (Table S10) | `consequence_demo.py` | `results/consequence_demo.json` | anchor Qiskit 2.4.2 |
-| Figure 2 and SI Table S7, cost (GHZ) and QFT/random confirmation | `cost_scaling_eval.py`, `cost_scaling_eval_v2.py`; the figure by `make_figures.py` | `results/cost_scaling_eval*.json`, `figures/fig2_cost.png`, `figures/fig2_cost.pdf` | anchor Qiskit; absolute ms are machine-dependent, ordering is the claim |
+| Figure 2 and SI Table S7, cost (GHZ) and QFT/random confirmation | `cost_scaling_eval.py`, `cost_scaling_eval_v2.py` | `results/cost_scaling_eval*.json` | anchor Qiskit; absolute ms are machine-dependent, ordering is the claim |
 | Table 5 and SI Table S8, second SDK | `tket_global_phase_port.py`, `tket_contract_port.py` | `results/tket_*.json` | pytket 2.18.1 venv |
 | tket real-fault mapping (static) | `docs/TKET_CONTRACT_FAULT_MAP.md` | n/a | n/a |
-| Figure 1 (three-stage overview with the simulated consequences) | `make_figures.py` (reads `results/consequence_demo.json`) | `figures/fig1_channels.png`, `figures/fig1_channels.pdf` | numpy, matplotlib |
 
 Clean-run check (2026-10-08, Linux, Python 3.10, qiskit 2.4.2, numpy 2.2.6): `contract_mutant_eval.py`
 (36/36, 6/6), `channel_matched_eval.py` (36/36 phase, 15 clean calls), `heldout_oracle_eval.py` (0/54, 6/6),
@@ -237,14 +236,10 @@ python scripts/consequence_demo.py        # -> results/consequence_demo.json
 - `phase_spec_check.py` compiles 2,400 correct random circuits (3-6 qubits, five input global phases of which four are nonzero, four basis settings, three topologies, optimization levels 0-3), plus 12 circuits of 13-14 qubits for the sampled tier, and runs the global-phase tracker; it also injects 36 phase offsets as a negative control. Reported in the manuscript's Table 4 and Supplementary Section S7.1 (Table S9).
 - `consequence_demo.py` runs two statevector simulations with injected discrepancies of the size seen in two historical faults (0.3 rad for #16215, pi/7 rad for #16201): six-qubit phase estimation through a compiled, controlled gate, and readout through a recorded final layout with two entries transposed. The phase-estimation estimate is the most likely discrete outcome k/64 of the counting register; the continuous phase is 0.25 + offset/(2 pi), and both are recorded in the JSON. These simulations do not run the buggy builds and use no hardware. Reported in the Results subsection "Simulated consequences for phase estimation and readout" and Supplementary Section S7.2 (Table S10).
 
-## 9. Figures - numpy and matplotlib only, seconds to run
+## 9. Figures
 
-```
-python -m pip install numpy matplotlib   # drawn with matplotlib 3.10; not part of the pinned harness lock
-python scripts/make_figures.py        # -> figures/fig1_channels.{png,pdf}, figures/fig2_cost.{png,pdf}
-```
-
-Both figures are drawn by code from stored result files, with no pasted images: Figure 1 reads `results/consequence_demo.json` (and stops with an error if its closed-form phase-estimation distribution disagrees with the probabilities stored there), and Figure 2 reads `results/cost_scaling_eval.json`. The PNG is 300 dpi and the PDF is vector. Sans-serif lettering uses Arial if installed and otherwise Liberation Sans or DejaVu Sans, so pixels can differ slightly between machines while content and layout are the same.
+The scripts that draw the figures of the articles are not part of this package since release 1.6.0. The data behind
+the figures are the result files listed above.
 
 ## 10. Release 1.3.0 experiments (Kaggle notebooks, or any Linux machine with Python 3.11+)
 
@@ -275,7 +270,6 @@ See `release_campaign/README.md`. In short:
     cd release_campaign
     bash environment/install.sh        # base env (Python 3.11) + the 23 Qiskit wheels side by side
     python campaign_run.py && python analyse.py && python finish.py
-    env/base/bin/python figures.py
 
 Expected outputs are the files already in `release_campaign/` (`summary_campaign.json`, `replay_releases.json`,
 `mutants_*.json`, `signfault_*.json`, `sampled_tier_2.4.2.json`, `cost_2.4.2.json`, `tket_*.json`).
@@ -298,3 +292,10 @@ Expected outputs are the files in `second_revision_study/runs/` and `second_revi
 Each check stops after 20 s, so a slower machine records some extra TimeoutError rows; see
 `results/r2_kaggle/README.md`.
 
+## 13. Third-revision study (release 1.6.0)
+
+    pip install qiskit==2.6.3 numpy scipy
+    python third_revision_study/check_results.py
+
+Expected last line: `all results reproduced`. The script compiles nothing. It recomputes the main results from the
+stored rows. `third_revision_study/README.md` explains how to run each study again.

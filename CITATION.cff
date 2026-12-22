@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the software (metadata below) and the accompanying paper (see preferred-citation)."
 title: "Fault-matched oracles for output-invisible quantum transpiler faults (reproducibility package)"
-version: "1.5.0"
-date-released: "2026-12-21"
+version: "1.6.0"
+date-released: "2026-12-22"
 license: MIT
 type: software
 repository-code: "https://github.com/furqan-nr/Fault-matched-Oracles"
@@ -41,7 +41,8 @@ abstract: >-
   each channel's own invariant, and on native pytket/tket ports of the global-phase tracker and the contract checker (synthetic faults only).
   The archive includes every verification script, the oracle source code, the already-executed
   result files each reported number traces to, and the environment/build protocol needed to
-  rebuild any of it from source.
+  rebuild any of it from source. Releases 1.3.0 to 1.6.0 add the studies of the revised and extended
+  version on 23 Qiskit releases, which corrects some statements above (see ERRATUM_v1.2.1.md).
 authors:
   - family-names: Nasir
     given-names: Furqan
@@ -67,4 +68,4 @@ preferred-citation:
     - family-names: Alam
       given-names: Iftikhar
   year: 2026
-  notes: "Status: prepared for submission to Scientific Reports; add journal, volume, pages, and DOI on publication."
+  notes: "Preprint, arXiv:2609.24230."

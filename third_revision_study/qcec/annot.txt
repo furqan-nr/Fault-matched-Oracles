@@ -1,0 +1,9 @@
+no annotation | default {'equivalent': 30}
+no annotation | alternating only {'not_equivalent': 30}
+no annotation | partial equivalence on {'not_equivalent': 30}
+ancillary | default {'not_equivalent': 29, 'equivalent': 1}
+ancillary | alternating only {'not_equivalent': 30}
+ancillary | partial equivalence on {'not_equivalent': 30}
+ancillary and garbage | default {'not_equivalent': 30}
+ancillary and garbage | alternating only {'not_equivalent': 30}
+ancillary and garbage | partial equivalence on {'equivalent': 30}

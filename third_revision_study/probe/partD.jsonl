@@ -1,0 +1,43 @@
+{"part": "D", "n": 8, "kind": "mcz", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "mcx", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "mcp0.3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "mcp0.01", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "rz1e-3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "rz1e-4", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 8, "kind": "rz1e-5", "S": 100, "labels": {"semantic_or_layout": 99, "phase": 1}}
+{"part": "D", "n": 10, "kind": "mcz", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "mcx", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "mcp0.3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "mcp0.01", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "rz1e-3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "rz1e-4", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 10, "kind": "rz1e-5", "S": 100, "labels": {"semantic_or_layout": 98, "accept": 1, "phase": 1}}
+{"part": "D", "n": 13, "kind": "mcz", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 13, "kind": "mcx", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 13, "kind": "mcp0.3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 13, "kind": "mcp0.01", "S": 100, "labels": {"semantic_or_layout": 93, "accept": 6, "phase": 1}}
+{"part": "D", "n": 13, "kind": "rz1e-3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 13, "kind": "rz1e-4", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 13, "kind": "rz1e-5", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "mcz", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "mcx", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "mcp0.3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "mcp0.01", "S": 100, "labels": {"semantic_or_layout": 48, "accept": 49, "phase": 3}}
+{"part": "D", "n": 16, "kind": "rz1e-3", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "rz1e-4", "S": 100, "labels": {"semantic_or_layout": 100}}
+{"part": "D", "n": 16, "kind": "rz1e-5", "S": 100, "labels": {"semantic_or_layout": 99, "accept": 1}}
+{"part": "D", "n": 18, "kind": "mcz", "S": 20, "labels": {"semantic_or_layout": 20}}
+{"part": "D", "n": 18, "kind": "mcx", "S": 20, "labels": {"semantic_or_layout": 20}}
+{"part": "D", "n": 18, "kind": "mcp0.3", "S": 20, "labels": {"semantic_or_layout": 20}}
+{"part": "D", "n": 18, "kind": "mcp0.01", "S": 20, "labels": {"accept": 17, "semantic_or_layout": 3}}
+{"part": "D", "n": 18, "kind": "rz1e-3", "S": 20, "labels": {"semantic_or_layout": 20}}
+{"part": "D", "n": 18, "kind": "rz1e-4", "S": 20, "labels": {"semantic_or_layout": 20}}
+{"part": "D", "n": 18, "kind": "rz1e-5", "S": 20, "labels": {"semantic_or_layout": 18, "accept": 2}}
+{"part": "D", "n": 20, "kind": "mcz", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "D", "n": 20, "kind": "mcx", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "D", "n": 20, "kind": "mcp0.3", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "D", "n": 20, "kind": "mcp0.01", "S": 10, "labels": {"accept": 10}}
+{"part": "D", "n": 20, "kind": "rz1e-3", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "D", "n": 20, "kind": "rz1e-4", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "D", "n": 20, "kind": "rz1e-5", "S": 10, "labels": {"semantic_or_layout": 10}}
+{"part": "Dfixed", "v": ["semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout", "semantic_or_layout"]}

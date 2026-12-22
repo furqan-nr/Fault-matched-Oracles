@@ -1,0 +1,40 @@
+{"part": "B", "n": 8, "kind": "mcz", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 8, "kind": "mcx", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 8, "kind": "mcp0.3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 8, "kind": "mcp0.01", "S": 100, "labels": {"released_k2|semantic_or_layout": 98, "haar_k2|semantic_or_layout": 100, "released_k2|accept": 2}}
+{"part": "B", "n": 8, "kind": "rz1e-3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 8, "kind": "rz1e-4", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 8, "kind": "rz3e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 99, "haar_k2|phase": 3, "haar_k2|semantic_or_layout": 96, "released_k2|phase": 1, "haar_k2|accept": 1}}
+{"part": "B", "n": 8, "kind": "rz1e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 98, "haar_k2|phase": 15, "haar_k2|semantic_or_layout": 80, "haar_k2|accept": 5, "released_k2|phase": 2}}
+{"part": "B", "n": 10, "kind": "mcz", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 10, "kind": "mcx", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 10, "kind": "mcp0.3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 10, "kind": "mcp0.01", "S": 100, "labels": {"released_k2|semantic_or_layout": 87, "haar_k2|semantic_or_layout": 100, "released_k2|accept": 12, "released_k2|phase": 1}}
+{"part": "B", "n": 10, "kind": "rz1e-3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 10, "kind": "rz1e-4", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 10, "kind": "rz3e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 99, "haar_k2|semantic_or_layout": 89, "haar_k2|phase": 11, "released_k2|phase": 1}}
+{"part": "B", "n": 10, "kind": "rz1e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 96, "haar_k2|semantic_or_layout": 68, "released_k2|phase": 4, "haar_k2|accept": 18, "haar_k2|phase": 14}}
+{"part": "B", "n": 13, "kind": "mcz", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 13, "kind": "mcx", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 13, "kind": "mcp0.3", "S": 100, "labels": {"released_k2|semantic_or_layout": 98, "haar_k2|semantic_or_layout": 100, "released_k2|accept": 2}}
+{"part": "B", "n": 13, "kind": "mcp0.01", "S": 100, "labels": {"released_k2|semantic_or_layout": 52, "haar_k2|semantic_or_layout": 98, "released_k2|accept": 48, "haar_k2|accept": 2}}
+{"part": "B", "n": 13, "kind": "rz1e-3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 13, "kind": "rz1e-4", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 13, "kind": "rz3e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 66, "haar_k2|accept": 22, "haar_k2|phase": 12}}
+{"part": "B", "n": 13, "kind": "rz1e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|accept": 82, "haar_k2|semantic_or_layout": 17, "haar_k2|phase": 1}}
+{"part": "B", "n": 16, "kind": "mcz", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 16, "kind": "mcx", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 16, "kind": "mcp0.3", "S": 100, "labels": {"released_k2|semantic_or_layout": 88, "haar_k2|semantic_or_layout": 100, "released_k2|accept": 12}}
+{"part": "B", "n": 16, "kind": "mcp0.01", "S": 100, "labels": {"released_k2|semantic_or_layout": 27, "haar_k2|semantic_or_layout": 66, "released_k2|accept": 73, "haar_k2|phase": 6, "haar_k2|accept": 28}}
+{"part": "B", "n": 16, "kind": "rz1e-3", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 16, "kind": "rz1e-4", "S": 100, "labels": {"released_k2|semantic_or_layout": 100, "haar_k2|semantic_or_layout": 100}}
+{"part": "B", "n": 16, "kind": "rz3e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 99, "haar_k2|semantic_or_layout": 33, "haar_k2|accept": 66, "haar_k2|phase": 1, "released_k2|phase": 1}}
+{"part": "B", "n": 16, "kind": "rz1e-5", "S": 100, "labels": {"released_k2|semantic_or_layout": 99, "haar_k2|accept": 100, "released_k2|phase": 1}}
+{"part": "B", "n": 18, "kind": "mcz", "S": 20, "labels": {"released_k2|semantic_or_layout": 17, "haar_k2|semantic_or_layout": 20, "released_k2|accept": 3}}
+{"part": "B", "n": 18, "kind": "mcx", "S": 20, "labels": {"released_k2|semantic_or_layout": 18, "haar_k2|semantic_or_layout": 20, "released_k2|accept": 2}}
+{"part": "B", "n": 18, "kind": "mcp0.3", "S": 20, "labels": {"released_k2|semantic_or_layout": 15, "haar_k2|semantic_or_layout": 20, "released_k2|accept": 5}}
+{"part": "B", "n": 18, "kind": "mcp0.01", "S": 20, "labels": {"released_k2|accept": 20, "haar_k2|accept": 15, "haar_k2|semantic_or_layout": 4, "haar_k2|phase": 1}}
+{"part": "B", "n": 18, "kind": "rz1e-3", "S": 20, "labels": {"released_k2|semantic_or_layout": 20, "haar_k2|semantic_or_layout": 20}}
+{"part": "B", "n": 18, "kind": "rz1e-4", "S": 20, "labels": {"released_k2|semantic_or_layout": 20, "haar_k2|semantic_or_layout": 20}}
+{"part": "B", "n": 18, "kind": "rz3e-5", "S": 20, "labels": {"released_k2|semantic_or_layout": 20, "haar_k2|accept": 20}}
+{"part": "B", "n": 18, "kind": "rz1e-5", "S": 20, "labels": {"released_k2|semantic_or_layout": 19, "haar_k2|accept": 20, "released_k2|phase": 1}}

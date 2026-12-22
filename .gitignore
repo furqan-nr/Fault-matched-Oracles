@@ -52,3 +52,7 @@ expansion/_builds/
 
 # --- release 1.4.0: environment built by release_campaign/environment/install.sh ---
 release_campaign/env/
+
+# --- release 1.6.0: unpacked archives ---
+third_revision_study/test_suite/res4/
+third_revision_study/probe/rc_v3/out/
