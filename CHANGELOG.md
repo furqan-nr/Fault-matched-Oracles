@@ -1,4 +1,4 @@
-# Release 1.6.0 (2026-12-22)
+# Release 1.6.0 (2026-12-22, DOI 10.5281/zenodo.25531961)
 
 Added
 - `third_revision_study/`: protocols, scripts and raw results of the last revision of the extended article,
