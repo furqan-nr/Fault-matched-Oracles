@@ -1,0 +1,5 @@
+5a0dce5b64ecbfb9b6b98a9c80616501b4410516ab73ea35abdc39f6cefc4d05  remedy.py
+4aeb049ceb05b6d22359b24565e730269891545f9637f287a49063710f919738  circuits.json
+8a7f9cdd7eb2e938bdc62ac681f239bad29219e9aba1a5ec62c8672488ddb466  adapters.py
+39c48176c2f32da9de96911b17d7a1e154de9fadb05beeed43dc4077160934b2  circuits_portable.json
+# remedy.py and circuits.json hashed 2026-12-23T17:39:45Z, adapters 2026-12-23T17:49:37Z. Before this, a first list of Qiskit phase fixes had been compiled (17:05Z) and one run had been started; see section 9 of the registration.

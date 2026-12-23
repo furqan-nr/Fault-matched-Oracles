@@ -2,7 +2,7 @@
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
 (Nasir, Shah, Alam; arXiv:2609.24230) **and for its revised and extended version** on 23 Qiskit releases.
-This is release v1.6.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+This is release v1.7.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
@@ -80,6 +80,12 @@ contract checker is an identity in Qiskit 2.x. See `ERRATUM_v1.2.1.md`.
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Release 1.7.0 additions
+
+- `confirmatory_study/` - registration of a confirmatory study with its decision rule, and the frozen test circuits and
+  comparison with SHA-256 hashes. Published before the fault list is compiled and before any run. It contains no results.
+  See `confirmatory_study/README.md`.
 
 ## Release 1.6.0 additions
 

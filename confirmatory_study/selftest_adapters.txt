@@ -1,0 +1,9 @@
+tket equal to Qiskit with phase: 500 of 500, largest entry difference 1.4e-15
+numpy==2.5.5
+pytket==2.18.6
+cirq_ equal to Qiskit with phase: 500 of 500, largest entry difference 1.4e-15
+cirq-core==1.8.0
+numpy==2.5.5
+penny equal to Qiskit with phase: 500 of 500, largest entry difference 1.4e-15
+numpy==2.5.5
+pennylane==0.45.1

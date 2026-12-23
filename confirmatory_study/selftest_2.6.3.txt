@@ -1,0 +1,6 @@
+BasicSwap strict True 500
+CommutativeCancellation strict True 500
+identity strict True 500
+level 2 strict True 500
+phase 0.01 added strict False 500
+phase 0.01 added usual True 500

@@ -1,3 +1,9 @@
+# Release 1.7.0 (2026-12-23)
+
+Added
+- `confirmatory_study/`: registration of a confirmatory study and its frozen test circuits and comparison, with hashes.
+  No results. Nothing else changed.
+
 # Release 1.6.0 (2026-12-22, DOI 10.5281/zenodo.25531961)
 
 Added
