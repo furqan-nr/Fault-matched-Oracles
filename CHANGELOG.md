@@ -1,4 +1,10 @@
-# Release 1.7.0 (2026-12-23)
+# Release 1.8.0 (2026-12-24)
+
+Added
+- `confirmatory_study/lists/`: the full list of real faults with every exclusion, the list of mutant candidates, and the
+  builds and calls of the confirmatory study. No results. The registration and the frozen files are unchanged.
+
+# Release 1.7.0 (2026-12-23, DOI 10.5281/zenodo.25577340)
 
 Added
 - `confirmatory_study/`: registration of a confirmatory study and its frozen test circuits and comparison, with hashes.

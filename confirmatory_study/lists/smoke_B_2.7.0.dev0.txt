@@ -1,0 +1,42 @@
+Qiskit 2.7.0.dev0
+basic_approximations.rs | SolovayKitaev | 0 | {'different': 33, 'equal': 7}
+math.rs | SolovayKitaev | 0 | {'different': 33, 'equal': 7}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 0 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 1 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 2 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 3 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 4 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 5 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 6 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 7 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 8 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 9 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 10 | {'equal': 40}
+euler_one_qubit_decomposer.rs | Optimize1qGatesDecomposition | 11 | {'equal': 40}
+sim.rs | sim_unitary_circuit | 0 | {'equal': 40}
+two_qubit.rs | ConsolidateBlocks | 0 | {'equal': 40}
+mcx.rs | HighLevelSynthesis | 0 | {'equal': 40}
+ross_selinger.rs | SynthesizeRZRotations | 0 | {'equal': 40}
+basis_decomposer.rs | TwoQubitBasisDecomposer | 0 | {'equal': 10, 'refused': 30} | ValueError: takes a two-qubit operator
+basis_decomposer.rs | TwoQubitBasisDecomposer | 1 | {'equal': 10, 'refused': 30} | ValueError: takes a two-qubit operator
+basis_decomposer.rs | TwoQubitBasisDecomposer | 2 | {'equal': 40}
+controlled_u_decomposer.rs | TwoQubitControlledUDecomposer | 0 | {'equal': 10, 'refused': 30} | ValueError: takes a two-qubit operator
+weyl_decomposition.rs | TwoQubitWeylDecomposition | 0 | {'equal': 10, 'refused': 30} | ValueError: takes a two-qubit operator
+commutation_checker.rs | CommutativeInverseCancellation | 0 | {'equal': 40}
+commutation_cancellation.rs | CommutativeCancellation | 0 | {'equal': 40}
+consolidate_blocks.rs | ConsolidateBlocks | 0 | {'equal': 40}
+convert_to_pauli_rotations.rs | ConvertToPauliRotations | 0 | {'equal': 40}
+gate_direction.rs | GateDirection | 0 | {'equal': 40}
+high_level_synthesis.rs | HighLevelSynthesis | 0 | {'equal': 40}
+litinski_transformation.rs | LitinskiTransformation | 0 | {'equal': 40}
+optimize_clifford_t.rs | OptimizeCliffordT | 0 | {'equal': 40}
+split_2q_unitaries.rs | Split2QUnitaries | 0 | {'equal': 40}
+substitute_pi4_rotations.rs | SubstitutePi4Rotations | 0 | {'equal': 40}
+mod.rs | UnitarySynthesis | 0 | {'equal': 40}
+decompose.py | Decompose | 0 | {'equal': 40}
+optimize_1q_gates.py | Optimize1qGates | 0 | {'phase only': 31, 'equal': 9}
+optimize_annotated.py | OptimizeAnnotated | 0 | {'equal': 40}
+commuting_2q_gate_router.py | Commuting2qGateRouter | 0 | {'equal': 40}
+dynamical_decoupling.py | PadDynamicalDecoupling | 0 | {'equal': 40}
+hls_plugins.py | HighLevelSynthesis | 0 | {'equal': 40}
+unroll_forloops.py | UnrollForLoops | 0 | {'equal': 40}

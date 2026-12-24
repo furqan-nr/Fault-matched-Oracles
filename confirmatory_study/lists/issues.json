@@ -1,0 +1,1523 @@
+[
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17795,
+  "title": "`DAGDependency.copy()` drops `qubits`, `clbits`, `global_phase` and `metadata`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17797,
+  "title": "Optimize1qGates drops the global phase of two U3 gates, changing the controlled circuit",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17437,
+  "title": "PadDynamicalDecoupling with a one-gate sequence changes the global phase",
+  "state": "open",
+  "reason": null,
+  "created": "2026-11-05",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7167,
+  "title": "Problems with global phase",
+  "state": "open",
+  "reason": null,
+  "created": "2021-10-20",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 12114,
+  "title": "QASM3 and global phase when using dumps() and loads()",
+  "state": "open",
+  "reason": null,
+  "created": "2024-03-25",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17728,
+  "title": "remove_final_measurements can empty the original circuit when a local variable is present",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-05",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17873,
+  "title": "HoareOptimizer removes two controlled unitaries whose product is a controlled phase",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-21",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17867,
+  "title": "StatePreparation silently flips signs or raises ValueError (\"Input matrix is not unitary\") when amplitudes ~1e-8 are present",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-20",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 4949,
+  "title": "QuantumCircuit.diagonal does not provide global phase when it is used in a controlling circuit",
+  "state": "open",
+  "reason": null,
+  "created": "2020-08-19",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17518,
+  "title": "Expose structural inspection of symbolic `QkParam` expressions",
+  "state": "open",
+  "reason": null,
+  "created": "2026-11-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15868,
+  "title": "Remove redundant PBC rotations before measure",
+  "state": "open",
+  "reason": "reopened",
+  "created": "2026-03-24",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16520,
+  "title": "Parametrized Transpilation Gets Stuck in `BasisTranslator`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-07-02",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15465,
+  "title": "`Isometry` is phase-incorrect for `[-1,0]`",
+  "state": "open",
+  "reason": null,
+  "created": "2025-12-18",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14469,
+  "title": "Enhancing `zz_feature_map` with RZZ gate support for fractional gates",
+  "state": "open",
+  "reason": null,
+  "created": "2025-05-27",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 8287,
+  "title": "Remaining non-uniqueness of certain special cases of TwoQubitWeylDecomposition",
+  "state": "open",
+  "reason": null,
+  "created": "2022-07-01",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16864,
+  "title": "`TwoQubitPeepholeOptimization` applies a fidelity cutoff with `approximation_degree=1.0`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-08-28",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16814,
+  "title": "Introduce QPY 19 that more closely mirrors Rust data model",
+  "state": "open",
+  "reason": null,
+  "created": "2026-08-21",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 13431,
+  "title": "Suboptimal optimization result of consecutive RZZ gates with optimization level 2 and 3",
+  "state": "open",
+  "reason": null,
+  "created": "2024-11-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17217,
+  "title": "PanicException: overflow in ParameterExpression arithmetic",
+  "state": "open",
+  "reason": null,
+  "created": "2026-10-14",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 3829,
+  "title": "Allow to implement gates up to relative phase",
+  "state": "open",
+  "reason": null,
+  "created": "2020-02-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17260,
+  "title": "Enhance stability of `TwoQubitBasisDecomposer`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-10-18",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14318,
+  "title": "Invoke a transpiler plugin for fractional gates with target",
+  "state": "open",
+  "reason": null,
+  "created": "2025-05-08",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 8594,
+  "title": "Add good __repr__ methods to all public classes",
+  "state": "open",
+  "reason": null,
+  "created": "2022-08-22",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17306,
+  "title": "BasisTranslator exponentially slow on parameterized `u` + `cx` with `cz` target (regression in 2.6.0)",
+  "state": "open",
+  "reason": null,
+  "created": "2026-10-23",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 9962,
+  "title": "Support zero-operand instructions in circuit drawers",
+  "state": "open",
+  "reason": null,
+  "created": "2023-04-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17743,
+  "title": "Pauli.__setitem__ gives a wrong global phase when it overwrites a Y factor (Pauli('IIYI')[[1]] = 'I' gives -i*IIII)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-12-08",
+  "closed": "2026-12-14"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15168,
+  "title": "Gate labels are translated odd by transpiler",
+  "state": "open",
+  "reason": null,
+  "created": "2025-10-12",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7770,
+  "title": "Deterministic different output distributions with semantically equivalent circuits",
+  "state": "open",
+  "reason": null,
+  "created": "2022-03-13",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17401,
+  "title": "`TwoQubitWeylDecomposition.circuit()` has the wrong global phase for about half of all unitaries",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-03",
+  "closed": "2026-11-10"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 13455,
+  "title": "Optimize parameterized UGate into 1 RXGate + 2 RZGate",
+  "state": "open",
+  "reason": null,
+  "created": "2024-11-19",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17725,
+  "title": "reverse_bits loses a classical variable needed for OpenQASM 3 export",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-12-05",
+  "closed": "2026-12-14"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14122,
+  "title": "Add `LightCone` pass to init stage for optimization level 2 and 3",
+  "state": "open",
+  "reason": null,
+  "created": "2025-03-28",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16689,
+  "title": "StatePreparation unitary matrix composition accumulates exponential $L_2$ error as qubit count increases",
+  "state": "open",
+  "reason": null,
+  "created": "2026-07-31",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 13285,
+  "title": "Add an efficient circuit synthesis for a special pattern `exp(-it (IZZ + ZZI + ZZZ))`",
+  "state": "open",
+  "reason": null,
+  "created": "2024-10-07",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14350,
+  "title": "Change in `UnitarySynthesis` for Rxx basis between 1.3 and 2.0",
+  "state": "open",
+  "reason": null,
+  "created": "2025-05-12",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17451,
+  "title": "Operator.equiv method might be better",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-07",
+  "closed": "2026-11-14"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14678,
+  "title": "Add some method to tell HLS a qubit is clean after synthesis.",
+  "state": "open",
+  "reason": null,
+  "created": "2025-06-30",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14310,
+  "title": "Qiskit QASM 3.0 dump function generates a gate named \"unitary\" causing runtime crash when reloading the code",
+  "state": "open",
+  "reason": null,
+  "created": "2025-05-07",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16189,
+  "title": "Qiskit unable to draw() a circuit that contains a GlobalPhaseGate",
+  "state": "open",
+  "reason": null,
+  "created": "2026-05-15",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17315,
+  "title": "CommutativeCancellation drops small rotations",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-10-25",
+  "closed": "2026-10-28"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14028,
+  "title": "Improve Statevector performance",
+  "state": "open",
+  "reason": null,
+  "created": "2025-03-14",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17450,
+  "title": "Operator.equiv logic fails for some cases",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-07",
+  "closed": "2026-11-07"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17402,
+  "title": "Clifford(PermutationGate(...)).compose(...) gives a wrong Clifford (int64 tableau)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-03",
+  "closed": "2026-11-10"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17036,
+  "title": "qs_decomposition panics (capacity overflow) on a 1x1 unitary: usize underflow in gate-count bound in qsd.rs",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-09-23",
+  "closed": "2026-10-13"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 6435,
+  "title": "u gate matrix representation check",
+  "state": "closed",
+  "reason": "not_planned",
+  "created": "2021-05-18",
+  "closed": "2026-11-03"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15086,
+  "title": "Zhang's algorithm for optimizing Pauli rotations",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-09-26",
+  "closed": "2026-12-03"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17057,
+  "title": "Two-qubit synthesis to [\"cx\", \"rz\", \"sx\", \"x\"] returns a wrong circuit (1 - F_avg \u2248 0.07) near the two-CX boundary",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-09-26",
+  "closed": "2026-10-15"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16181,
+  "title": "QuantumCircuit.to_instruction(parameter_map=...) does not apply parameter_map to definition.global_phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-14",
+  "closed": "2026-09-07"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16271,
+  "title": "`BasicSwap` silently inflates circuit `global_phase`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-26",
+  "closed": "2026-07-23"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16723,
+  "title": "Rust circuit drawer panics when given an empty circuit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-08-09",
+  "closed": "2026-10-13"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16861,
+  "title": "`SubstitutePi4Rotations` violates the fidelity threshold for large finite angles",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-08-28",
+  "closed": "2026-08-29"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7041,
+  "title": "Synthesis efficiency for extended_stabilizer simulator",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-09-19",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 6165,
+  "title": "Removing U1 U2, and U3 (low level) ",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-04-06",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7514,
+  "title": "Consolidation of qiskit and Quantum Composer visualizations",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-01-11",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 9044,
+  "title": "`QuantumCircuit.__eq__` lacks a docstring",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-10-31",
+  "closed": "2026-10-08"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 8296,
+  "title": "qasm import fails for circuit exported with Qiskit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-07-05",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16166,
+  "title": "dagdependency_to_circuit() drops DAGDependency.global_phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-11",
+  "closed": "2026-06-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 12363,
+  "title": "transpiler introduces non-clifford gates in a purely clifford circuit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-05-07",
+  "closed": "2026-10-11"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16676,
+  "title": "Segfault (stack overflow in `SymbolExpr::eval`) during `optimization_level=3` transpile of a parameterized circuit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-07-28",
+  "closed": "2026-08-12"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 4159,
+  "title": "TwoQubitWeylDecomposition: failed to diagonalize M2",
+  "state": "open",
+  "reason": "reopened",
+  "created": "2020-04-14",
+  "closed": ""
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7182,
+  "title": "Confusing error decomposing an instruction out of the basis in its definition",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-10-26",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16377,
+  "title": "`CommutativeCancellation` incorrectly adds spurious global phase to P/U1 gates accumulating to 2\u03c0",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-06-05",
+  "closed": "2026-07-01"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7033,
+  "title": "Transpiler effiency bug in synthesis",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-09-17",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16631,
+  "title": "Add transpiler layout/permutation contract assertions to CI (catch metadata regressions that output-equivalence checks miss)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-07-21",
+  "closed": "2026-07-21"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 6719,
+  "title": "transpiler changes the state generated by circ.uc with up_to_diagonal=True.",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-07-12",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16205,
+  "title": "`Commuting2qGateRouter` silently inflates circuit `global_phase`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-18",
+  "closed": "2026-05-21"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15830,
+  "title": "Incorrect statement about consistency between Qiskit `UGate` and OpenQASM 3 `U` definition",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-03-18",
+  "closed": "2026-08-14"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7042,
+  "title": "transpiler bug encountered",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-09-20",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16185,
+  "title": "UnrollForLoops adds loop-body global_phase one extra time",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-14",
+  "closed": "2026-05-21"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 7114,
+  "title": "Trying to control a custom gate calls unroll and raises an error ",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-10-11",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15324,
+  "title": "Expose ``qk_{circuit, dag}_global_phase`` in the C API",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-11-11",
+  "closed": "2026-05-27"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15750,
+  "title": "Statevector.evolve partially modifies the original variable for some instructions with global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-03-04",
+  "closed": "2026-06-05"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14514,
+  "title": "The unitary of circuit changed after setting to different optimization levels",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-06-01",
+  "closed": "2026-07-28"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 5692,
+  "title": "Equivalence checker",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-01-24",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15969,
+  "title": "SparseObservable support for PauliProductRotation Gates",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-04-08",
+  "closed": "2026-07-14"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 6974,
+  "title": "Template optimization fails to recognize simpler circuit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-09-02",
+  "closed": "2026-09-06"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16524,
+  "title": "PhaseOracleGate (All 1s)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-07-02",
+  "closed": "2026-07-07"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14537,
+  "title": "`TemplateOptimization` ignores the global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-06-05",
+  "closed": "2026-04-10"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 5975,
+  "title": "AE Circuits produce spurrious phase kickback ",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-03-05",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16594,
+  "title": "CommutativeCancellation cancels an sxdg\u00b7sxdg pair that equals X, giving wrong results at optimization_level \u2265 2",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-07-16",
+  "closed": "2026-07-20"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16462,
+  "title": "2.5.0rc1 fails to apply `FoldRzzAngle` transpiler plugin",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-06-22",
+  "closed": "2026-06-24"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 11992,
+  "title": "QPY serialization inconsistency for a circuit containing U2Gate.power().control()",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-03-12",
+  "closed": "2026-06-29"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 6617,
+  "title": "transpile may produce wrong results when coupling restraints are present. Example ccx ",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2021-06-21",
+  "closed": "2026-09-18"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14786,
+  "title": "Potential infinite loop in `ParameterExpression.__str__` method",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-07-25",
+  "closed": "2026-06-22"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16410,
+  "title": "OptimizeAnnotated changes the circuit unitary when combining nested ControlModifiers with different ctrl_state",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-06-11",
+  "closed": "2026-06-15"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14538,
+  "title": "Template `clifford_6_4` does not perform the identity",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-06-05",
+  "closed": "2026-05-07"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16036,
+  "title": "Improve single-qubit gate count in `TwoQubitControlledUDecomposer`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-04-15",
+  "closed": "2026-05-12"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16053,
+  "title": "[2.4.0] PyO3 PanicException in RemoveIdentityEquivalent: \"Cannot clone pointer into Python heap without the thread being attached\"",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-04-16",
+  "closed": "2026-04-17"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 16100,
+  "title": "Incorrect circuit semantics after transpilation (op=2/3)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-04-28",
+  "closed": "2026-04-28"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15493,
+  "title": "plot_state_qsphere Phase Anchor is sensitive to scipy.linalg.eigh noise, causing arbitrary rotation of symmetric states",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-01-02",
+  "closed": "2026-01-09"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15610,
+  "title": "`qiskit.circuit.Gate.control()` broken in Qiskit 2.3.0",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-01-27",
+  "closed": "2026-03-12"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 4687,
+  "title": "make synthesis algorithms phase correct",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2020-07-13",
+  "closed": "2025-12-17"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 8509,
+  "title": "Fake backends ignore errors related to basis gates or number of qubits",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-08-10",
+  "closed": "2026-01-15"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 11676,
+  "title": "TestTwoQubitWeylDecompositionSpecialization test failures in CI",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-01-30",
+  "closed": "2025-12-02"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15309,
+  "title": "Add a transpiler pass to converts rotations to simpler standard gates",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-11-07",
+  "closed": "2025-11-26"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15222,
+  "title": "Add DAG copy empty like to the C API.",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-10-20",
+  "closed": "2025-12-03"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 13621,
+  "title": "Add `Statevector.from_circuit` to mirror `Operator.from_circuit`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-01-07",
+  "closed": "2025-12-11"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14031,
+  "title": "`zz_feature_map` displays qubits in a wrong way with Qiskit 1.4.x",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-03-16",
+  "closed": "2025-10-08"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14729,
+  "title": "Transpile with seed_transpiler doesn't yield the same circuit",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-07-14",
+  "closed": "2025-07-15"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 9552,
+  "title": "Global phase on Solovay-Kitaev decomposition seems wrong",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2023-02-08",
+  "closed": "2025-05-05"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 13085,
+  "title": "Documentation link anchors are not in the best place for some `autoattribute`s",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-09-04",
+  "closed": "2025-08-13"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14653,
+  "title": "Significant performance regression of transpilation in 2.1.0 compared to 2.0.2",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-06-23",
+  "closed": "2025-07-11"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14413,
+  "title": "Transpilation result of RZZ gate by Qiskit 2.0 is less optimal compared with Qiskit 1.4",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-05-21",
+  "closed": "2025-05-21"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14074,
+  "title": "Transplie Rx introduce an incorrect global phase.",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-03-24",
+  "closed": "2025-03-25"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14690,
+  "title": "Enhance synthesis of controlled gates",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-07-04",
+  "closed": "2025-08-25"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14343,
+  "title": "UnitarySynthesis does not respect synth_gates",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-05-10",
+  "closed": "2025-05-12"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 14384,
+  "title": "`swap` gate with optimization can cause miscompilation",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-05-16",
+  "closed": "2025-05-20"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 17223,
+  "title": "`inverse()` of a controlled `CUGate` drops the phase parameter \u03b3",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-10-15",
+  "closed": "2026-10-21"
+ },
+ {
+  "repo": "Qiskit/qiskit",
+  "n": 15284,
+  "title": "Deserialization of SerializableGateSequence allows creation of invalid objects",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-10-31",
+  "closed": "2025-10-31"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 1333,
+  "title": "Deprecate global `phase` property of a `Circuit`",
+  "state": "open",
+  "reason": null,
+  "created": "2024-04-10",
+  "closed": ""
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2283,
+  "title": "`ZXGraphlikeOptimisation` discards the circuit's global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-29",
+  "closed": "2026-12-09"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2282,
+  "title": "`test_controlled_TermSequenceBox_logging` and `test_symbolic_ops` fail when another test runs first",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-28",
+  "closed": "2026-12-08"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2236,
+  "title": "`ZXGraphlikeOptimisation` produces non-equivalent circuits",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-09-18",
+  "closed": "2026-09-21"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2232,
+  "title": "A self-cancelling gate pair exposes a potential missed optimization in `FullPeepholeOptimise`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-09-15",
+  "closed": "2026-09-15"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2169,
+  "title": "Wrong result from `PeepholeOptimise2Q`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-21",
+  "closed": "2026-05-22"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 2167,
+  "title": "`GreedyPauliSimp` changes circuit semantics",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-05-20",
+  "closed": "2026-05-26"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 1984,
+  "title": "Improve Clifford check for `PhasedX` (and `NPhasedX`) gates",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-07-22",
+  "closed": "2025-07-23"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 1922,
+  "title": "Bugs in get_unitary() or FullPeepholeOptimise()",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-05-29",
+  "closed": "2025-05-31"
+ },
+ {
+  "repo": "quantinuum/tket",
+  "n": 1824,
+  "title": "Possible typo(s) in the documentation",
+  "state": "open",
+  "reason": null,
+  "created": "2025-03-27",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8670,
+  "title": "`stratified_circuit` drops zero-qubit operations such as `global_phase_operation`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-16",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8669,
+  "title": "`cirq.unitary` of a `CircuitOperation` containing a global phase operation raises `ValueError`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-16",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8671,
+  "title": "`DensityMatrixSimulator` crashes on circuits with zero-qubit operations (e.g. `global_phase_operation`)",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-16",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8542,
+  "title": "`circuit_from_qasm`: `cu3(theta, ...)` gets a -1 phase on the control's |1> branch when theta mod 4pi is in [2pi, 4pi)",
+  "state": "open",
+  "reason": null,
+  "created": "2026-11-24",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8543,
+  "title": "`circuit_from_qasm` imports `rc3x` as a 4-qubit `MatrixGate` that `cirq.qasm()` cannot export",
+  "state": "open",
+  "reason": null,
+  "created": "2026-11-24",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 1731,
+  "title": "Switch from using globalshift to using individual phases for each eigenspace",
+  "state": "open",
+  "reason": null,
+  "created": "2019-06-19",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8421,
+  "title": "`SqrtCZGaugeTransformer` changes the unitary of \u221aCZ gates that are not literally `CZ**0.5` (e.g. `ControlledGate(S)`, OpenQASM `cp(pi/2)`)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-10-09",
+  "closed": "2026-11-21"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8552,
+  "title": "ThreeQubitDiagonalGate decomposition changes the unitary for some qubit orders",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-11-29",
+  "closed": "2026-12-10"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8419,
+  "title": "cirq.unitary returns wrong matrix when control_values contains True/False",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-10-08",
+  "closed": "2026-11-20"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8362,
+  "title": "`TwoQubitGateTabulation` returns an `actual_gate` inconsistent with its `local_unitaries` up to a global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-09-20",
+  "closed": "2026-10-12"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 5834,
+  "title": "`cirq.Simulator()` drops global phase after measurement?",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-08-22",
+  "closed": "2022-09-01"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 5959,
+  "title": "Incorrect unitary of controlled QasmUGate?",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2022-12-11",
+  "closed": "2025-11-05"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6598,
+  "title": "Create a gate to represent a PauliRotation",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-05-14",
+  "closed": "2026-11-24"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6101,
+  "title": "Add support to `cirq.unitary(val)` to compute a reduced unitary when `val`s decomposition can allocate new qubits",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2023-05-20",
+  "closed": "2023-07-14"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6807,
+  "title": "spin_echoes.ipynb references a removed optimizer",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-11-21",
+  "closed": "2026-06-17"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 3597,
+  "title": "cirq.X and cirq.X**(-1) render the same in text diagrams",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2020-12-09",
+  "closed": "2026-03-23"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8013,
+  "title": "[Tests][CI] contrib LaTeX tests fail instead of skipping when dependencies missing",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-04-02",
+  "closed": "2026-04-10"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7634,
+  "title": "Native Support for U3 Gate",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-09-04",
+  "closed": "2025-10-30"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7238,
+  "title": "Simplify decomposition of controlled eigengates with global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-04-08",
+  "closed": "2025-06-25"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6946,
+  "title": "PauliString.after() crashes for Clifford gate PhXZ(a=0.25,x=-1,z=0) in _decompose_into_cliffords ",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-01-13",
+  "closed": "2025-08-05"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7473,
+  "title": "`optimize_for_target_gateset` fails after `merge_k_qubit_unitaries` with ValueError: \"Coefficient is not unitary\"",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-07-04",
+  "closed": "2025-07-22"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7618,
+  "title": "Have `qasm_import` initialize classical bits to `0`",
+  "state": "closed",
+  "reason": "not_planned",
+  "created": "2025-08-31",
+  "closed": "2025-09-17"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6523,
+  "title": "Preserve global phase in analytical decompositions",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-03-23",
+  "closed": "2025-04-04"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7248,
+  "title": "Allow decomposition of controlled 1x1 MatrixGate",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-04-08",
+  "closed": "2025-05-27"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 7052,
+  "title": "EigenGate equality does not account for exponent when comparing global phase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-02-09",
+  "closed": "2025-04-05"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6528,
+  "title": "inconsistent or broken approximate comparisons with `PhasedXPowGate`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-03-27",
+  "closed": "2025-04-07"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6810,
+  "title": "No support for symbolic parameters for MatrixGate (U-gate)",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-11-30",
+  "closed": "2025-05-08"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6764,
+  "title": "Optimizer failure",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-10-11",
+  "closed": "2025-04-05"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8631,
+  "title": "cirq.MutablePauliString.inplace_right_multiply_by / inplace_left_multiply_by multiply in the opposite order (wrong phase for non-commuting Paulis)",
+  "state": "closed",
+  "reason": "not_planned",
+  "created": "2026-12-09",
+  "closed": "2026-12-18"
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 8689,
+  "title": "quantum_order_finder in examples/shor.py returns a multiple of the order instead of the smallest order",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-21",
+  "closed": ""
+ },
+ {
+  "repo": "quantumlib/Cirq",
+  "n": 6297,
+  "title": "Documentation of FSimGate has incorrect phase convention",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2023-09-21",
+  "closed": "2023-12-11"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10172,
+  "title": "[BUG] `single_qubit_fusion` adds a global phase when no gates are fused",
+  "state": "open",
+  "reason": null,
+  "created": "2026-09-20",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10798,
+  "title": "[BUG] `Prod.simplify()` and `Prod.terms()` silently drop wireless factors such as `GlobalPhase`",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-16",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10780,
+  "title": "[BUG] qml.metric_tensor returns a non-positive-semidefinite matrix for PhaseShift",
+  "state": "open",
+  "reason": null,
+  "created": "2026-12-15",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10063,
+  "title": "Add reusable unitary-equivalence testing utility for operators and circuits",
+  "state": "open",
+  "reason": null,
+  "created": "2026-08-24",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10629,
+  "title": "[BUG] pattern_matching_optimization rewrites gates onto the wrong wire for some wire labels",
+  "state": "open",
+  "reason": null,
+  "created": "2026-11-30",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 9631,
+  "title": "[BUG] `two_qubit_decomposition` can return a non-equivalent local circuit for a slightly entangling two-qubit unitary",
+  "state": "open",
+  "reason": null,
+  "created": "2026-06-09",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 5308,
+  "title": "[BUG] various problems with QubitUnitary",
+  "state": "open",
+  "reason": "reopened",
+  "created": "2024-03-05",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 9499,
+  "title": "[BUG] `merge_amplitude_embedding` creates in-equivalent circuit",
+  "state": "open",
+  "reason": null,
+  "created": "2026-05-18",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10393,
+  "title": "[BUG] is_commuting returns false negatives for RX/RY/RZ rotations at 2*pi",
+  "state": "open",
+  "reason": null,
+  "created": "2026-10-26",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10185,
+  "title": "[BUG] `single_qubit_fusion` produces a `Rot` with a NaN Euler angle (e.g. on `H; H`), yielding a NaN unitary",
+  "state": "open",
+  "reason": null,
+  "created": "2026-09-23",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 9510,
+  "title": "[BUG] Wrong result from PennyLane `decompose` pass on a controlled-SX gate",
+  "state": "open",
+  "reason": null,
+  "created": "2026-05-21",
+  "closed": ""
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10775,
+  "title": "[BUG] `Prod.simplify()` drops a rotation after same-axis angles cancel: `RZ(a) @ RZ(-a) @ RZ(-a)` simplifies to `I`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-12-15",
+  "closed": "2026-12-17"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 9142,
+  "title": "[BUG] `gphase` inconsistency with openqasm 3 specification and error in import",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-03-06",
+  "closed": "2026-04-14"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 7670,
+  "title": "[BUG] `qml.simplify` does not handle products with global phases correctly",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-06-13",
+  "closed": "2025-06-13"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 5841,
+  "title": "[BUG] Precision error in two-qubit decomposition of qml.QubitUnitary",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-06-11",
+  "closed": "2025-09-26"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 9195,
+  "title": "RFC: Sovereign Phase Stabilization for Differentiable Quantum Workloads under 1.0 Bit-Flip Noise",
+  "state": "closed",
+  "reason": "not_planned",
+  "created": "2026-03-15",
+  "closed": "2026-04-01"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 6002,
+  "title": "[BUG] `single_qubit_fusion` gets rid of the `GlobalPhase`",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2024-07-16",
+  "closed": "2025-06-10"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 7242,
+  "title": "[BUG] `QubitUnitary` does not decompose with the correct GlobalPhase",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2025-04-09",
+  "closed": "2025-04-15"
+ },
+ {
+  "repo": "PennyLaneAI/pennylane",
+  "n": 10031,
+  "title": "TCDQ Qudit MMD silently ignores configured phase layers",
+  "state": "closed",
+  "reason": "completed",
+  "created": "2026-08-19",
+  "closed": "2026-10-23"
+ }
+]

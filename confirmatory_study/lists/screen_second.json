@@ -1,0 +1,2062 @@
+[
+ {
+  "tool": "qiskit",
+  "commit": "aff6cdbf4d25e50616cd27e09f77d43efb2ab2e9",
+  "date": "2026-12-23",
+  "subject": "Port Isometry orchestration to Rust (#17151)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "isometry.rs: -pub fn ucg_is_identity_up_to_global_phase(",
+   "isometry.rs: -    let global_phase: Complex64 = if single_qubit_gates[0].as_array()[[0, 0]].abs() >= epsilon {",
+   "isometry.rs: -            gate.mapv(|x| x * global_phase),",
+   "isometry.rs: -fn diag_is_identity_up_to_global_phase(diag: Vec<Complex64>, epsilon: f64) -> bool {",
+   "isometry.rs: -    let global_phase: Complex64 = if diag[0].abs() >= epsilon {",
+   "isometry.rs: -        if (global_phase * d - 1.0).abs() >= epsilon {",
+   "isometry.rs: -        apply_ucg, b, diag_is_identity_up_to_global_phase, find_squs_for_disentangling, k_s,",
+   "isometry.rs: -        merge_ucgate_and_diag, reverse_qubit_state, ucg_is_identity_up_to_global_phase,",
+   "isometry.rs: +fn ucg_is_identity_up_to_global_phase(",
+   "isometry.rs: +    let global_phase: Complex64 = if single_qubit_gates[0][[0, 0]].abs() >= epsilon {",
+   "isometry.rs: +            gate.mapv(|x| x * global_phase),",
+   "isometry.rs: +fn diag_is_identity_up_to_global_phase(diag: &[Complex64], epsilon: f64) -> bool {"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "eccf20ef0d29320937b4cd3b8d0983d4593dde4f",
+  "date": "2026-12-17",
+  "subject": "Port CNOT-dihedral synthesis functions to Rust (#16611)",
+  "by": "N",
+  "message": [
+   "elimination, O(n^3) direct phase-polynomial accumulation, native thiserror"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "1ed432868ba6eb80085ff10514950fbd4008eb48",
+  "date": "2026-12-14",
+  "subject": "Fix Pauli.__setitem__ phase when overwriting Y factors (#17746)",
+  "by": "N",
+  "message": [
+   "Fix Pauli.__setitem__ phase when overwriting Y factors (#17746)",
+   "* Fix Pauli.__setitem__ phase when overwriting Y factors",
+   "The internal phase of a Pauli also counts its Y factors. __setitem__",
+   "added the new value's phase but never removed the contribution of the"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "53949a420d62afa0d57efa396366f6a93a6cc610",
+  "date": "2026-12-14",
+  "subject": " OQ2 import phase 4: Expose the importer to the C API (#16926)",
+  "by": "N",
+  "message": [
+   " OQ2 import phase 4: Expose the importer to the C API (#16926)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "62f025150f3cab2fa48a84bae22e55d53956cd49",
+  "date": "2026-12-10",
+  "subject": "Make PyO3 and Python optional for the synthesis crate (#17688)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "euler_one_qubit_decomposer.rs: +    fn get_global_phase(&self) -> f64 {",
+   "euler_one_qubit_decomposer.rs: +        self.global_phase",
+   "weyl_decomposition.rs: +    fn get_global_phase(&self) -> f64 {",
+   "weyl_decomposition.rs: +        self.global_phase"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "5c112345e93f1a714ae22d12f18320f3537f5785",
+  "date": "2026-12-09",
+  "subject": "Add initial implementation of packed PauliString for MIR. (#17612)",
+  "by": "N",
+  "message": [
+   "* Implement TryFrom trait for Pauli and Phase and introduce PauliStringErrorKind."
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "bd39cfcd48a3e5b302d3dcb05d870cb5c2df3027",
+  "date": "2026-12-03",
+  "subject": "docs: improve docstring for CommutativeCancellation pass (#16790)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "commutative_cancellation.py: +      (up to global phase), so inverse pairs like ``t`` + ``tdg`` cancel out naturally."
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "de00a779ebb6caff179b4e7ca000605d2e621fa8",
+  "date": "2026-12-03",
+  "subject": "C API: Remove Circuit Panics (#17499)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag.rs: +        return StandardGate::GlobalPhase;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "7c5ad8bc40a0dd0591b88453ea47776c3ff5ebf2",
+  "date": "2026-12-02",
+  "subject": "Remove qasm3 experimental importer (#17679)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "build.rs: -            | asg::Stmt::GPhaseCall(_)",
+   "build.rs: -            | asg::Stmt::ModifiedGPhaseCall(_)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "9c19b427382e0ea35ede2f96c6bd0efd62b033db",
+  "date": "2026-11-16",
+  "subject": "Port UCGate decomposition to Rust & reuse `diagonal_gate_circuit` in DiagonalGate (#16908)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "diagonal.rs: +    circuit.add_global_phase(&Param::Float(diag_phases[0]))?;",
+   "qsd.rs: -    circ.add_global_phase(new.global_phase())?;",
+   "uc_gate.rs: +    let mut global_phase = 0.0;",
+   "uc_gate.rs: +        CircuitData::with_capacity(num_qubits, 0, capacity, Param::Float(global_phase))?;",
+   "uc_gate.rs: +            global_phase -= 0.25 * PI",
+   "uc_gate.rs: +    circuit.add_global_phase(&Param::Float(global_phase))?;",
+   "utils.rs: +    circ.add_global_phase(new.global_phase())?;",
+   "diagonal.py: -        circuit.global_phase += diag_phases[0]",
+   "uc.py: -                circuit.global_phase -= 0.25 * np.pi"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "f06c28bf84199731cdb565ea68835ce1fd66224f",
+  "date": "2026-11-10",
+  "subject": "Remove `PyO3` dependency from `qiskit-circuit` (#16804)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: -        for symbol in self.global_phase.iter_parameters()? {",
+   "circuit_data.rs: +        let param_iter = self.global_phase.iter_parameters()?;",
+   "circuit_data.rs: +        let Ok(param_iter) = self.global_phase.iter_parameters();",
+   "dag_circuit.rs: -            Param::Obj(_) | Param::Int(_) => Err(DAGError::ObjGlobalPhase),",
+   "dag_circuit.rs: +            Param::Int(_) => Err(DAGError::ObjGlobalPhase),",
+   "dag_circuit.rs: +            Param::Obj(_) => Err(DAGError::ObjGlobalPhase),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "7188cf6e9a7d3fd00dc32be3c0fad0861aae482b",
+  "date": "2026-10-29",
+  "subject": "Support `idle_wires` flag in the Rust circuit drawer (#16501)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_drawer.rs: +global phase: 0.9"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "1b922a026b2f2924c6ec372dfbddd1e0c2c7b429",
+  "date": "2026-10-25",
+  "subject": "OQ2 import phase 3: Pure-Rust circuit builder (#16921)",
+  "by": "N",
+  "message": [
+   "OQ2 import phase 3: Pure-Rust circuit builder (#16921)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "2b33c35218f385988344fdb90613c560c217a493",
+  "date": "2026-10-13",
+  "subject": "Fix panic in Rust circuit drawer for empty circuits (#17137)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_drawer.rs: +        assert_eq!(\"global phase: 0.5\", result.trim_end());"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "a4b0ce3fb027199fc62a6e2bba4bb759515cb295",
+  "date": "2026-09-24",
+  "subject": "Add the `ShotLoop` node (#16933)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "shot_loop.rs: +        let global_phase = (0..parameters)",
+   "shot_loop.rs: +        let mut circuit = CircuitData::new(None, None, global_phase).unwrap();"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "47fe66aaba93b3631cccb45b7e494455b20eec74",
+  "date": "2026-09-24",
+  "subject": "QPY: C API (#16881)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_reader.rs: -    let global_phase = generic_value_to_param(&load_value(",
+   "circuit_reader.rs: -        packed_circuit.header.global_phase_type,",
+   "circuit_reader.rs: -        &packed_circuit.header.global_phase_data,",
+   "circuit_reader.rs: +    let global_phase = generic_value_to_param(",
+   "circuit_reader.rs: +            packed_circuit.header.global_phase_type,",
+   "circuit_reader.rs: +            &packed_circuit.header.global_phase_data,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "5132160f3742f10d56d0dcbb82a68112cde2196a",
+  "date": "2026-09-23",
+  "subject": "Add `unsafe` trait  for C/Rust ownership transfer (#17037)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit.rs: -    Box::into_raw(Box::new(circuit.global_phase().clone()))",
+   "circuit.rs: +    circuit.global_phase().clone().into_leaked()"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "9fded699b4652aead4995d4d48441d759c073620",
+  "date": "2026-09-18",
+  "subject": "Add `Param::Int` variant for `Dt` in Rust. (#16768)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: -            Param::Obj(_) => Err(DAGError::ObjGlobalPhase),",
+   "dag_circuit.rs: +            Param::Obj(_) | Param::Int(_) => Err(DAGError::ObjGlobalPhase),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "a8b819c4f1129ff4eff392e97d79e0c235716ca7",
+  "date": "2026-09-14",
+  "subject": "Faster Heisenberg-frame evolution of Paulis by `Clifford` (#16842)",
+  "by": "N",
+  "message": [
+   "- Formerly, Pauli/PauliList.evolve(clifford) with frame='h' would first compute clifford.adjoint(), which is slow. Specifically the phase computation was the bottleneck.",
+   "- Fortunately, we don't need this phase of clifford.adjoint, only the phase of the evolved Pauli, which is easier.",
+   "- We do the backwards evolution using a version of clifford.adjoint that doesn't have the correct phase, giving R. R is almost the desired result, but has the wrong phase. To fix this phase, we evolve R forward by C. If the phase after this round-trip differs from the original phase of the Pauli, we correct the phase of R by this amount.",
+   "- This gets the answer while avoiding the N^3 cost of computing any Clifford's phases."
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "475a0a17558b9d1cb5beec7e67ce7416cd61ab32",
+  "date": "2026-09-10",
+  "subject": "Implement `SparseObservable.to_matrix` (#16809)",
+  "by": "N",
+  "message": [
+   "* break into count phase function",
+   "* fix phase accumulation and add yy test"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e2b0a5cbfb60f27d2ae172b718cfa6283dfe5ecc",
+  "date": "2026-09-10",
+  "subject": "OQ2 import phase 2: Feature-gate the Python surface layer (#16696)",
+  "by": "N",
+  "message": [
+   "OQ2 import phase 2: Feature-gate the Python surface layer (#16696)",
+   "* Phase 2: Gating python specific code and move python bytecode logic into separate mod"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "cec6f667a552bad5a53e42c2586093721346f0f2",
+  "date": "2026-09-10",
+  "subject": "Avoid hard allocation abort from QPY provided sizes (#16966)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: +        global_phase: Param,",
+   "circuit_data.rs: +            global_phase: Param::Float(0.0),",
+   "circuit_data.rs: +        res.set_global_phase_param(global_phase)?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "9eb802b68d3b10a920c98589ec51c80dc7e3cc25",
+  "date": "2026-09-09",
+  "subject": "Split `PyDAGCircuit` and `DAGCircuit` (#16471)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: -        out_dict.set_item(\"global_phase\", self.global_phase.clone())?;",
+   "dag_circuit.rs: +        out_dict.set_item(\"global_phase\", self.inner.global_phase.clone())?;",
+   "dag_circuit.rs: -        self.global_phase = dict_state.get_item(\"global_phase\")?.unwrap().extract()?;",
+   "dag_circuit.rs: +        self.inner.global_phase = dict_state.get_item(\"global_phase\")?.unwrap().extract()?;",
+   "dag_circuit.rs: -        self.global_phase.clone()",
+   "dag_circuit.rs: +        self.inner.global_phase.clone()",
+   "dag_circuit.rs: -        self.set_global_phase_param(angle).map(|_| ())",
+   "dag_circuit.rs: +        self.inner.set_global_phase_param(angle).map(|_| ())",
+   "dag_circuit.rs: -        if !param_eq(&self.global_phase, &other.global_phase)? {",
+   "dag_circuit.rs: +        if !param_eq(&self.inner.global_phase, &other.inner.global_phase)? {",
+   "dag_circuit.rs: -            new_layer.global_phase = Param::Float(0.);",
+   "dag_circuit.rs: +            new_layer.inner.global_phase = Param::Float(0.);"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "9f1a177f20319ec04131153f431d3a1343484de8",
+  "date": "2026-08-31",
+  "subject": "Fixed Litinski transformation on PPMs with negative phases (#16880)",
+  "by": "N",
+  "message": [
+   "Fixed Litinski transformation on PPMs with negative phases (#16880)",
+   "* Fixed Litinski transformation on PPMs with negative phase"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "7245704e48313ba32e7cfb14809bbaa4df6c9c61",
+  "date": "2026-08-20",
+  "subject": "Port synth_mcp_noaux_sp22 to Rust (#16755)",
+  "by": "N",
+  "message": [
+   "* support parametric phase in synth_mcp_noaux_sp22"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "76dbf9eba48d2907c8c42913bdfed68dc7ff63bf",
+  "date": "2026-08-20",
+  "subject": "Add approximation_degree to CommutativeCancellation and wire presets (#16679)",
+  "by": "N",
+  "message": [
+   "* Remove Phase II repro script from PR branch",
+   "The reproduction script was useful for Phase II validation but should not be included in the upstream pull request for Qiskit/qiskit#14115.",
+   "Removed the Phase II reproduction script so the branch only contains",
+   "* Document Phase IV PR draft and Week 6 pre-submission readiness for #14115"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "2440bbb99e932ec87a56a8c4831d6fe8e26b8564",
+  "date": "2026-07-23",
+  "subject": "Fix deadlock in Optimize1qGatesDecomposition (#16592)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "optimize_1q_gates_decomposition.rs: +            dag.add_global_phase(&Param::Float(sequence.global_phase))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "5cd710141d69321fa79119bc8bbaf6744d7c8b83",
+  "date": "2026-07-19",
+  "subject": "Bump MSRV to 1.89 (#16603)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "split_2q_unitaries.rs: -                        new_dag.add_global_phase(&Param::Float(decomp.global_phase + PI4))?;",
+   "split_2q_unitaries.rs: +                    new_dag.add_global_phase(&Param::Float(decomp.global_phase + PI4))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "705667a1380dc7d069b6df84d9b613eb6de8ca0d",
+  "date": "2026-07-07",
+  "subject": "Fix tautological boolean oracle synthesis (#16530)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "boolean_expression_synth.py: +            qc.global_phase += pi"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "f0f02300ceb96b009773f90d69b4c272b67e0e27",
+  "date": "2026-06-08",
+  "subject": "Extend litinski transformation for all Pauli rotations (#15974)",
+  "by": "NS",
+  "message": [
+   "* update docstring to mention Phase gate too"
+  ],
+  "source": [
+   "litinski_transformation.rs: -                    global_phase_update = radd_param(global_phase_update, phase_update);",
+   "litinski_transformation.rs: +                        global_phase_update = radd_param(global_phase_update, phase_update);"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "0cdd64755375fefd997147731474872e1e96d2a7",
+  "date": "2026-05-29",
+  "subject": "Speedup `SubstitutePi4Rotations` (#16217)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "substitute_pi4_rotations.rs: +                global_phase_update += phase_update;",
+   "substitute_pi4_rotations.rs: +                global_phase_update += phase_update;",
+   "substitute_pi4_rotations.rs: -            global_phase_update += phase_update;",
+   "substitute_pi4_rotations.rs: +    dag.add_global_phase(&Param::Float(global_phase_update))?;",
+   "substitute_pi4_rotations.rs: -    new_dag.add_global_phase(&Param::Float(global_phase_update))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "187c810543d943ba970e942ead1739a963bad9ce",
+  "date": "2026-05-26",
+  "subject": "Enable unused-import in `ruff` (#15940)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "__init__.py: +    \"GlobalPhaseGate\","
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "c4d8bee39618365b0c5b8574fad32fa4ae63ca39",
+  "date": "2026-05-23",
+  "subject": "Use rust-native errors in `DAGCircuit` (#16134)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: +        \"Invalid parameter type for global phase, only float and parameter expression are supported\"",
+   "dag_circuit.rs: +    ObjGlobalPhase,",
+   "dag_circuit.rs: +            DAGError::ObjGlobalPhase => PyTypeError::new_err(value.to_string()),",
+   "dag_circuit.rs: -    pub fn set_global_phase(&mut self, angle: Param) -> PyResult<()> {",
+   "dag_circuit.rs: +    pub fn set_global_phase(&mut self, angle: Param) -> Result<(), DAGError> {",
+   "dag_circuit.rs: -    pub fn set_global_phase_param(&mut self, angle: Param) -> PyResult<Param> {",
+   "dag_circuit.rs: +    pub fn set_global_phase_param(&mut self, angle: Param) -> Result<Param, DAGError> {",
+   "dag_circuit.rs: -            Param::Obj(_) => Err(PyTypeError::new_err(\"Invalid type for global phase\")),",
+   "dag_circuit.rs: +            Param::Obj(_) => Err(DAGError::ObjGlobalPhase),",
+   "dag_circuit.rs: -    pub fn add_global_phase(&mut self, value: &Param) -> PyResult<()> {",
+   "dag_circuit.rs: +    pub fn add_global_phase(&mut self, value: &Param) -> Result<(), DAGError> {",
+   "dag_circuit.rs: +            Param::Obj(_) => Err(DAGError::ObjGlobalPhase),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "ef7004f929c4ed40c19a2b306a281ad1a5217f51",
+  "date": "2026-05-21",
+  "subject": "Add new multithreaded TwoQubitPeepholeOptimization pass (#13419)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "gate_sequence.rs: -    pub(crate) global_phase: f64,",
+   "gate_sequence.rs: +    pub global_phase: f64,",
+   "two_qubit_peephole.rs: +            out_dag_builder.add_global_phase(&Param::Float(result.sequence.global_phase()))?;",
+   "mod.rs: -    out.add_global_phase(&Param::Float(sequence.global_phase()))?;",
+   "mod.rs: +    out.add_global_phase(&Param::Float(result.sequence.global_phase()))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "4b22ccf09ed245991bae30e7191e119b9757271e",
+  "date": "2026-05-13",
+  "subject": "Fix file leak from tests (#16156)",
+  "by": "N",
+  "message": [
+   "In the the phase oracle tests two tests were creating temporary files in",
+   "the phase oracle's .from_dimacs() file method. This temporary file was"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "ff3d0018061cd7edaaa02bdc6fefd3516d29d602",
+  "date": "2026-04-27",
+  "subject": "Format floating-point values in the Rust circuit drawer (#15899)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_drawer.rs: +global phase: 4\u03c0/5"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "f047aafb2d624461f301facf710dc7718f83cba4",
+  "date": "2026-04-24",
+  "subject": "Fix QPY loading delay integers durations incorrectly (#16076)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_reader.rs: -    let global_phase = generic_value_to_param(",
+   "circuit_reader.rs: -            packed_circuit.header.global_phase_type,",
+   "circuit_reader.rs: -            &packed_circuit.header.global_phase_data,",
+   "circuit_reader.rs: +    let global_phase = generic_value_to_param(&load_value(",
+   "circuit_reader.rs: +        packed_circuit.header.global_phase_type,",
+   "circuit_reader.rs: +        &packed_circuit.header.global_phase_data,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "142954be2e332e8dec9e3cd22bb7217de31db437",
+  "date": "2026-04-20",
+  "subject": "fix: PI format for rust Circuit display (#15917)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_drawer.rs: -                format!(\"global phase: {}\\n\", f)",
+   "circuit_drawer.rs: +                    \"global phase: {}\\n\","
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "ceba7598b5a28b646bf3b3c2dd409654d1c95508",
+  "date": "2026-04-16",
+  "subject": "Switch TwoQubitWeylDecomposition to use nalgebra internally (#15960)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "basis_decomposer.rs: -                    &mut global_phase,",
+   "basis_decomposer.rs: +                self.append_1q_sequence(&mut gates, &mut global_phase, rx_matrix(x12).as_view(), 0);"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "a2c1136e6d75f5f40379a3806d51b048b0602525",
+  "date": "2026-04-10",
+  "subject": "Use nalgebra Matrix2 internally in the TwoQubitBasisDecomposer (#15928)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.view(), 0);",
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.view(), 1);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.as_view(), 0);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.as_view(), 1);",
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.view(), 0);",
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.view(), 1);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.as_view(), 0);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.as_view(), 1);",
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.view(), 0);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q0.as_view(), 0);",
+   "basis_decomposer.rs: -        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.view(), 1);",
+   "basis_decomposer.rs: +        self.append_1q_sequence(&mut gates, &mut global_phase, euler_matrix_q1.as_view(), 1);"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "5fce32fa1c4d49849cbfb5353590bc8fc06c7df2",
+  "date": "2026-03-27",
+  "subject": "Enable missing argument in docstring lint (#15721)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dagdependency.py: +            angle (float, ParameterExpression): The angle to set the global phase to.",
+   "dagdependency_v2.py: +            angle (float, ParameterExpression): The angle to set the global phase to."
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "6fafd8e7deb58d14c2d35c5103fec9b88ea19ca6",
+  "date": "2026-03-25",
+  "subject": "Add fixed size 2q matrix methods to operations and PackedInstruction (#15858)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "operations.rs: +            Self::GlobalPhase => None,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "7c0cd532b738c7028ba6dd7e6be6ce071d53d765",
+  "date": "2026-03-22",
+  "subject": "Split two qubit decomposer file into separate files (#15833)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "two_qubit_decompose.rs: -fn compute_unitary(sequence: &TwoQubitSequenceVec, global_phase: f64) -> Array2<Complex64> {",
+   "two_qubit_decompose.rs: -    let phase = c64(0., global_phase).exp();",
+   "two_qubit_decompose.rs: -    pub global_phase: f64,",
+   "two_qubit_decompose.rs: -        global_phase: &mut f64,",
+   "two_qubit_decompose.rs: -        let mut global_phase = det_u.arg() / 4.;",
+   "two_qubit_decompose.rs: -        global_phase += phase_l + phase_r;",
+   "two_qubit_decompose.rs: -            global_phase += PI2;",
+   "two_qubit_decompose.rs: -            global_phase += PI2;",
+   "two_qubit_decompose.rs: -            global_phase -= PI2;",
+   "two_qubit_decompose.rs: -            global_phase += PI2;",
+   "two_qubit_decompose.rs: -                global_phase -= PI;",
+   "two_qubit_decompose.rs: -            global_phase += PI2;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "0d7668d1f6c595c67abac568b4681a74481f25a1",
+  "date": "2026-03-04",
+  "subject": "Add `PauliProductRotationGate` (#15720)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_products.rs: +    let global_phase = Param::Float(0.0);",
+   "pauli_products.rs: +    CircuitData::from_packed_operations(ppr.num_qubits(), 0, instructions.map(Ok), global_phase)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "fc841c641df37c56da650425384859ce4236dc5a",
+  "date": "2026-03-02",
+  "subject": "Add `PyCircuitData` wrapper around `CircuitData` for python-related code (#15647)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: +    global_phase: Param,",
+   "circuit_data.rs: -    global_phase: Param,",
+   "circuit_data.rs: -        let mut self_ = Self::new(qubits, clbits, global_phase)?;",
+   "circuit_data.rs: +            global_phase: Param::Float(0.),",
+   "circuit_data.rs: +        self_.set_global_phase_param(global_phase)?;",
+   "circuit_data.rs: -                self_.global_phase.clone(),",
+   "circuit_data.rs: +            self.global_phase.clone(),",
+   "circuit_data.rs: +        global_phase: Param,",
+   "circuit_data.rs: +            global_phase,",
+   "circuit_data.rs: +            global_phase: Param::Float(0.0),",
+   "circuit_data.rs: +        out.set_global_phase_param(dag.global_phase().clone())?;",
+   "circuit_data.rs: +        global_phase: Param,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e81a3b31403f707f868eb36cbbf3351077156e1f",
+  "date": "2026-02-23",
+  "subject": "Pivot to using ruff for all linting (#15603)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "builder.py: -        \"global_phase\",",
+   "builder.py: +        \"global_phase\",",
+   "latex.py: -                % (\"global\\\\,phase:\\\\,\", pi_check(self._global_phase, output=\"latex\"))",
+   "latex.py: +                f\"{{$\\\\mathrm{{global\\\\,phase:\\\\,}} \\\\mathrm{{{pi_check(self._global_phase, output='latex')}}}$}}\""
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e99db18c5032bcee93f0eb5bbfeb7e2015c602a4",
+  "date": "2026-02-10",
+  "subject": "Add fixedbitset clifford for simd bitwise composition (#15325)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "clifford.rs: +    pub fn get_phase(&self) -> &FixedBitSet {",
+   "utils.rs: +    let sim_phase = simulated_clifford.get_phase();"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e6bd206171eb3fc6a6d0d89f68e5e68ab87c2fed",
+  "date": "2026-01-22",
+  "subject": "Fix standard gate header equations (#15588)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "t.py: +    it is equivalent to :math:`\\exp(i\\pi/8~Z)` up to a global phase."
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "0b8bceb075d9aa72ba17346ce627ab26aaceb1d0",
+  "date": "2026-01-19",
+  "subject": "Rewrite default `UnitarySynthesis` to cache decomposers (#15492)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "two_qubit_decompose.rs: +    pub fn from_sequence(gates: TwoQubitSequenceVec, global_phase: f64) -> Self {",
+   "two_qubit_decompose.rs: +            global_phase,",
+   "unitary_synthesis.rs: -    out_dag.add_global_phase(&synth_dag.get_global_phase())?;",
+   "unitary_synthesis.rs: -    out_dag.add_global_phase(&Param::Float(sequence.gate_sequence.global_phase()))?;",
+   "unitary_synthesis.rs: -                        out_dag.add_global_phase(circuit.global_phase())?;",
+   "unitary_synthesis.rs: -                        out_dag.add_global_phase(&Param::Float(sequence.global_phase))?;",
+   "unitary_synthesis.rs: -    reversed_synth.set_state((reversed_gates, synth.global_phase()));",
+   "decomposers.rs: +    let global_phase = circuit",
+   "decomposers.rs: +        .global_phase()",
+   "decomposers.rs: +        .ok_or_else(|| PyTypeError::new_err(\"unexpected global phase\"))?;",
+   "decomposers.rs: +    Ok(TwoQubitGateSequence::from_sequence(gates, global_phase))",
+   "mod.rs: +            out.add_global_phase(&Param::Float(unitary[[0, 0]].arg()))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "654cb87bd9816410ed190408040eda0bd67d6b78",
+  "date": "2026-01-18",
+  "subject": "Rust implementation of the QPY module (#14166)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_reader.rs: +    let global_phase = generic_value_to_param(",
+   "circuit_reader.rs: +            packed_circuit.header.global_phase_type,",
+   "circuit_reader.rs: +            &packed_circuit.header.global_phase_data,",
+   "circuit_reader.rs: +    qpy_data.circuit_data.set_global_phase_param(global_phase)?;",
+   "circuit_writer.rs: +    let global_phase_data = pack_param_obj(",
+   "circuit_writer.rs: +        qpy_data.circuit_data.global_phase(),",
+   "circuit_writer.rs: +        global_phase_data: global_phase_data.data,",
+   "circuit_writer.rs: +        global_phase_type: global_phase_data.type_key,",
+   "formats.rs: +    pub global_phase_type: ValueType,",
+   "formats.rs: +    pub global_phase_size: u16,",
+   "formats.rs: +    pub global_phase_data: Bytes,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "f056fd08e8e74682a4740a698439b4edca25f278",
+  "date": "2026-01-13",
+  "subject": "Move to rust native errors for rust apis in CircuitData (#15279)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: +    InvalidGlobalPhaseType,",
+   "circuit_data.rs: +            CircuitDataError::InvalidGlobalPhaseType => {",
+   "circuit_data.rs: +                PyTypeError::new_err(\"invalid type for global phase\")",
+   "circuit_data.rs: -            global_phase: Param::Float(0.),",
+   "circuit_data.rs: -        self_.set_global_phase(global_phase)?;",
+   "circuit_data.rs: +        let mut self_ = Self::new(qubits, clbits, global_phase)?;",
+   "circuit_data.rs: -        let mut temp = CircuitData::new(qubits, clbits, None, 0, self.global_phase.clone())?;",
+   "circuit_data.rs: +        let mut temp = CircuitData::new(qubits, clbits, self.global_phase.clone())?;",
+   "circuit_data.rs: -    pub fn set_global_phase(&mut self, angle: Param) -> PyResult<()> {",
+   "circuit_data.rs: -        if let Param::ParameterExpression(expr) = &self.global_phase {",
+   "circuit_data.rs: -                    ParameterUse::GlobalPhase,",
+   "circuit_data.rs: -                self.global_phase = Param::Float(angle.rem_euclid(2. * std::f64::consts::PI));"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "d19e714caa2c829215fcecffe3de78d1637aae5e",
+  "date": "2025-12-18",
+  "subject": "Add Clifford circuit optimization to BasicSimulator (#15159)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "basic_simulator.py: +            \"global_phase\": circuit.global_phase,"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "61aed10c96785c6a5158dcc1290b7a1cbf90309c",
+  "date": "2025-12-11",
+  "subject": "Using Ross-Selinger in Qiskit (#15270)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "ross_selinger.rs: +                circuit.add_global_phase(&Param::Float(FRAC_PI_4))?;",
+   "ross_selinger.rs: +    let phase = if res.global_phase { FRAC_PI_8 } else { 0. };",
+   "ross_selinger.rs: +        + if res_gates_theta.global_phase {",
+   "ross_selinger.rs: +        + if res_gates_phi.global_phase {",
+   "ross_selinger.rs: +        + if res_gates_lambda.global_phase {"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e1dad33fafa7bff8b7fa5a2d0471fe973e348770",
+  "date": "2025-11-27",
+  "subject": "Port control-flow operations to Rust. (#14568)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: -            self.global_phase.clone(),",
+   "circuit_data.rs: -            Param::Obj(_) => Err(PyTypeError::new_err(\"invalid type for global phase\")),",
+   "circuit_data.rs: +            _ => Err(PyTypeError::new_err(\"invalid type for global phase\")),",
+   "circuit_data.rs: +            self.global_phase.clone(),",
+   "dag_circuit.rs: +                normalize_param(&slf.global_phase)?,",
+   "dag_circuit.rs: +                normalize_param(&other.global_phase)?,",
+   "dag_circuit.rs: +                _ => slf.global_phase.eq(&other.global_phase),",
+   "dag_circuit.rs: -            normalize_param(&self.global_phase)?,",
+   "dag_circuit.rs: -            normalize_param(&other.global_phase)?,",
+   "dag_circuit.rs: -            _ => self.global_phase.eq(&other.global_phase),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "df237a3a971d4daab502ea964403f3469939606e",
+  "date": "2025-11-18",
+  "subject": "No names for circuit library gate definitions (#15302)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "global_phase.py: -            StandardGate.GlobalPhase._get_definition(self.params),",
+   "global_phase.py: +            StandardGate.GlobalPhase._get_definition(self.params), legacy_qubits=True"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "6df146fa3cdc5059af852260226f06773fd46174",
+  "date": "2025-11-07",
+  "subject": "Create `PauliProductMeasurement` instruction (#15126)",
+  "by": "N",
+  "message": [
+   "* Representing the phase of the PauliProductMeasurement instruction in Rust as a boolean",
+   "* add comment on phase"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "24b1d64c78d7626da33e7bfdc0f187e16ed85524",
+  "date": "2025-10-21",
+  "subject": "Add Clifford prepend gates internal methods to improve Clifford.dot  (#15166)",
+  "by": "N",
+  "message": [
+   "* new prepend gate functions, should still handle the phase",
+   "* add more prepeend gates, need to handle phases",
+   "* add more prepend gates, need to handle phases",
+   "* add more prepend gates, need to handle phases",
+   "* add more prepend gates, need to handle phases",
+   "* handle phases for the gates S,Sdg,SX,SXdg,V,W"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "5de1a6f0e8ae93424d549df66e5446dd2e891e17",
+  "date": "2025-09-24",
+  "subject": "Introduce new circuit-library crate (#15056)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_evolution.rs: -    let mut global_phase = Param::Float(0.0);",
+   "pauli_evolution.rs: -            global_phase = radd_param(global_phase, time);",
+   "pauli_evolution.rs: -        global_phase = multiply_param(&global_phase, -0.5);",
+   "pauli_evolution.rs: -    CircuitData::from_packed_operations(num_qubits as u32, 0, evos, global_phase)",
+   "pauli_evolution.rs: +    let mut global_phase = Param::Float(0.0);",
+   "pauli_evolution.rs: +            global_phase = radd_param(global_phase, time);",
+   "pauli_evolution.rs: +        global_phase = multiply_param(&global_phase, -0.5);",
+   "pauli_evolution.rs: +    CircuitData::from_packed_operations(num_qubits as u32, 0, evos, global_phase)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "514bdb46e9a1f28033b6dd34857544c0d5931602",
+  "date": "2025-09-11",
+  "subject": "Rust Shannon Decomposition (#14797)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit_data.rs: +            global_phase: Param::Float(0.0),",
+   "circuit_data.rs: +        res.set_global_phase(other.global_phase.clone())?;",
+   "qsd.rs: +                Param::Float(seq.global_phase),",
+   "qsd.rs: +        let global_phase = sequence.global_phase();",
+   "qsd.rs: +            Param::Float(global_phase),",
+   "qsd.rs: +    circ.add_global_phase(new.global_phase())?;",
+   "qsd.rs: +    let phase = Param::Float(qc3_seq.global_phase());",
+   "qsd.rs: +            out_circ.add_global_phase(new_circ.global_phase())?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "8b46e595ec23b6ec34846f5103be1aa787ceaba2",
+  "date": "2025-09-04",
+  "subject": "Fix register aliasing of qubits in Rust-defined circuits (#14984)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "global_phase.py: -            StandardGate.GlobalPhase._get_definition(self.params), add_regs=True, name=self.name",
+   "global_phase.py: +            StandardGate.GlobalPhase._get_definition(self.params),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "42fdab262db5501d150e00cdab09dad1f79467e5",
+  "date": "2025-09-03",
+  "subject": "Adding PhasedQubitSparsePauli and PhasedQubitSparsePauliList (#14759)",
+  "by": "NS",
+  "message": [
+   "* getting correct phase storage",
+   "* adding the phase to PhasedQubitSparsePauli",
+   "* adding eq based on modular phase and testing compose",
+   "* changing from_raw_parts to have a default phase of 0 and interpret phase as group phase"
+  ],
+  "source": [
+   "phased_qubit_sparse_pauli.rs: +    fn get_phase(slf_: Bound<Self>) -> isize {",
+   "phased_qubit_sparse_pauli.rs: +            Self::get_phase(slf_),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "0a93cf21f93f84792457ffdf3bc46ed714d31848",
+  "date": "2025-08-21",
+  "subject": "Move generation of Standard `EquivalenceLibrary` to Rust (#14836)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "standard_equivalence_library.rs: +    eq_global_phase: P,",
+   "standard_equivalence_library.rs: +        CircuitData::with_capacity(0, 0, eq_instructions.len(), eq_global_phase.into()).unwrap();",
+   "equivalence_library.py: -    NOTE: this differs to CNOT by a global phase.",
+   "equivalence_library.py: -        global phase).",
+   "equivalence_library.py: -    circuit = QuantumCircuit(2, global_phase=-sgn_ry * sgn_rxx * pi / 4)",
+   "equivalence_library.py: -cphase_to_rzz = QuantumCircuit(2, global_phase=theta / 4)",
+   "equivalence_library.py: -def_rz = QuantumCircuit(q, global_phase=-theta / 2)",
+   "equivalence_library.py: -rzz_to_cphase = QuantumCircuit(2, global_phase=theta / 2)",
+   "equivalence_library.py: -def_ecr_cliff = QuantumCircuit(q, global_phase=-pi / 4)",
+   "equivalence_library.py: -def_ecr_to_cx_cliff = QuantumCircuit(q, global_phase=pi / 4)",
+   "equivalence_library.py: -def_swap_cz = QuantumCircuit(q, global_phase=-pi / 2)",
+   "equivalence_library.py: -def_sx = QuantumCircuit(q, global_phase=pi / 4)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "bcc0d2528c91161137981c5d5d1d90b4d21c047c",
+  "date": "2025-08-20",
+  "subject": "Litinski transform (based on Rustiq) (#14753)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "litinski_transformation.rs: +    let mut global_phase_update = 0.;",
+   "litinski_transformation.rs: +            global_phase_update += phase_update;",
+   "litinski_transformation.rs: +    new_dag.add_global_phase(&Param::Float(global_phase_update))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "c8979f35667c7d3e145a3b6d742368e8bd178046",
+  "date": "2025-08-12",
+  "subject": "Add public, py-less, `substitute_node_with_dag` to DAGCircuit (#14766)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: -        self.global_phase = add_global_phase(&self.global_phase, &input_dag.global_phase)?;",
+   "dag_circuit.rs: +        self.global_phase = add_global_phase(&self.global_phase, &other.global_phase)?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "8eb5dc9caae1c5184f8b52697cabfd16f3d4e5c9",
+  "date": "2025-08-07",
+  "subject": "Add Python free path to unitary synthesis rust function (#14732)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: -            _ => self.global_phase.eq(py, &other.global_phase),",
+   "dag_circuit.rs: +            _ => self.global_phase.eq(&other.global_phase),"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "8fbd1b512445c5e89598cc4716ab005f36362290",
+  "date": "2025-08-06",
+  "subject": "Python-free path for circuit parameters (#14799)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_evolution.rs: -            global_phase = radd_param(global_phase, time, py);",
+   "pauli_evolution.rs: +            global_phase = radd_param(global_phase, time);",
+   "pauli_evolution.rs: -        global_phase = multiply_param(&global_phase, -0.5, py);",
+   "pauli_evolution.rs: +        global_phase = multiply_param(&global_phase, -0.5);",
+   "circuit_data.rs: -                        ParameterUse::GlobalPhase,",
+   "circuit_data.rs: +                    ParameterUse::GlobalPhase,",
+   "circuit_data.rs: -                        .track(&param_ob?, Some(ParameterUse::GlobalPhase))?;",
+   "circuit_data.rs: +                        .track(symbol, Some(ParameterUse::GlobalPhase))?;",
+   "circuit_data.rs: -            for param_ob in self.global_phase.iter_parameters(py)? {",
+   "circuit_data.rs: -                    .track(&param_ob?, Some(ParameterUse::GlobalPhase))?;",
+   "circuit_data.rs: +        for symbol in self.global_phase.iter_parameters()? {",
+   "circuit_data.rs: +                .track(&symbol, Some(ParameterUse::GlobalPhase))?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "7547786a49da337072764752b629e20c18bc9a72",
+  "date": "2025-07-29",
+  "subject": "Update CX counts in MCX synthesis documentation (#14793)",
+  "by": "N",
+  "message": [
+   "* update docs for CX counts for relative phase toffoli optimisation"
+  ],
+  "source": []
+ },
+ {
+  "tool": "qiskit",
+  "commit": "c9ad20cd7df88e5b694f909f0a1ea428aaf4983c",
+  "date": "2025-07-08",
+  "subject": "Rewrite Sabre interfaces to be Rust native (#14317)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "sabre_layout.py: -        mapped_dag.global_phase = dag.global_phase",
+   "sabre_swap.py: -        empty.global_phase = block.global_phase"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "56885f0906e27caddc856289588c66689c022b62",
+  "date": "2025-06-03",
+  "subject": "Porting some of the MCX synthesis methods to Rust (#13929)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "mcx.rs: +        self.add_global_phase(other.global_phase())?;",
+   "mcx.rs: +        let inverse_global_phase =",
+   "mcx.rs: +            Python::with_gil(|py| -> Param { multiply_param(self.global_phase(), -1.0, py) });",
+   "mcx.rs: +        inverse_circuit.set_global_phase(inverse_global_phase)?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "e407edb630860c0b79580e3a19dd0512e31b6640",
+  "date": "2025-06-03",
+  "subject": "Context-aware dynamical decoupling (#12825)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "context_aware_dynamical_decoupling.py: +        seq = QuantumCircuit(1)  # if the DD sequence has a global phase, add it here"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "1cbef6416edfbc596a199c7b84fdbad74a4dc06a",
+  "date": "2025-05-28",
+  "subject": "Simpler definitions for standard gates (#14180)",
+  "by": "NS",
+  "message": [
+   "* u1 -> phase, cu1 -> cphase, etc."
+  ],
+  "source": [
+   "_add_control.py: -            if gate.definition is not None and gate.definition.global_phase and gate.name != \"rz\":",
+   "_add_control.py: -                global_phase += gate.definition.global_phase",
+   "ecr.py: +                               global phase: 7\u03c0/4",
+   "global_phase.py: -        qc = QuantumCircuit(q, name=self.name, global_phase=self.params[0])",
+   "global_phase.py: +            StandardGate.GlobalPhase._get_definition(self.params), add_regs=True, name=self.name",
+   "rz.py: -        qc = QuantumCircuit(q, name=self.name, global_phase=-theta / 2)",
+   "sx.py: -        qc = QuantumCircuit(q, name=self.name, global_phase=pi / 4)",
+   "sx.py: -        qc = QuantumCircuit(q, name=self.name, global_phase=-pi / 4)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "bbcc9879b754766e1f81a402eafe2fea8b8466c9",
+  "date": "2025-05-27",
+  "subject": "Implementation of a Limited QASM3 Exporter except controlflow and Classical Variables in Rust (#14226)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "exporter.rs: +        \"gphase\","
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "ee4095933e688efb794e679b3feda658fefdec9b",
+  "date": "2025-05-15",
+  "subject": "Add missing links to `QuantumCircuit` stretch docs. (#14380)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "quantumcircuit.py: -    :attr:`global_phase`      The global phase of the circuit, measured in radians.",
+   "quantumcircuit.py: +    :attr:`global_phase`           The global phase of the circuit, measured in radians."
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "940f44ccb52c9445df82a688724cc316b513827c",
+  "date": "2025-05-14",
+  "subject": "Port disjoint layout utils in rust (#14177)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "disjoint_layout.rs: +            new_dag.set_global_phase(Param::Float(0.))?;",
+   "disjoint_utils.py: -        new_dag.global_phase = 0"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "a50d73d9694b9aae143a8a957d68006f3b40bf10",
+  "date": "2025-04-25",
+  "subject": "Improve 2q block collection via 1q quaternion-based collection (#13649)",
+  "by": "NS",
+  "message": [
+   "scalar phase term and a member of SU(2).  The members of SU(2) can be",
+   "a shared phase in the only location the new types were used.  This adds"
+  ],
+  "source": [
+   "versor_u2.rs: +            StandardGate::GlobalPhase => {"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "ba4dd7a03b68a7457cb657254f2208c636435eb3",
+  "date": "2025-04-17",
+  "subject": "Add new API for inserting multiple operations into the `DAGCircuit` in Rust. (#13335)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: +    pub fn add_global_phase(&mut self, param: &Param) -> PyResult<()> {",
+   "dag_circuit.rs: +        self.dag.add_global_phase(param)"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "2504bde2f5a57064edba34817895ded779aac181",
+  "date": "2025-04-07",
+  "subject": "Fix circuit-metadata propagation in `SabreLayout` (#14186)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "sabre_layout.py: +        mapped_dag.global_phase = dag.global_phase",
+   "sabre_layout.py: -        mapped_dag.global_phase = dag.global_phase"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "fdc3d622043b72ca71c4181b0ad2855bc6adfbc4",
+  "date": "2025-04-04",
+  "subject": "Split DAGCircuit::compose() into Rust and python (#14164)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "dag_circuit.rs: -        dag.global_phase = add_global_phase(&dag.global_phase, &other.global_phase)?;",
+   "dag_circuit.rs: +        self.global_phase = add_global_phase(&self.global_phase, &other.global_phase)?;"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "dc672d5700d9483cc258ece9cb86847f2bbd1f80",
+  "date": "2025-03-24",
+  "subject": "Fixes to various graphs in the docs (#14055)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "library.py: +    global_phase, circuit.global_phase = circuit.global_phase, 0",
+   "library.py: +    circuit.global_phase = global_phase"
+  ]
+ },
+ {
+  "tool": "qiskit",
+  "commit": "da47dede3a223a0e3b5904e56369ffb7b8430019",
+  "date": "2025-03-17",
+  "subject": "Concise ``StandardGate::<ID>`` enums in Rust space (#14026)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "operations.rs: -    GlobalPhaseGate = 0,",
+   "operations.rs: +    GlobalPhase = 0,",
+   "operations.rs: -            Self::GlobalPhaseGate => Some(Python::with_gil(|py| -> (Self, SmallVec<[Param; 3]>) {",
+   "operations.rs: +            Self::GlobalPhase => Some(Python::with_gil(|py| -> (Self, SmallVec<[Param; 3]>) {",
+   "operations.rs: -                    Self::GlobalPhaseGate,",
+   "operations.rs: +                    Self::GlobalPhase,",
+   "operations.rs: -            Self::GlobalPhaseGate => match params {",
+   "operations.rs: +            Self::GlobalPhase => match params {",
+   "operations.rs: -            Self::GlobalPhaseGate => Python::with_gil(|py| -> Option<CircuitData> {",
+   "operations.rs: +            Self::GlobalPhase => Python::with_gil(|py| -> Option<CircuitData> {",
+   "global_phase.py: -    _standard_gate = StandardGate.GlobalPhaseGate",
+   "global_phase.py: +    _standard_gate = StandardGate.GlobalPhase"
+  ]
+ },
+ {
+  "tool": "tket",
+  "commit": "562274066a12c05f08773105e11b31e3302e99df",
+  "date": "2026-01-23",
+  "subject": "Floating-point bug in ZX fixed by taking phases mod 2 (#2105)",
+  "by": "N",
+  "message": [
+   "Floating-point bug in ZX fixed by taking phases mod 2 (#2105)",
+   "* Floating-point bug in ZX fixed by taking phases mod 2"
+  ],
+  "source": []
+ },
+ {
+  "tool": "tket",
+  "commit": "86c733892770d6468f0ac219c5c3399e1e239326",
+  "date": "2025-04-24",
+  "subject": "Doc fixes from converting pybind11 to nanobind (#1865)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "main.cpp: -          \":return: the global phase applied to the circuit, in \"",
+   "main.cpp: +          \"The global phase applied to the circuit, in \""
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "f6f91c944ad2e45368620e77a0f7d787415dbeec",
+  "date": "2026-12-08",
+  "subject": "Format math expressions as LaTeX in docstrings (#8622)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "common_gates.py: -    global phase all generalized Pauli operators on a d-level system may be",
+   "common_gates.py: -    are (d-1)*(d-1) > 1 such \"mixed\" operators (still ignoring the global phase).",
+   "common_gates.py: +    global phase all generalized Pauli operators on a $d$-level system may be",
+   "common_gates.py: +    are $(d-1)^2 > 1$ such \"mixed\" operators (still ignoring the global phase)."
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "7ba7d6cf153c08c416f78bec7afe66c706d97448",
+  "date": "2026-12-08",
+  "subject": "Fix various small typos (#8612)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "gate_operation.py: -                \"OpenQASM 2.0 does not support global phase.\"",
+   "gate_operation.py: +                \"OpenQASM 2.0 does not support global phase. \""
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "ae85d4a251ae95350b0b204e49519624609e4422",
+  "date": "2026-10-05",
+  "subject": "Fix missing backquotes around literal symbols (#8368)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "gateset.py: -            if self._ignore_global_phase else `gate == self.gate`.",
+   "gateset.py: +            if `self._ignore_global_phase` else `gate == self.gate`.",
+   "three_qubit_gates.py: -        global phase of np.exp(-1j * self._diag_angles[0])).",
+   "three_qubit_gates.py: +        global phase of `np.exp(-1j * self._diag_angles[0])`)."
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "db2fef090f1a494495db6b8dbc57ee77e797f2d7",
+  "date": "2026-09-28",
+  "subject": "Fix #8212 and #8259: broken math rendering in API docs on quantumai.google web site (#8385)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decompositions.py: -    rotation axis, and g is the global phase.",
+   "decompositions.py: +    rotation axis; $X$, $Y$, and $Z$ are the Pauli matrices; and $g$ is the global phase."
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "761d5f1e8dd358f5cbf2957bda14ac21a0ecd99f",
+  "date": "2026-08-27",
+  "subject": "ruff - enable and fix TC004 (runtime-import-in-type-checking-block) (#8283)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit.py: -        if any(isinstance(op.gate, cirq.GlobalPhaseGate) for op in self.all_operations()):",
+   "circuit.py: +        if any(isinstance(op.gate, ops.GlobalPhaseGate) for op in self.all_operations()):"
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "471d38d1c5e15c25f09b12273f61ae8f5a97c1ef",
+  "date": "2026-08-19",
+  "subject": "Add preserve_moments flag to map_operations (issue #8131) (#8187)",
+  "by": "N",
+  "message": [
+   "An LLM was used in the initial research phase to understand the"
+  ],
+  "source": []
+ },
+ {
+  "tool": "Cirq",
+  "commit": "f0e4c730711776997bb8871b44b57e9700b809e9",
+  "date": "2026-06-25",
+  "subject": "Add sparse_matrix() to PauliString and PauliSum (#8127)",
+  "by": "N",
+  "message": [
+   "For each PauliString term, row/col indices and phases are computed"
+  ],
+  "source": []
+ },
+ {
+  "tool": "Cirq",
+  "commit": "d83772105ff084ee714a2666aafa14dc467ef0d9",
+  "date": "2026-02-25",
+  "subject": "ruff - enable and fix selected RUF rules (#7883)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "three_qubit_gates.py: -        return global_phase_operation + [",
+   "three_qubit_gates.py: -        return global_phase_operation + [",
+   "ionq_gateset.py: -    return global_phase_operation + [",
+   "ionq_native_target_gateset.py: -        return global_phase_operation + ["
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "38318ba96962dca9c8a5410632feda821a28d279",
+  "date": "2026-01-09",
+  "subject": "Add drop_diagonal_before_measurement transformer (#7790)",
+  "by": "N",
+  "message": [
+   "preserve `q1`'s phase)."
+  ],
+  "source": []
+ },
+ {
+  "tool": "Cirq",
+  "commit": "7a0a7beff4b69eb7f06931baaf9d979c7aadffbb",
+  "date": "2025-09-25",
+  "subject": "ruff - check and fix escape-sequence-in-docstring (#7670)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decompositions.py: -    \"\"\"Represents a unitary operation as an axis, angle, and global phase.",
+   "decompositions.py: +    r\"\"\"Represents a unitary operation as an axis, angle, and global phase."
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "574595f566d3a5abf858d0a7a4beb83e80bd2de9",
+  "date": "2025-08-05",
+  "subject": "Fix mutable_pauli_string.inplace_after() and inplace_before() (#7507)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_string.py: -    if isinstance(op.gate, global_phase_op.GlobalPhaseGate):"
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "c9839bf1e371de85651556acf3ae82d5491b3c28",
+  "date": "2025-06-25",
+  "subject": "Implements optimizations A.1 and A.2 for Quantum Shannon Decomposition (#7390)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "quantum_shannon_decomposition.py: -        global_phase = np.angle(u[i, j]) - np.angle(new_unitary[i, j])",
+   "quantum_shannon_decomposition.py: -        if np.abs(global_phase) > 1e-9:",
+   "quantum_shannon_decomposition.py: -            yield ops.global_phase_operation(np.exp(1j * global_phase))",
+   "quantum_shannon_decomposition.py: +        global_phase = _global_phase_difference(",
+   "quantum_shannon_decomposition.py: +        if not np.isclose(global_phase, 0, atol=atol):",
+   "quantum_shannon_decomposition.py: +            operations.append(ops.global_phase_operation(np.exp(1j * global_phase)))",
+   "quantum_shannon_decomposition.py: +        global_phase = _global_phase_difference(two_qubit_gates[0].matrix, operations)",
+   "quantum_shannon_decomposition.py: +        if not np.isclose(global_phase, 0, atol=atol):",
+   "quantum_shannon_decomposition.py: +            operations.append(ops.global_phase_operation(np.exp(1j * global_phase)))",
+   "quantum_shannon_decomposition.py: -        global_phase = np.angle(u[i, j]) - np.angle(new_unitary[i, j])",
+   "quantum_shannon_decomposition.py: -        if np.abs(global_phase) > 1e-9:",
+   "quantum_shannon_decomposition.py: -            yield ops.global_phase_operation(np.exp(1j * global_phase))"
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "1c0ba5b068eff07394d05d6c1a9ce93dd8b177ce",
+  "date": "2025-05-23",
+  "subject": "Flatten controlled-CZ and controlled-CX more consistently (#7365)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "common_gates.py: -                exponent=self._exponent, global_shift=self._global_shift",
+   "common_gates.py: -                exponent=self._exponent, global_shift=self._global_shift",
+   "common_gates.py: -            self._global_shift == 0",
+   "common_gates.py: -                exponent=self._exponent, global_shift=self._global_shift",
+   "common_gates.py: +        if self._global_shift != 0 or not isinstance(result, controlled_gate.ControlledGate):",
+   "common_gates.py: -            self._global_shift == 0",
+   "common_gates.py: -                exponent=self._exponent, global_shift=self._global_shift",
+   "common_gates.py: +        if self._global_shift != 0 or not isinstance(result, controlled_gate.ControlledGate):"
+  ]
+ },
+ {
+  "tool": "Cirq",
+  "commit": "9cb81ad95d1d3c24421aaf6a9b82c99a7c841c75",
+  "date": "2025-04-04",
+  "subject": "Switch to unquoted type annotations part 1 (#7193)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "circuit.py: -def _get_global_phase_and_tags_for_op(op: 'cirq.Operation') -> Tuple[Optional[complex], List[Any]]:",
+   "circuit.py: +def _get_global_phase_and_tags_for_op(op: cirq.Operation) -> Tuple[Optional[complex], List[Any]]:"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "28150d654afc079f8ff863387346217053dfe60d",
+  "date": "2026-12-09",
+  "subject": "Daily rc sync to main (#10725)",
+  "by": "N",
+  "message": [
+   "> - Preserve the coefficient phase in single-index"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "de2167fe1e5e93bfef7c2ec5f779b28881011ede",
+  "date": "2026-11-12",
+  "subject": "Fix doctests after `capture=True` became default (#10517)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "trotter_cdf.py: -        gate_set = {\"BasisRotation\", \"RZ\", \"IsingZZ\", \"GlobalPhase\", \"ForLoop\"}",
+   "trotter_cdf.py: +        gate_set = {\"BasisRotation\", \"RZ\", \"IsingZZ\", \"GlobalPhase\"}",
+   "trotter_cgf.py: +        gate_set = {\"Hadamard\", \"BasisRotation\", \"CRZ\", \"C(IsingZZ)\", \"CNOT\", \"PhaseShift\", \"GlobalPhase\"}"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "bf111645cc18cbf72a73d256c080ed8a13db989e",
+  "date": "2026-11-04",
+  "subject": "Displaying decomposition rules - State preparation, embeddings and algorithms (#10420)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "alias_sampling.py: +                    controlled :class:`~.GlobalPhase` is controlled on :math:`|0\\rangle`",
+   "alias_sampling.py: +                :class:`~.GlobalPhase` with :math:`\\ell` controls | :math:`\\delta` | 1",
+   "alias_sampling.py: +                :class:`~.GlobalPhase` | :math:`\\delta` | 1"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "2816c9595ebdad1fcd52198d3dc2ecf8a6118dd2",
+  "date": "2026-11-04",
+  "subject": "Displaying decomposition rules - Quantum chemistry and time evolution (#10421)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "one_body_block_encoding.py: +                :class:`~.GlobalPhase` | :math:`1` | 1",
+   "qubitization_thc.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "superposition_thc.py: +                :class:`~.GlobalPhase` | :math:`1` | 1",
+   "trotter_cdf.py: +                :class:`~.GlobalPhase` | :math:`1` | 1",
+   "trotter_cgf.py: +                :class:`~.GlobalPhase` | :math:`1` | 1"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "9e49d6d313eb726aba1f940a1ab6d973639e73a5",
+  "date": "2026-10-29",
+  "subject": "(2) Displaying decomposition rules - Single qubit parametric ops (#10382)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "parametric_ops_single_qubit.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "parametric_ops_single_qubit.py: +                :class:`~.GlobalPhase` | :math:`1`"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "fb5c082cbdce937411b01e89470317397bc499ce",
+  "date": "2026-10-29",
+  "subject": "Fix two bugs in `BasisRotation`: `nan` for exact zeros, and the sign convention for real-valued matrices (#10331)",
+  "by": "N",
+  "message": [
+   "- `givens_decomposition`: When commuting phases through the Givens",
+   "rotations, the phase is now read off the larger of the cosine and sine",
+   "- The complex-valued decomposition reads the phase off the sum of the"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "4de823ce99a6d5090b5cf1dfeced2a6008cedeea",
+  "date": "2026-10-27",
+  "subject": "(1) Displaying decomposition rules - Non parametric ops (#10381)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` (conditional) | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`",
+   "non_parametric_ops.py: +                :class:`~.GlobalPhase` | :math:`1`"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "c5e23dac842bc955154fae01893d227979b3ca4b",
+  "date": "2026-10-27",
+  "subject": "Truncate phase gradient rotation precision (dynamic data support) (#10312)",
+  "by": "NS",
+  "message": [
+   "Truncate phase gradient rotation precision (dynamic data support) (#10312)",
+   "We have phase gradient rotation decompositions ,following",
+   "https://pennylane.ai/compilation/phase-gradient/.",
+   "requires us to adjust the phase gradient rule's precision dynamically",
+   "An optional argument `precision_stats` is added to the phase gradient",
+   "- There always is a fallback branch with full precision (length of phase"
+  ],
+  "source": [
+   "rz_phase_gradient.py: -     qft_0: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: -     qft_1: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: -     qft_2: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +     phg_0: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +     phg_1: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +     phg_2: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +             0: \u2500\u256dGlobalPhase(1.57)\u2500\u256d\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256d\u25cf\u2500\u2524 \u256dState",
+   "rz_phase_gradient.py: +         aux_0: \u2500\u251cGlobalPhase(1.57)\u2500\u2570X\u2500\u256dSemiAdder\u2500\u2570X\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +         phg_0: \u2500\u251cGlobalPhase(1.57)\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +        work_0: \u2500\u251cGlobalPhase(1.57)\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2524 \u251cState",
+   "rz_phase_gradient.py: +        work_1: \u2500\u2570GlobalPhase(1.57)\u2500\u2500\u2500\u2500\u2570SemiAdder\u2500\u2500\u2500\u2500\u2524 \u2570State",
+   "rz_phase_gradient.py: +             0: \u2500\u256dGlobalPhase(1.18)\u2500\u256d\u25cf\u2500\u256d\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256d\u25cf\u2500\u256d\u25cf\u2500\u2524 \u256dState"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "0cbc402bcb009fb82ed5865af998cd1945c3dce0",
+  "date": "2026-09-24",
+  "subject": "Upgrade and debug THC functionalities (#10184)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "qubitization_thc.py: -from pennylane.ops import GlobalPhase, Hadamard, adjoint",
+   "qubitization_thc.py: +from pennylane.ops import GlobalPhase, Hadamard, Z, change_op_basis",
+   "superposition_thc.py: -    _add(GlobalPhase, 1)",
+   "superposition_thc.py: +    resources[GlobalPhase] += 1"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "f0328e72222dd9ae683528f19af23f774053b7d5",
+  "date": "2026-09-10",
+  "subject": "fix: add name property to phase gradient decomp rule factories (#10130)",
+  "by": "N",
+  "message": [
+   "fix: add name property to phase gradient decomp rule factories (#10130)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "8f2a9ac740ca5c51fc242c3ac1b88bbaf4e5faba",
+  "date": "2026-08-27",
+  "subject": "Add phase layer to qudit MMD loss function (#10035)",
+  "by": "N",
+  "message": [
+   "Add phase layer to qudit MMD loss function (#10035)",
+   "This PR addressed bug #10031 by adding the phase layer to the qudit"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "0dbe7d536bbed1a73769c7edc79538fa536446bc",
+  "date": "2026-08-14",
+  "subject": "Fixing superposition_thc using PL2 PauliX (#10004)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "superposition_thc.py: -from pennylane.ops import RY, BasisState, Controlled, GlobalPhase, Hadamard, MultiControlledX, X, Z",
+   "superposition_thc.py: +from pennylane.ops import RY, BasisState, GlobalPhase, Hadamard, MultiControlledX, X, Z",
+   "superposition_thc.py: -        resource_rep(GlobalPhase): 1,",
+   "superposition_thc.py: +    _add(resource_rep(GlobalPhase), 1)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "a819016f233daf9ccd96d97418f0d96025a75357",
+  "date": "2026-07-30",
+  "subject": "Template SuperpositionTHC (#9554)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "superposition_thc.py: +from pennylane.ops import RY, BasisState, Controlled, GlobalPhase, Hadamard, MultiControlledX, X, Z",
+   "superposition_thc.py: +        resource_rep(GlobalPhase): 1,",
+   "superposition_thc.py: +    GlobalPhase(np.pi)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "d83c78eacdf87c5e6c59106add9e9141793bf93c",
+  "date": "2026-07-21",
+  "subject": "Speed up sparse Pauli decomposition with grouped Walsh\u2013Hadamard transform (#9728)",
+  "by": "N",
+  "message": [
+   "  their row index) plus a `PauliY` phase, mirroring the dense routine's",
+   "  \"XOR-permute -> Walsh-Hadamard -> Y-phase\" structure."
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "821844c81730609a4583bd714127e362a98fb309",
+  "date": "2026-07-21",
+  "subject": "Fix various Pow decomposition issues (#9871)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "non_parametric_ops.py: -    qp.GlobalPhase(-np.pi / 4 * z_mod4, wires=wires)",
+   "non_parametric_ops.py: +    qp.GlobalPhase(-np.pi / 4 * z_mod4, wires=base.wires)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "86c9a0ed344b38767f4339eed9b6d2b17d5aeac9",
+  "date": "2026-07-03",
+  "subject": "Fixing phases LeftQuantumComparator (#9544)",
+  "by": "N",
+  "message": [
+   "Fixing phases LeftQuantumComparator (#9544)",
+   "LeftQuantumComparator was adding unwanted phases"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "9622b473ff0f2ba46538ee616ef4b947d4d962b0",
+  "date": "2026-06-18",
+  "subject": "Add work wire validation to decomposition rule created by `make_selectpaulirot_to_phase_gradient_decomp` (#9655)",
+  "by": "NS",
+  "message": [
+   "The number of work wires required by `SemiAdder` is fixed by the phase"
+  ],
+  "source": [
+   "decomp_selectpaulirot_phase_gradient.py: -    containing two CNOT fanouts corresponding to the binary representation of the angle (111 in this case), the :class:`~SemiAdder`, and a :class:`~GlobalPhase`.",
+   "decomp_selectpaulirot_phase_gradient.py: +    of the angle (111 in this case), the :class:`~.SemiAdder`, and a :class:`~.GlobalPhase`."
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "17d185a4cbb45e18b0a724b943e249a45c3f9e14",
+  "date": "2026-06-11",
+  "subject": "Add decomposition of `DiagonalQubitUnitary` into a single `SelectPauliRot(\"Z\")` (#9593)",
+  "by": "N",
+  "message": [
+   "phase unitaries, aka `DiagonalQubitUnitary` can be realized by acting",
+   "This is a particularly nice decomposition for phase-gradient based"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "5c54f123fb2ae61d0915d8d3a9a52a12ed5fc1f5",
+  "date": "2026-06-01",
+  "subject": "[drawer] consistent grouping symbols for all-wires measurements (closes #7807) (#9532)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decomp_rz_phase_gradient.py: -         0: \u2500\u256dGlobalPhase(2.75)\u2500\u256d\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256d\u25cf\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     aux_0: \u2500\u251cGlobalPhase(2.75)\u2500\u251c|\u03a8\u27e9\u2500\u256dSemiAdder\u2500\u251c|\u03a8\u27e9\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     aux_1: \u2500\u251cGlobalPhase(2.75)\u2500\u251c|\u03a8\u27e9\u2500\u251cSemiAdder\u2500\u251c|\u03a8\u27e9\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     aux_2: \u2500\u251cGlobalPhase(2.75)\u2500\u2570|\u03a8\u27e9\u2500\u251cSemiAdder\u2500\u2570|\u03a8\u27e9\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     qft_0: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     qft_1: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -     qft_2: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -    work_0: \u2500\u251cGlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u251cSemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: -    work_1: \u2500\u2570GlobalPhase(2.75)\u2500\u2500\u2500\u2500\u2500\u2500\u2570SemiAdder\u2500\u2500\u2500\u2500\u2500\u2500\u2524  State",
+   "decomp_rz_phase_gradient.py: +         0: \u2500\u256dGlobalPhase(2.75)\u2500\u256d\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256d\u25cf\u2500\u2500\u2500\u2524 \u256dState",
+   "decomp_rz_phase_gradient.py: +     aux_0: \u2500\u251cGlobalPhase(2.75)\u2500\u251c|\u03a8\u27e9\u2500\u256dSemiAdder\u2500\u251c|\u03a8\u27e9\u2500\u2524 \u251cState",
+   "decomp_rz_phase_gradient.py: +     aux_1: \u2500\u251cGlobalPhase(2.75)\u2500\u251c|\u03a8\u27e9\u2500\u251cSemiAdder\u2500\u251c|\u03a8\u27e9\u2500\u2524 \u251cState"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "f9e736d83eb64b01436be4f0d3fc2cd2bea579ce",
+  "date": "2026-05-04",
+  "subject": "Fix operators that use a phase gradient based decomposition to correctly track qubits (#9391)",
+  "by": "N",
+  "message": [
+   "Fix operators that use a phase gradient based decomposition to correctly track qubits (#9391)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "80dd49a3d44203a2b5334e1789f16ca886f120fc",
+  "date": "2026-04-27",
+  "subject": "fix: prevent `debug_*` helpers from accidentally mutating the circuit (#9344)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decompose.py: +        elif enabled_graph() and isinstance(op, GlobalPhase):",
+   "decompose.py: +                \"With qp.decomposition.enabled_graph(), GlobalPhase is not assumed to have a \"",
+   "decompose.py: +                \"decomposition. To disable this warning, add GlobalPhase to the gate set, or \"",
+   "decompose.py: +                \"assign a decomposition rule to GlobalPhase via the fixed_decomps keyword \"",
+   "decompose.py: +                \"argument. To make GlobalPhase decompose to nothing, you can import null_decomp \"",
+   "decompose.py: +                \"from pennylane.decomposition, and assign it to GlobalPhase.\"",
+   "decompose.py: -    elif enabled_graph() and isinstance(op, GlobalPhase):",
+   "decompose.py: -            \"With qp.decomposition.enabled_graph(), GlobalPhase is not assumed to have a \"",
+   "decompose.py: -            \"decomposition. To disable this warning, add GlobalPhase to the gate set, or \"",
+   "decompose.py: -            \"assign a decomposition rule to GlobalPhase via the fixed_decomps keyword \"",
+   "decompose.py: -            \"argument. To make GlobalPhase decompose to nothing, you can import null_decomp \"",
+   "decompose.py: -            \"from pennylane.decomposition, and assign it to GlobalPhase.\""
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "63f14ec5a7d7a89e8969ea9993378b12062b514b",
+  "date": "2026-04-08",
+  "subject": "Add docs to gate sets and fix typo (#9259)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "gate_sets.py: +\"\"\"The gate set that contains only the ``Identity`` and the ``GlobalPhase``.\"\"\"",
+   "gate_sets.py: +well as the ``Identity`` and ``GlobalPhase``. The ``MidMeasure`` operator is also included."
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "d63a414158aa5fd683ce8066ac6541309c344412",
+  "date": "2026-03-10",
+  "subject": "Controlled `ChangeOpBasis` always take the optimized decomposition (#9161)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decomposition_graph.py: -        if base_class is qml.GlobalPhase:",
+   "decomposition_graph.py: +        if base_class in {qml.GlobalPhase, qml.ops.ChangeOpBasis}:"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "739842a26cece23f22598b99b266064564b93b58",
+  "date": "2026-03-03",
+  "subject": "Introduce a tabular string format for pass-by-pass specs (#9088)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_based_computation.py: -        GlobalPhase: 3",
+   "pauli_based_computation.py: +    - GlobalPhase: 3",
+   "pauli_based_computation.py: -        GlobalPhase: 3",
+   "pauli_based_computation.py: +    - GlobalPhase: 3"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "c30e43f98ef2c65e65af67bb6e7ad160dacd5a69",
+  "date": "2026-02-17",
+  "subject": "fix: update `qml.marker` implementation to no longer be a transform (#9007)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "compile_pipeline.py: +        >>> another_pipeline = qml.decompose(gate_set={qml.RX, qml.RZ, qml.CNOT}) + qml.transforms.combine_global_phases",
+   "compile_pipeline.py: +          [2] combine_global_phases(),",
+   "compile_pipeline.py: -    >>> another_pipeline = qml.decompose(gate_set={qml.RX, qml.RZ, qml.CNOT}) + qml.transforms.combine_global_phases",
+   "compile_pipeline.py: -      [1] combine_global_phases(),"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "e199865bac50a8127808121b745cb2848fea6902",
+  "date": "2026-02-04",
+  "subject": "More graph-decomp related fixes (#8994)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "converter.py: +            kwargs[\"fixed_decomps\"] = {qml.GlobalPhase: null_decomp}"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "e5fe8a87c340f5456cdedc7738224729e4cc21ea",
+  "date": "2026-01-30",
+  "subject": "feature: improve `__str__` and `__repr__` of `CompilePipeline` (#8990)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "compile_pipeline.py: -    CompilePipeline(decompose, combine_global_phases, remove_barrier, merge_rotations, cancel_inverses, commute_controlled, commute_controlled)",
+   "compile_pipeline.py: +      [1] combine_global_phases(),",
+   "compile_pipeline.py: -    >>> another_pipeline = qml.transforms.decompose(gate_set={qml.RX, qml.RZ, qml.CNOT}) + qml.transforms.combine_global_phases",
+   "compile_pipeline.py: -    CompilePipeline(decompose, combine_global_phases, remove_barrier, merge_rotations, cancel_inverses, commute_controlled, commute_controlled)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "6db0d045dc35fabadb3456efe688bc8f0f8bf1d5",
+  "date": "2026-01-30",
+  "subject": "Miscellaneous graph-decomposition related fixes (#8965)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "unitary_decompositions.py: -        U, global_phase = math.convert_to_su4(U, return_global_phase=True)",
+   "unitary_decompositions.py: +        U, phase = math.convert_to_su4(U, return_global_phase=True)",
+   "unitary_decompositions.py: -            global_phase += _decompose_3_cnots(U, wires, global_phase)",
+   "unitary_decompositions.py: -            global_phase += ops.cond(",
+   "unitary_decompositions.py: -            )(U, wires, global_phase)",
+   "unitary_decompositions.py: -        if _is_jax_jit(U) or not math.allclose(global_phase, 0):",
+   "unitary_decompositions.py: -            ops.GlobalPhase(-global_phase)",
+   "unitary_decompositions.py: +            ops.GlobalPhase(-phase)",
+   "unitary_decompositions.py: +            ops.cond(math.logical_not(math.allclose(phase, 0)), ops.GlobalPhase)(-phase)",
+   "unitary_decompositions.py: -        U, global_phase = math.convert_to_su2(U, return_global_phase=True)",
+   "unitary_decompositions.py: +        U, phase = math.convert_to_su2(U, return_global_phase=True)",
+   "unitary_decompositions.py: -        ops.cond(math.logical_not(math.allclose(global_phase, 0)), ops.GlobalPhase)(-global_phase)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "a56293102f1a08ad305fc51d07c13c08e18cb24f",
+  "date": "2026-01-23",
+  "subject": "Fix `to_ppr` doctest (#8973)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_based_computation.py: +        GlobalPhase: 3",
+   "pauli_based_computation.py: +        GlobalPhase: 3"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "d51a00322fb9dfad1f045dc8b87040c5252aa5bd",
+  "date": "2025-12-22",
+  "subject": "Fix multiple incompatiblities with NumPy 2.4 (#8808)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "default_clifford.py: -        global_phase = ops.GlobalPhase(math.sum(op.data[0] for op in global_phase_ops))",
+   "default_clifford.py: +        global_phase = ops.GlobalPhase(sum(op.data[0] for op in global_phase_ops))",
+   "default_clifford.py: -            global_phase = ops.GlobalPhase(math.sum(op.data[0] for op in global_phase_ops))",
+   "default_clifford.py: +            global_phase = ops.GlobalPhase(sum(op.data[0] for op in global_phase_ops))"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "1096074e61e7c426d381a58ffa1cff3ef040b427",
+  "date": "2025-12-16",
+  "subject": "Transforms SelectPauliRot (phase gradient) (#8738)",
+  "by": "N",
+  "message": [
+   "Transforms SelectPauliRot (phase gradient) (#8738)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "f28334e9675134b6c098f791f68c2ffbd47ae854",
+  "date": "2025-12-09",
+  "subject": "Standardize the output format of `qml.specs` (#8713)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decompose.py: -        defaultdict(<class 'int'>, {'RZ': 12, 'RX': 7, 'GlobalPhase': 6, 'CZ': 3})",
+   "decompose.py: +        {'RZ': 12, 'RX': 7, 'GlobalPhase': 6, 'CZ': 3}"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "3560f0a9e846b587d60dfa357e64cb44957cf265",
+  "date": "2025-10-31",
+  "subject": "doctest the transforms module (#8557)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "combine_global_phases.py: -    0: \u2500\u2500Y\u2500\u2500\u2500\u2500\u2500GlobalPhase(0.76)\u2500\u2524 \u256d<X@Z>",
+   "combine_global_phases.py: -    1: \u2500\u2500H\u2500\u256d\u25cf\u2500\u2500GlobalPhase(0.76)\u2500\u2524 \u2570<X@Z>",
+   "combine_global_phases.py: -    2: \u2500\u2500\u2500\u2500\u2570X\u2500\u2500GlobalPhase(0.76)\u2500\u2524",
+   "combine_global_phases.py: +    0: \u2500\u2500Y\u2500\u2500\u2500\u2500\u256dGlobalPhase(0.76)\u2500\u2524 \u256d<X@Z>",
+   "combine_global_phases.py: +    1: \u2500\u2500H\u2500\u256d\u25cf\u2500\u251cGlobalPhase(0.76)\u2500\u2524 \u2570<X@Z>",
+   "combine_global_phases.py: +    2: \u2500\u2500\u2500\u2500\u2570X\u2500\u2570GlobalPhase(0.76)\u2500\u2524",
+   "decompose.py: -            defaultdict(int, {'RZ': 12, 'RX': 7, 'GlobalPhase': 6, 'CZ': 3})",
+   "decompose.py: +        defaultdict(<class 'int'>, {'RZ': 12, 'RX': 7, 'GlobalPhase': 6, 'CZ': 3})"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "233444d10bd6242660f649170d6b873fda3e085d",
+  "date": "2025-10-08",
+  "subject": "Fix diagonalize_measurements xdsl pass bug (#8383)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "diagonalize_measurements.py: +    GlobalPhaseOp,",
+   "diagonalize_measurements.py: +                    use.operation, (CustomOp, GlobalPhaseOp, MultiRZOp, QubitUnitaryOp)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "f02362925ba6acfa22be00d4e54ebedc8d9976f3",
+  "date": "2025-10-03",
+  "subject": "[doctest] update many modules (#8328)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "expand_tape.py: +        0: \u2500\u256dSWAP\u2500\u2500RX\u2500\u256dGlobalPhase\u2500\u2524  <X>",
+   "expand_tape.py: +        2: \u2500\u2570SWAP\u2500\u2500\u2500\u2500\u2500\u2570GlobalPhase\u2500\u2524",
+   "expand_tape.py: -        0: \u2500\u256d\u25cf\u2500\u256dX\u2500\u256d\u25cf\u2500\u2500RZ\u2500\u2500GlobalPhase\u2500\u2500RX\u2500\u2500RZ\u2500\u2500GlobalPhase\u2500\u2524  <Z>",
+   "expand_tape.py: -        2: \u2500\u2570X\u2500\u2570\u25cf\u2500\u2570X\u2500\u2500\u2500\u2500\u2500\u2500GlobalPhase\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500GlobalPhase\u2500\u2524",
+   "qscript.py: +            0: \u2500\u256dSWAP\u2500\u2500RX\u2500\u256dGlobalPhase\u2500\u2524  <X>",
+   "qscript.py: +            2: \u2500\u2570SWAP\u2500\u2500\u2500\u2500\u2500\u2570GlobalPhase\u2500\u2524",
+   "qscript.py: -            0: \u2500\u256d\u25cf\u2500\u256dX\u2500\u256d\u25cf\u2500\u2500RZ\u2500\u2500GlobalPhase\u2500\u2500RX\u2500\u2500RZ\u2500\u2500GlobalPhase\u2500\u2524  <Z>",
+   "qscript.py: -            2: \u2500\u2570X\u2500\u2570\u25cf\u2500\u2570X\u2500\u2500\u2500\u2500\u2500\u2500GlobalPhase\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500GlobalPhase\u2500\u2524"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "7b52c48ab9ead830f337bf140bfb7d332258e166",
+  "date": "2025-07-29",
+  "subject": "[circ. dep] enforce `templates.subroutines` module as \"auxiliary\" (#7865)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "prepselprep.py: +from pennylane.ops import GlobalPhase, LinearCombination, adjoint",
+   "prepselprep.py: -        new_op = op @ qml.GlobalPhase(-angle, wires=op.wires)",
+   "prepselprep.py: +        new_op = op @ GlobalPhase(-angle, wires=op.wires)",
+   "reflection.py: -        ops.append(qml.GlobalPhase(np.pi))",
+   "reflection.py: +        decomp_ops.append(ops.GlobalPhase(np.pi))",
+   "reflection.py: -        qml.GlobalPhase: 1,",
+   "reflection.py: +        ops.GlobalPhase: 1,",
+   "reflection.py: -    qml.GlobalPhase(np.pi)",
+   "reflection.py: +    ops.GlobalPhase(np.pi)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "a565cd69ad025796923f0354d084f9ca7267ab18",
+  "date": "2025-07-21",
+  "subject": "use `ruff` and `pyupgrade` to support `3.11`+ python language features (#7860)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "_add_obj.py: -    obj: Union[GlobalPhase, Identity],",
+   "_add_obj.py: +    obj: GlobalPhase | Identity,"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "8bae5b8669e016e97d22e14eb9a199f1e1d02f28",
+  "date": "2025-07-03",
+  "subject": "BugFix: handle lists in resource params of BasisState (#7722)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "state_preparation.py: +    return {qml.X: num_wires - 1 or num_wires, qml.RX: 1, qml.GlobalPhase: 1}",
+   "state_preparation.py: +        global_phase = 0.0",
+   "state_preparation.py: +            global_phase += basis * np.pi / 2",
+   "state_preparation.py: +        qml.GlobalPhase(-global_phase)"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "f0169c707759458e7d03cab3f73d40d19a379ac9",
+  "date": "2025-06-11",
+  "subject": "Caching Improvements for Clifford+T Decomposition (#7454)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "solovay_kitaev.py: -    return map_tape.operations + [global_phase]",
+   "solovay_kitaev.py: +    return new_tape.operations + [global_phase]"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "26a7903b977b0b9ecb9b7b5637f3c40b22f99744",
+  "date": "2025-06-06",
+  "subject": "[Decomposition] Add `work_wire_type` to all controlled operators. (#7612)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "controlled_decompositions.py: -        ops.cond(_not_zero(global_phase), _ctrl_global_phase)(global_phase, control_wires)",
+   "controlled_decompositions.py: +        ops.cond(_not_zero(global_phase), _ctrl_global_phase)(",
+   "controlled_decompositions.py: +            global_phase,",
+   "controlled_decompositions.py: -            controlled_resource_rep(ops.GlobalPhase, {}, num_control_wires=num_control_wires): 1,",
+   "controlled_decompositions.py: +                ops.GlobalPhase,",
+   "controlled_decompositions.py: -        controlled_resource_rep(ops.GlobalPhase, {}, num_control_wires=num_control_wires): 1,",
+   "controlled_decompositions.py: +            ops.GlobalPhase,",
+   "controlled_decompositions.py: -    ops.cond(_not_zero(phase), _ctrl_global_phase)(phase, wires[:-1])",
+   "controlled_decompositions.py: +    ops.cond(_not_zero(phase), _ctrl_global_phase)(phase, wires[:-1], wires[-1], \"dirty\")",
+   "controlled_decompositions.py: -        controlled_resource_rep(ops.GlobalPhase, {}, num_control_wires=num_control_wires): 1,",
+   "controlled_decompositions.py: +            ops.GlobalPhase,",
+   "controlled_decompositions.py: -    ops.cond(_not_zero(phase), _ctrl_global_phase)(phase, wires[:-1])"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "b8750b125c3c75e1a850329628c7bd7c92425a80",
+  "date": "2025-06-06",
+  "subject": "Docstring fix for phase polynomial IR in Labs (#7629)",
+  "by": "N",
+  "message": [
+   "Docstring fix for phase polynomial IR in Labs (#7629)"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "a0583265a18d9f303cfdf87119688bb2fe724bda",
+  "date": "2025-06-04",
+  "subject": "[FTQC] Add offline byproduct correction support  (#7447)",
+  "by": "N",
+  "message": [
+   "based on the `Paulis` recorded in the function, i.e. the phase of",
+   "- `phase` information for correction of each wire.",
+   "5. Finally, the phase factor used to correct measurement results is"
+  ],
+  "source": []
+ },
+ {
+  "tool": "pennylane",
+  "commit": "d4131018ff99f4a4cd060b1f05c897683fb4f0aa",
+  "date": "2025-05-30",
+  "subject": "New decomposition of `QubitUnitary` based on Cartan decomposition (#7474)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "unitary_decompositions.py: +    as a global phase. See documentation of _decompose_3_cnots for details.",
+   "unitary_decompositions.py: +    0: \u2500\u256dX\u2500\u2500RZ(d)\u2500\u256d\u25cf\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256dX\u2500\u2500GlobalPhase(e)\u2500\u2524",
+   "unitary_decompositions.py: +    1: \u2500\u2570\u25cf\u2500\u2500RY(b)\u2500\u2570X\u2500\u2500RY(a)\u2500\u2570\u25cf\u2500\u2500GlobalPhase(e)\u2500\u2524",
+   "unitary_decompositions.py: +    \"\"\"Calls the GlobalPhase with a negative sign. Used in a ``cond`` call which requires"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "c73e73b19c8d38e63b41ca4c8039d9f430c55da1",
+  "date": "2025-05-28",
+  "subject": "Add `.gitattributes` file to enforce LF line endings (#7502)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "metric_tensor.py: -        qops.PhaseShift: qops.CZ,  # PhaseShift is the same as RZ up to a global phase",
+   "metric_tensor.py: +        qops.PhaseShift: qops.CZ,  # PhaseShift is the same as RZ up to a global phase"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "e97f81dd94dd7d3cbed9a741d0a70607a833319e",
+  "date": "2025-05-27",
+  "subject": "[FTQC]Add Clifford commutation method to Pauli Tracking (#7444)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "pauli_tracker.py: -        A Pauli operator is returned for a list of Pauli operator up to a global phase.",
+   "pauli_tracker.py: +    up to a global phase to move the :math:`xz` through the :math:`clifford\\_op` and returns the :math:`new\\_xz`. Note that :math:`xz` and"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "034619082b0f8882ec215ea29f3d74a155fc580c",
+  "date": "2025-05-20",
+  "subject": "[Decomposition] Custom decomposition rules for symbolic operators (#7347)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "decomposition_graph.py: -            rule = controlled_global_phase_decomp",
+   "decomposition_graph.py: +            return [controlled_global_phase_decomp]"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "ad1989d35541da6cd7200728f4a95643927b978b",
+  "date": "2025-05-14",
+  "subject": "[circ. deps] enforce `gradients` as `auxiliary` module (#7416)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "metric_tensor.py: -        qml.PhaseShift: qml.CZ,  # PhaseShift is the same as RZ up to a global phase",
+   "metric_tensor.py: +        qops.PhaseShift: qops.CZ,  # PhaseShift is the same as RZ up to a global phase"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "dc17fa13b8cf9447e33b9e82cd0ecf90ac478481",
+  "date": "2025-04-15",
+  "subject": "fix problematic `__init__.py` imports (#7200)",
+  "by": "S",
+  "message": [],
+  "source": [
+   "__init__.py: -from ..identity import GlobalPhase, Identity",
+   "__init__.py: +from ..identity import GlobalPhase, Identity, I"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "5f5cfe3f0229b7a2fba3e7d5dc69f62e1652f78b",
+  "date": "2025-04-14",
+  "subject": "fixing queuing in `QubitUnitary` decomposition (#7270)",
+  "by": "NS",
+  "message": [
+   "The qubitUnitary decomposition was correct but the overall phase was not"
+  ],
+  "source": [
+   "two_qubit_unitary.py: -    decomp.append(qml.GlobalPhase(angle))",
+   "two_qubit_unitary.py: +        decomp.append(qml.GlobalPhase(angle))"
+  ]
+ },
+ {
+  "tool": "pennylane",
+  "commit": "fe30a7b935ac5df93f671fa70264ef956f5d1d7c",
+  "date": "2025-04-02",
+  "subject": "[BugFix] `qml.transforms.to_zx` not properly translating adjoint ops (#7188)",
+  "by": "N",
+  "message": [
+   "`Fraction` instead of `float` (although the `gate.phase` is still"
+  ],
+  "source": []
+ }
+]

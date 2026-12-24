@@ -1,0 +1,483 @@
+id,tool,crate,file,line,column,function,operator,mutant,occurrence
+B001,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/bm_synthesis.rs,229,21,decompose_clifford_1q,BinaryOperator,replace && with || in decompose_clifford_1q,0
+B002,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/bm_synthesis.rs,229,24,decompose_clifford_1q,UnaryOperator,delete ! in decompose_clifford_1q,0
+B003,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/bm_synthesis.rs,235,15,decompose_clifford_1q,UnaryOperator,delete ! in decompose_clifford_1q,0
+B004,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/bm_synthesis.rs,235,29,decompose_clifford_1q,BinaryOperator,replace && with || in decompose_clifford_1q,0
+B005,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/bm_synthesis.rs,241,28,decompose_clifford_1q,BinaryOperator,replace && with || in decompose_clifford_1q,0
+B006,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/random_clifford.rs,153,64,random_clifford_tableau_inner,BinaryOperator,replace * with + in random_clifford_tableau_inner,0
+B007,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/random_clifford.rs,153,64,random_clifford_tableau_inner,BinaryOperator,replace * with / in random_clifford_tableau_inner,0
+B008,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,141,48,adjust_final_pauli_gates,BinaryOperator,replace * with + in adjust_final_pauli_gates,0
+B009,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,141,48,adjust_final_pauli_gates,BinaryOperator,replace * with / in adjust_final_pauli_gates,0
+B010,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,157,53,adjust_final_pauli_gates,BinaryOperator,replace % with + in adjust_final_pauli_gates,0
+B011,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,157,53,adjust_final_pauli_gates,BinaryOperator,replace % with / in adjust_final_pauli_gates,0
+B012,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,157,57,adjust_final_pauli_gates,BinaryOperator,replace == with != in adjust_final_pauli_gates,0
+B013,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,161,35,adjust_final_pauli_gates,BinaryOperator,replace && with || in adjust_final_pauli_gates,0
+B014,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,161,60,adjust_final_pauli_gates,BinaryOperator,replace + with * in adjust_final_pauli_gates,0
+B015,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,161,60,adjust_final_pauli_gates,BinaryOperator,replace + with - in adjust_final_pauli_gates,0
+B016,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,165,41,adjust_final_pauli_gates,BinaryOperator,replace + with * in adjust_final_pauli_gates,0
+B017,cargo-mutants,qiskit-synthesis,crates/synthesis/src/clifford/utils.rs,165,41,adjust_final_pauli_gates,BinaryOperator,replace + with - in adjust_final_pauli_gates,0
+B018,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,218,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[true, false], [false, true]] in synth_cnotdihedral_two_qubits_inner",0
+B019,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,232,17,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm (2, true) |(6, false) in synth_cnotdihedral_two_qubits_inner",0
+B020,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,244,17,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm (6, true) |(2, false) in synth_cnotdihedral_two_qubits_inner",0
+B021,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,267,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[true, false], [true, true]] in synth_cnotdihedral_two_qubits_inner",0
+B022,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,279,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[true, true], [false, true]] in synth_cnotdihedral_two_qubits_inner",0
+B023,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,291,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[false, true], [true, true]] in synth_cnotdihedral_two_qubits_inner",0
+B024,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,304,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[true, true], [true, false]] in synth_cnotdihedral_two_qubits_inner",0
+B025,cargo-mutants,qiskit-synthesis,crates/synthesis/src/cnotdihedral/dihedral.rs,317,9,synth_cnotdihedral_two_qubits_inner,MatchArm,"delete match arm [[false, true], [true, false]] in synth_cnotdihedral_two_qubits_inner",0
+B026,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,37,23,diagonal_gate_circuit,BinaryOperator,replace * with + in diagonal_gate_circuit,0
+B027,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,37,23,diagonal_gate_circuit,BinaryOperator,replace * with / in diagonal_gate_circuit,0
+B028,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,46,38,diagonal_gate_circuit,BinaryOperator,replace + with * in diagonal_gate_circuit,0
+B029,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,46,38,diagonal_gate_circuit,BinaryOperator,replace + with - in diagonal_gate_circuit,0
+B030,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,27,diagonal_gate_circuit,BinaryOperator,replace / with % in diagonal_gate_circuit,0
+B031,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,27,diagonal_gate_circuit,BinaryOperator,replace / with * in diagonal_gate_circuit,0
+B032,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,40,diagonal_gate_circuit,BinaryOperator,replace + with * in diagonal_gate_circuit,0
+B033,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,40,diagonal_gate_circuit,BinaryOperator,replace + with - in diagonal_gate_circuit,0
+B034,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,48,diagonal_gate_circuit,BinaryOperator,replace / with % in diagonal_gate_circuit,0
+B035,cargo-mutants,qiskit-synthesis,crates/synthesis/src/diagonal.rs,47,48,diagonal_gate_circuit,BinaryOperator,replace / with * in diagonal_gate_circuit,0
+B036,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,192,32,GateSequence::dot,BinaryOperator,replace + with * in GateSequence::dot,0
+B037,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,192,32,GateSequence::dot,BinaryOperator,replace + with - in GateSequence::dot,0
+B038,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,218,20,GateSequence::adjoint,UnaryOperator,delete - in GateSequence::adjoint,0
+B039,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,275,42,GateSequence::compute_phase,BinaryOperator,replace - with + in GateSequence::compute_phase,0
+B040,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,275,42,GateSequence::compute_phase,BinaryOperator,replace - with / in GateSequence::compute_phase,0
+B041,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,284,32,GateSequence::compute_phase,BinaryOperator,replace + with * in GateSequence::compute_phase,0
+B042,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,284,32,GateSequence::compute_phase,BinaryOperator,replace + with - in GateSequence::compute_phase,0
+B043,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,316,20,GateSequence::push,BinaryOperator,replace += with *= in GateSequence::push,0
+B044,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/basic_approximations.rs,316,20,GateSequence::push,BinaryOperator,replace += with -= in GateSequence::push,0
+B045,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,258,9,standard_gates_to_so3,MatchArm,delete match arm StandardGate::T in standard_gates_to_so3,0
+B046,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,270,25,standard_gates_to_so3,UnaryOperator,delete - in standard_gates_to_so3,0
+B047,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,273,9,standard_gates_to_so3,MatchArm,delete match arm StandardGate::Tdg in standard_gates_to_so3,0
+B048,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,288,9,standard_gates_to_so3,MatchArm,delete match arm StandardGate::S in standard_gates_to_so3,0
+B049,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,290,25,standard_gates_to_so3,UnaryOperator,delete - in standard_gates_to_so3,0
+B050,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,293,9,standard_gates_to_so3,MatchArm,delete match arm StandardGate::Sdg in standard_gates_to_so3,0
+B051,cargo-mutants,qiskit-synthesis,crates/synthesis/src/discrete_basis/math.rs,298,9,standard_gates_to_so3,MatchArm,delete match arm StandardGate::H in standard_gates_to_so3,0
+B052,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,34,circuit_kak,BinaryOperator,replace - with + in circuit_kak,0
+B053,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,34,circuit_kak,BinaryOperator,replace - with / in circuit_kak,0
+B054,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,41,circuit_kak,BinaryOperator,replace + with * in circuit_kak,0
+B055,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,41,circuit_kak,BinaryOperator,replace + with - in circuit_kak,0
+B056,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,48,circuit_kak,BinaryOperator,replace / with % in circuit_kak,0
+B057,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,164,48,circuit_kak,BinaryOperator,replace / with * in circuit_kak,0
+B058,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,173,26,circuit_kak,BinaryOperator,replace += with *= in circuit_kak,0
+B059,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,173,26,circuit_kak,BinaryOperator,replace += with -= in circuit_kak,0
+B060,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,173,33,circuit_kak,BinaryOperator,replace / with % in circuit_kak,0
+B061,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,173,33,circuit_kak,BinaryOperator,replace / with * in circuit_kak,0
+B062,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,181,22,circuit_kak,BinaryOperator,replace += with *= in circuit_kak,0
+B063,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,181,22,circuit_kak,BinaryOperator,replace += with -= in circuit_kak,0
+B064,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,192,22,circuit_kak,BinaryOperator,replace += with *= in circuit_kak,0
+B065,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,192,22,circuit_kak,BinaryOperator,replace += with -= in circuit_kak,0
+B066,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,192,29,circuit_kak,BinaryOperator,replace / with % in circuit_kak,0
+B067,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,192,29,circuit_kak,BinaryOperator,replace / with * in circuit_kak,0
+B068,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,198,22,circuit_kak,BinaryOperator,replace += with *= in circuit_kak,0
+B069,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,198,22,circuit_kak,BinaryOperator,replace += with -= in circuit_kak,0
+B070,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,198,29,circuit_kak,BinaryOperator,replace / with % in circuit_kak,0
+B071,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,198,29,circuit_kak,BinaryOperator,replace / with * in circuit_kak,0
+B072,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,352,30,circuit_psx_gen,BinaryOperator,replace += with *= in circuit_psx_gen,0
+B073,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,352,30,circuit_psx_gen,BinaryOperator,replace += with -= in circuit_psx_gen,0
+B074,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,360,30,circuit_psx_gen,BinaryOperator,replace -= with += in circuit_psx_gen,0
+B075,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,360,30,circuit_psx_gen,BinaryOperator,replace -= with /= in circuit_psx_gen,0
+B076,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,367,26,circuit_psx_gen,BinaryOperator,replace -= with += in circuit_psx_gen,0
+B077,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,367,26,circuit_psx_gen,BinaryOperator,replace -= with /= in circuit_psx_gen,0
+B078,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,367,32,circuit_psx_gen,BinaryOperator,replace / with % in circuit_psx_gen,0
+B079,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,367,32,circuit_psx_gen,BinaryOperator,replace / with * in circuit_psx_gen,0
+B080,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,524,42,generate_circuit,BinaryOperator,replace += with *= in generate_circuit,0
+B081,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,524,42,generate_circuit,BinaryOperator,replace += with -= in generate_circuit,0
+B082,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,524,49,generate_circuit,BinaryOperator,replace / with % in generate_circuit,0
+B083,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,524,49,generate_circuit,BinaryOperator,replace / with * in generate_circuit,0
+B084,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,557,38,generate_circuit,BinaryOperator,replace += with *= in generate_circuit,0
+B085,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,557,38,generate_circuit,BinaryOperator,replace += with -= in generate_circuit,0
+B086,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,557,44,generate_circuit,BinaryOperator,replace / with % in generate_circuit,0
+B087,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,557,44,generate_circuit,BinaryOperator,replace / with * in generate_circuit,0
+B088,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,584,42,generate_circuit,BinaryOperator,replace += with *= in generate_circuit,0
+B089,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,584,42,generate_circuit,BinaryOperator,replace += with -= in generate_circuit,0
+B090,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,584,49,generate_circuit,BinaryOperator,replace / with % in generate_circuit,0
+B091,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,584,49,generate_circuit,BinaryOperator,replace / with * in generate_circuit,0
+B092,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1000,21,params_zyz_inner,BinaryOperator,replace * with + in params_zyz_inner,0
+B093,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1000,21,params_zyz_inner,BinaryOperator,replace * with / in params_zyz_inner,0
+B094,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,17,params_zxz_inner,BinaryOperator,replace + with * in params_zxz_inner,0
+B095,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,17,params_zxz_inner,BinaryOperator,replace + with - in params_zxz_inner,0
+B096,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,22,params_zxz_inner,BinaryOperator,replace / with % in params_zxz_inner,0
+B097,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,22,params_zxz_inner,BinaryOperator,replace / with * in params_zxz_inner,0
+B098,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,32,params_zxz_inner,BinaryOperator,replace - with + in params_zxz_inner,0
+B099,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,32,params_zxz_inner,BinaryOperator,replace - with / in params_zxz_inner,0
+B100,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,37,params_zxz_inner,BinaryOperator,replace / with % in params_zxz_inner,0
+B101,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1011,37,params_zxz_inner,BinaryOperator,replace / with * in params_zxz_inner,0
+B102,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,29,params_u3_inner,BinaryOperator,replace - with + in params_u3_inner,0
+B103,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,29,params_u3_inner,BinaryOperator,replace - with / in params_u3_inner,0
+B104,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,35,params_u3_inner,BinaryOperator,replace * with + in params_u3_inner,0
+B105,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,35,params_u3_inner,BinaryOperator,replace * with / in params_u3_inner,0
+B106,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,42,params_u3_inner,BinaryOperator,replace + with * in params_u3_inner,0
+B107,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1027,42,params_u3_inner,BinaryOperator,replace + with - in params_u3_inner,0
+B108,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,29,params_u1x_inner,BinaryOperator,replace - with + in params_u1x_inner,0
+B109,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,29,params_u1x_inner,BinaryOperator,replace - with / in params_u1x_inner,0
+B110,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,35,params_u1x_inner,BinaryOperator,replace * with + in params_u1x_inner,0
+B111,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,35,params_u1x_inner,BinaryOperator,replace * with / in params_u1x_inner,0
+B112,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,44,params_u1x_inner,BinaryOperator,replace + with * in params_u1x_inner,0
+B113,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,44,params_u1x_inner,BinaryOperator,replace + with - in params_u1x_inner,0
+B114,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,50,params_u1x_inner,BinaryOperator,replace + with * in params_u1x_inner,0
+B115,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1042,50,params_u1x_inner,BinaryOperator,replace + with - in params_u1x_inner,0
+B116,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,15,params_xyx_inner,BinaryOperator,replace + with * in params_xyx_inner,0
+B117,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,15,params_xyx_inner,BinaryOperator,replace + with - in params_xyx_inner,0
+B118,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,26,params_xyx_inner,BinaryOperator,replace + with * in params_xyx_inner,0
+B119,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,26,params_xyx_inner,BinaryOperator,replace + with - in params_xyx_inner,0
+B120,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,36,params_xyx_inner,BinaryOperator,replace - with + in params_xyx_inner,0
+B121,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,36,params_xyx_inner,BinaryOperator,replace - with / in params_xyx_inner,0
+B122,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,42,params_xyx_inner,BinaryOperator,replace - with + in params_xyx_inner,0
+B123,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,42,params_xyx_inner,BinaryOperator,replace - with / in params_xyx_inner,0
+B124,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,49,params_xyx_inner,BinaryOperator,replace / with % in params_xyx_inner,0
+B125,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1070,49,params_xyx_inner,BinaryOperator,replace / with * in params_xyx_inner,0
+B126,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1083,29,params_xzx_inner,BinaryOperator,replace / with % in params_xzx_inner,0
+B127,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1083,29,params_xzx_inner,BinaryOperator,replace / with * in params_xzx_inner,0
+B128,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1096,29,params_xzx_inner,BinaryOperator,replace + with * in params_xzx_inner,0
+B129,cargo-mutants,qiskit-synthesis,crates/synthesis/src/euler_one_qubit_decomposer.rs,1096,29,params_xzx_inner,BinaryOperator,replace + with - in params_xzx_inner,0
+B130,cargo-mutants,qiskit-synthesis,crates/synthesis/src/evolution/mcts.rs,681,86,MctsAlgorithm::process_all_identity_paulis,UnaryOperator,delete - in MctsAlgorithm::process_all_identity_paulis,0
+B131,cargo-mutants,qiskit-synthesis,crates/synthesis/src/evolution/mcts.rs,840,12,pauli_network_mcts_inner,UnaryOperator,delete ! in pauli_network_mcts_inner,0
+B132,cargo-mutants,qiskit-synthesis,crates/synthesis/src/evolution/pauli_network.rs,180,80,inject_rotations,UnaryOperator,delete - in inject_rotations,0
+B133,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,45,36,_initialize_phase_schedule,BinaryOperator,replace += with *= in _initialize_phase_schedule,0
+B134,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,45,36,_initialize_phase_schedule,BinaryOperator,replace += with -= in _initialize_phase_schedule,0
+B135,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,46,36,_initialize_phase_schedule,BinaryOperator,replace += with *= in _initialize_phase_schedule,0
+B136,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,46,36,_initialize_phase_schedule,BinaryOperator,replace += with -= in _initialize_phase_schedule,0
+B137,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,47,36,_initialize_phase_schedule,BinaryOperator,replace += with *= in _initialize_phase_schedule,0
+B138,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,47,36,_initialize_phase_schedule,BinaryOperator,replace += with -= in _initialize_phase_schedule,0
+B139,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,155,25,_update_phase_schedule,BinaryOperator,replace && with || in _update_phase_schedule,0
+B140,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,155,28,_update_phase_schedule,UnaryOperator,delete ! in _update_phase_schedule,0
+B141,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,78,_update_phase_schedule,BinaryOperator,replace + with * in _update_phase_schedule,0
+B142,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,78,_update_phase_schedule,BinaryOperator,replace + with - in _update_phase_schedule,0
+B143,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,86,_update_phase_schedule,BinaryOperator,replace * with + in _update_phase_schedule,0
+B144,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,86,_update_phase_schedule,BinaryOperator,replace * with / in _update_phase_schedule,0
+B145,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,91,_update_phase_schedule,BinaryOperator,replace % with + in _update_phase_schedule,0
+B146,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,164,91,_update_phase_schedule,BinaryOperator,replace % with / in _update_phase_schedule,0
+B147,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,74,_update_phase_schedule,BinaryOperator,replace + with * in _update_phase_schedule,0
+B148,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,74,_update_phase_schedule,BinaryOperator,replace + with - in _update_phase_schedule,0
+B149,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,82,_update_phase_schedule,BinaryOperator,replace * with + in _update_phase_schedule,0
+B150,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,82,_update_phase_schedule,BinaryOperator,replace * with / in _update_phase_schedule,0
+B151,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,87,_update_phase_schedule,BinaryOperator,replace % with + in _update_phase_schedule,0
+B152,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,170,87,_update_phase_schedule,BinaryOperator,replace % with / in _update_phase_schedule,0
+B153,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,208,38,_apply_phase_to_nw_circuit,BinaryOperator,replace % with + in _apply_phase_to_nw_circuit,0
+B154,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,208,38,_apply_phase_to_nw_circuit,BinaryOperator,replace % with / in _apply_phase_to_nw_circuit,0
+B155,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,33,_apply_phase_to_nw_circuit,BinaryOperator,replace - with + in _apply_phase_to_nw_circuit,0
+B156,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,33,_apply_phase_to_nw_circuit,BinaryOperator,replace - with / in _apply_phase_to_nw_circuit,0
+B157,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,37,_apply_phase_to_nw_circuit,BinaryOperator,replace - with + in _apply_phase_to_nw_circuit,0
+B158,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,37,_apply_phase_to_nw_circuit,BinaryOperator,replace - with / in _apply_phase_to_nw_circuit,0
+B159,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,44,_apply_phase_to_nw_circuit,BinaryOperator,replace - with + in _apply_phase_to_nw_circuit,0
+B160,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,44,_apply_phase_to_nw_circuit,BinaryOperator,replace - with / in _apply_phase_to_nw_circuit,0
+B161,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,48,_apply_phase_to_nw_circuit,BinaryOperator,replace - with + in _apply_phase_to_nw_circuit,0
+B162,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,48,_apply_phase_to_nw_circuit,BinaryOperator,replace - with / in _apply_phase_to_nw_circuit,0
+B163,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,54,_apply_phase_to_nw_circuit,BinaryOperator,replace % with + in _apply_phase_to_nw_circuit,0
+B164,cargo-mutants,qiskit-synthesis,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,218,54,_apply_phase_to_nw_circuit,BinaryOperator,replace % with / in _apply_phase_to_nw_circuit,0
+B165,cargo-mutants,qiskit-synthesis,crates/synthesis/src/matrix/sim.rs,54,66,sim_unitary_circuit,BinaryOperator,replace * with + in sim_unitary_circuit,0
+B166,cargo-mutants,qiskit-synthesis,crates/synthesis/src/matrix/sim.rs,54,66,sim_unitary_circuit,BinaryOperator,replace * with / in sim_unitary_circuit,0
+B167,cargo-mutants,qiskit-synthesis,crates/synthesis/src/matrix/two_qubit.rs,209,20,Separable1q::apply_on_qubit,BinaryOperator,replace += with *= in Separable1q::apply_on_qubit,0
+B168,cargo-mutants,qiskit-synthesis,crates/synthesis/src/matrix/two_qubit.rs,209,20,Separable1q::apply_on_qubit,BinaryOperator,replace += with -= in Separable1q::apply_on_qubit,0
+B169,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,280,72,<impl CircuitDataForSynthesis for CircuitData>::inverse,UnaryOperator,delete - in <impl CircuitDataForSynthesis for CircuitData>::inverse,0
+B170,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,390,21,synth_mcx_n_dirty_i15,BinaryOperator,replace <= with > in synth_mcx_n_dirty_i15,0
+B171,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,390,26,synth_mcx_n_dirty_i15,BinaryOperator,replace || with && in synth_mcx_n_dirty_i15,0
+B172,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,390,43,synth_mcx_n_dirty_i15,BinaryOperator,replace == with != in synth_mcx_n_dirty_i15,0
+B173,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,390,48,synth_mcx_n_dirty_i15,BinaryOperator,replace && with || in synth_mcx_n_dirty_i15,0
+B174,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,390,51,synth_mcx_n_dirty_i15,UnaryOperator,delete ! in synth_mcx_n_dirty_i15,0
+B175,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,402,16,synth_mcx_n_dirty_i15,UnaryOperator,delete ! in synth_mcx_n_dirty_i15,0
+B176,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,2077,40,synth_mc_rot_noaux,UnaryOperator,delete - in synth_mc_rot_noaux,0
+B177,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,2245,36,synth_mcp_noaux_v24,BinaryOperator,replace / with % in synth_mcp_noaux_v24,0
+B178,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,2245,36,synth_mcp_noaux_v24,BinaryOperator,replace / with * in synth_mcp_noaux_v24,0
+B179,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,2250,32,synth_mcp_noaux_v24,BinaryOperator,replace / with % in synth_mcp_noaux_v24,0
+B180,cargo-mutants,qiskit-synthesis,crates/synthesis/src/multi_controlled/mcx.rs,2250,32,synth_mcp_noaux_v24,BinaryOperator,replace / with * in synth_mcp_noaux_v24,0
+B181,cargo-mutants,qiskit-synthesis,crates/synthesis/src/pauli_evolution.rs,513,55,add_open_control,BinaryOperator,replace - with + in add_open_control,0
+B182,cargo-mutants,qiskit-synthesis,crates/synthesis/src/pauli_evolution.rs,513,55,add_open_control,BinaryOperator,replace - with / in add_open_control,0
+B183,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,28,synth_qft_line,BinaryOperator,replace / with % in synth_qft_line,0
+B184,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,28,synth_qft_line,BinaryOperator,replace / with * in synth_qft_line,0
+B185,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,46,synth_qft_line,BinaryOperator,replace - with + in synth_qft_line,0
+B186,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,46,synth_qft_line,BinaryOperator,replace - with / in synth_qft_line,0
+B187,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,50,synth_qft_line,BinaryOperator,replace + with * in synth_qft_line,0
+B188,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,77,50,synth_qft_line,BinaryOperator,replace + with - in synth_qft_line,0
+B189,cargo-mutants,qiskit-synthesis,crates/synthesis/src/qft/qft_decompose_lnn.rs,82,53,synth_qft_line,UnaryOperator,delete - in synth_qft_line,0
+B190,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,81,13,circuit_from_string,MatchArm,delete match arm 'W' in circuit_from_string,0
+B191,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,147,9,gridsynth_unitary,BinaryOperator,replace + with * in gridsynth_unitary,0
+B192,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,147,9,gridsynth_unitary,BinaryOperator,replace + with - in gridsynth_unitary,0
+B193,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,152,9,gridsynth_unitary,BinaryOperator,replace + with * in gridsynth_unitary,0
+B194,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,152,9,gridsynth_unitary,BinaryOperator,replace + with - in gridsynth_unitary,0
+B195,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,157,9,gridsynth_unitary,BinaryOperator,replace + with * in gridsynth_unitary,0
+B196,cargo-mutants,qiskit-synthesis,crates/synthesis/src/ross_selinger.rs,157,9,gridsynth_unitary,BinaryOperator,replace + with - in gridsynth_unitary,0
+B197,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,261,22,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B198,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,261,22,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B199,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,261,28,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace * with + in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B200,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,261,28,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace * with / in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B201,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,270,30,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B202,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,270,30,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B203,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,283,30,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B204,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,283,30,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B205,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,315,22,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B206,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,315,22,TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_2cx_efficient_euler,0
+B207,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,347,22,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B208,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,347,22,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B209,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,347,28,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace * with + in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B210,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,347,28,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace * with / in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B211,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,359,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B212,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,359,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B213,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,373,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B214,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,373,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B215,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,385,28,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace * with + in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B216,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,385,28,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace * with / in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B217,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,412,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B218,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,412,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B219,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,426,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B220,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,426,30,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B221,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,431,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B222,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,431,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B223,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,446,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B224,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,446,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B225,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,470,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B226,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,470,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B227,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,502,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B228,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,502,26,TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::get_sx_vz_3cx_efficient_euler,0
+B229,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,528,27,TwoQubitBasisDecomposer::append_1q_sequence,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::append_1q_sequence,0
+B230,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,528,27,TwoQubitBasisDecomposer::append_1q_sequence,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::append_1q_sequence,0
+B231,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,778,22,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace -= with += in TwoQubitBasisDecomposer::call_inner,0
+B232,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,778,22,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace -= with /= in TwoQubitBasisDecomposer::call_inner,0
+B233,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,778,44,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace * with + in TwoQubitBasisDecomposer::call_inner,0
+B234,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,778,44,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace * with / in TwoQubitBasisDecomposer::call_inner,0
+B235,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,780,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::call_inner,0
+B236,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,780,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::call_inner,0
+B237,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,787,30,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::call_inner,0
+B238,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,787,30,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::call_inner,0
+B239,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,793,30,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::call_inner,0
+B240,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,793,30,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::call_inner,0
+B241,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,801,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::call_inner,0
+B242,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,801,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::call_inner,0
+B243,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,807,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitBasisDecomposer::call_inner,0
+B244,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,807,26,TwoQubitBasisDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitBasisDecomposer::call_inner,0
+B245,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,1051,35,u4_to_su4,UnaryOperator,delete - in u4_to_su4,0
+B246,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,1052,29,u4_to_su4,BinaryOperator,replace / with % in u4_to_su4,0
+B247,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,1052,29,u4_to_su4,BinaryOperator,replace / with * in u4_to_su4,0
+B248,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,1132,44,two_qubit_decompose_up_to_diagonal,BinaryOperator,replace + with * in two_qubit_decompose_up_to_diagonal,0
+B249,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,1132,44,two_qubit_decompose_up_to_diagonal,BinaryOperator,replace + with - in two_qubit_decompose_up_to_diagonal,0
+B250,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,246,28,TwoQubitControlledUDecomposer::to_rxx_gate,UnaryOperator,delete - in TwoQubitControlledUDecomposer::to_rxx_gate,0
+B251,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,414,26,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace += with *= in TwoQubitControlledUDecomposer::weyl_gate,0
+B252,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,414,26,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace += with -= in TwoQubitControlledUDecomposer::weyl_gate,0
+B253,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,463,30,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace += with *= in TwoQubitControlledUDecomposer::weyl_gate,0
+B254,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,463,30,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace += with -= in TwoQubitControlledUDecomposer::weyl_gate,0
+B255,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,501,30,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace -= with += in TwoQubitControlledUDecomposer::weyl_gate,0
+B256,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,501,30,TwoQubitControlledUDecomposer::weyl_gate,BinaryOperator,replace -= with /= in TwoQubitControlledUDecomposer::weyl_gate,0
+B257,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,596,33,TwoQubitControlledUDecomposer::call_inner,BinaryOperator,replace += with *= in TwoQubitControlledUDecomposer::call_inner,0
+B258,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,596,33,TwoQubitControlledUDecomposer::call_inner,BinaryOperator,replace += with -= in TwoQubitControlledUDecomposer::call_inner,0
+B259,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,689,27,TwoQubitControlledUDecomposer::append_1q_sequence,BinaryOperator,replace += with *= in TwoQubitControlledUDecomposer::append_1q_sequence,0
+B260,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,689,27,TwoQubitControlledUDecomposer::append_1q_sequence,BinaryOperator,replace += with -= in TwoQubitControlledUDecomposer::append_1q_sequence,0
+B261,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,179,29,decompose_two_qubit_product_gate,BinaryOperator,replace / with % in decompose_two_qubit_product_gate,0
+B262,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,179,29,decompose_two_qubit_product_gate,BinaryOperator,replace / with * in decompose_two_qubit_product_gate,0
+B263,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,520,13,TwoQubitWeylDecomposition::weyl_gate,MatchArm,delete match arm Specialization::MirrorControlledEquiv in TwoQubitWeylDecomposition::weyl_gate,0
+B264,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,527,31,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::weyl_gate,0
+B265,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,527,31,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::weyl_gate,0
+B266,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,529,13,TwoQubitWeylDecomposition::weyl_gate,MatchArm,delete match arm Specialization::SWAPEquiv in TwoQubitWeylDecomposition::weyl_gate,0
+B267,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,31,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace -= with += in TwoQubitWeylDecomposition::weyl_gate,0
+B268,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,31,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace -= with /= in TwoQubitWeylDecomposition::weyl_gate,0
+B269,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,37,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace * with + in TwoQubitWeylDecomposition::weyl_gate,0
+B270,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,37,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace * with / in TwoQubitWeylDecomposition::weyl_gate,0
+B271,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,42,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace / with % in TwoQubitWeylDecomposition::weyl_gate,0
+B272,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,531,42,TwoQubitWeylDecomposition::weyl_gate,BinaryOperator,replace / with * in TwoQubitWeylDecomposition::weyl_gate,0
+B273,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,571,44,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace / with % in TwoQubitWeylDecomposition::new_inner,0
+B274,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,571,44,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace / with * in TwoQubitWeylDecomposition::new_inner,0
+B275,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,674,22,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B276,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,674,22,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B277,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,674,33,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B278,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,674,33,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B279,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,681,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B280,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,681,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B281,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,687,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B282,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,687,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B283,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,695,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with += in TwoQubitWeylDecomposition::new_inner,0
+B284,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,695,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with /= in TwoQubitWeylDecomposition::new_inner,0
+B285,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,702,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B286,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,702,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B287,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,704,30,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with += in TwoQubitWeylDecomposition::new_inner,0
+B288,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,704,30,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with /= in TwoQubitWeylDecomposition::new_inner,0
+B289,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,711,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B290,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,711,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B291,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,713,30,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with += in TwoQubitWeylDecomposition::new_inner,0
+B292,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,713,30,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with /= in TwoQubitWeylDecomposition::new_inner,0
+B293,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,720,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B294,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,720,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B295,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,726,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with += in TwoQubitWeylDecomposition::new_inner,0
+B296,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,726,26,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace -= with /= in TwoQubitWeylDecomposition::new_inner,0
+B297,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,830,25,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B298,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,830,52,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B299,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,830,52,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B300,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,903,21,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B301,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,903,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B302,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,903,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B303,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,903,59,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B304,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,903,59,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B305,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,931,21,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B306,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,931,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B307,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,931,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B308,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,931,59,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B309,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,931,59,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B310,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,954,21,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B311,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,954,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B312,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,954,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B313,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,978,21,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B314,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,978,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B315,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,978,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B316,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1003,21,TwoQubitWeylDecomposition::new_inner,StructField,delete field global_phase from struct TwoQubitWeylDecomposition expression in TwoQubitWeylDecomposition::new_inner,0
+B317,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1003,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with * in TwoQubitWeylDecomposition::new_inner,0
+B318,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1003,48,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace + with - in TwoQubitWeylDecomposition::new_inner,0
+B319,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1046,34,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::new_inner,0
+B320,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1046,34,TwoQubitWeylDecomposition::new_inner,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::new_inner,0
+B321,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1213,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::circuit,0
+B322,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1213,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::circuit,0
+B323,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1230,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::circuit,0
+B324,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1230,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::circuit,0
+B325,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1253,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::circuit,0
+B326,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1253,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::circuit,0
+B327,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1270,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with *= in TwoQubitWeylDecomposition::circuit,0
+B328,cargo-mutants,qiskit-synthesis,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,1270,22,TwoQubitWeylDecomposition::circuit,BinaryOperator,replace += with -= in TwoQubitWeylDecomposition::circuit,0
+B329,cargo-mutants,qiskit-synthesis,crates/synthesis/src/uc_gate.rs,282,26,dec_ucg_inner,BinaryOperator,replace -= with += in dec_ucg_inner,0
+B330,cargo-mutants,qiskit-synthesis,crates/synthesis/src/uc_gate.rs,282,26,dec_ucg_inner,BinaryOperator,replace -= with /= in dec_ucg_inner,0
+B331,cargo-mutants,qiskit-synthesis,crates/synthesis/src/uc_gate.rs,282,34,dec_ucg_inner,BinaryOperator,replace * with + in dec_ucg_inner,0
+B332,cargo-mutants,qiskit-synthesis,crates/synthesis/src/uc_gate.rs,282,34,dec_ucg_inner,BinaryOperator,replace * with / in dec_ucg_inner,0
+B333,cargo-mutants,qiskit-transpiler,crates/transpiler/src/commutation_checker.rs,769,24,CommutationChecker::commute_matmul,BinaryOperator,replace <= with > in CommutationChecker::commute_matmul,0
+B334,cargo-mutants,qiskit-transpiler,crates/transpiler/src/commutation_checker.rs,769,31,CommutationChecker::commute_matmul,BinaryOperator,replace && with || in CommutationChecker::commute_matmul,0
+B335,cargo-mutants,qiskit-transpiler,crates/transpiler/src/commutation_checker.rs,769,39,CommutationChecker::commute_matmul,BinaryOperator,replace - with + in CommutationChecker::commute_matmul,0
+B336,cargo-mutants,qiskit-transpiler,crates/transpiler/src/commutation_checker.rs,769,39,CommutationChecker::commute_matmul,BinaryOperator,replace - with / in CommutationChecker::commute_matmul,0
+B337,cargo-mutants,qiskit-transpiler,crates/transpiler/src/commutation_checker.rs,769,52,CommutationChecker::commute_matmul,BinaryOperator,replace <= with > in CommutationChecker::commute_matmul,0
+B338,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,312,29,cancel_commutations,MatchArm,"delete match arm ""t"" in cancel_commutations",0
+B339,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,313,29,cancel_commutations,MatchArm,"delete match arm ""tdg"" in cancel_commutations",0
+B340,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,313,42,cancel_commutations,UnaryOperator,delete - in cancel_commutations,0
+B341,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,313,54,cancel_commutations,UnaryOperator,delete - in cancel_commutations,0
+B342,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,314,29,cancel_commutations,MatchArm,"delete match arm ""s"" in cancel_commutations",0
+B343,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,315,29,cancel_commutations,MatchArm,"delete match arm ""sdg"" in cancel_commutations",0
+B344,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,315,42,cancel_commutations,UnaryOperator,delete - in cancel_commutations,0
+B345,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,315,54,cancel_commutations,UnaryOperator,delete - in cancel_commutations,0
+B346,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,316,29,cancel_commutations,MatchArm,"delete match arm ""z"" in cancel_commutations",0
+B347,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,326,33,cancel_commutations,BinaryOperator,replace += with *= in cancel_commutations,0
+B348,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,326,33,cancel_commutations,BinaryOperator,replace += with -= in cancel_commutations,0
+B349,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,341,37,cancel_commutations,BinaryOperator,replace -= with += in cancel_commutations,0
+B350,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,341,37,cancel_commutations,BinaryOperator,replace -= with /= in cancel_commutations,0
+B351,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,354,37,cancel_commutations,BinaryOperator,replace -= with += in cancel_commutations,0
+B352,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,354,37,cancel_commutations,BinaryOperator,replace -= with /= in cancel_commutations,0
+B353,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,354,50,cancel_commutations,BinaryOperator,replace * with + in cancel_commutations,0
+B354,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,354,50,cancel_commutations,BinaryOperator,replace * with / in cancel_commutations,0
+B355,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,361,37,cancel_commutations,BinaryOperator,replace -= with += in cancel_commutations,0
+B356,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,361,37,cancel_commutations,BinaryOperator,replace -= with /= in cancel_commutations,0
+B357,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,361,50,cancel_commutations,BinaryOperator,replace * with + in cancel_commutations,0
+B358,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/commutation_cancellation.rs,361,50,cancel_commutations,BinaryOperator,replace * with / in cancel_commutations,0
+B359,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,343,75,should_substitute,BinaryOperator,replace / with % in should_substitute,0
+B360,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,343,75,should_substitute,BinaryOperator,replace / with * in should_substitute,0
+B361,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,385,83,should_substitute,BinaryOperator,replace / with % in should_substitute,0
+B362,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,385,83,should_substitute,BinaryOperator,replace / with * in should_substitute,0
+B363,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,647,79,py_run_consolidate_blocks,BinaryOperator,replace / with % in py_run_consolidate_blocks,0
+B364,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/consolidate_blocks.rs,647,79,py_run_consolidate_blocks,BinaryOperator,replace / with * in py_run_consolidate_blocks,0
+B365,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/convert_to_pauli_rotations.rs,586,44,convert_to_pauli_rotations,BinaryOperator,replace != with == in convert_to_pauli_rotations,0
+B366,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/gate_direction.rs,478,44,ecr_replacement_dag,UnaryOperator,delete - in ecr_replacement_dag,0
+B367,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/gate_direction.rs,478,48,ecr_replacement_dag,BinaryOperator,replace / with % in ecr_replacement_dag,0
+B368,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/gate_direction.rs,478,48,ecr_replacement_dag,BinaryOperator,replace / with * in ecr_replacement_dag,0
+B369,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/high_level_synthesis.rs,762,17,extract_definition,MatchArm,"delete match arm [2, 2] in extract_definition",0
+B370,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/high_level_synthesis.rs,775,17,extract_definition,MatchArm,"delete match arm [4, 4] in extract_definition",0
+B371,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/litinski_transformation.rs,421,17,run_litinski_transformation,MatchArm,delete match arm OperationRef::StandardGate(StandardGate::T) | OperationRef::StandardGate(StandardGate::Tdg) | OperationRef::StandardGate(StandardGate::RZ) | OperationRef::StandardGate(StandardGate::RX) | OperationRef::StandardGate(StandardGate::RY) | OperationRef::StandardGate(StandardGate::Phase) | OperationRef::StandardGate(StandardGate::U1) in run_litinski_transformation,0
+B372,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/litinski_transformation.rs,525,17,run_litinski_transformation,MatchArm,delete match arm OperationRef::PauliProductRotation(rotation) in run_litinski_transformation,0
+B373,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/litinski_transformation.rs,552,93,run_litinski_transformation,UnaryOperator,delete - in run_litinski_transformation,0
+B374,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,166,42,Clifford1q::to_circuit,BinaryOperator,replace * with + in Clifford1q::to_circuit,0
+B375,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,166,42,Clifford1q::to_circuit,BinaryOperator,replace * with / in Clifford1q::to_circuit,0
+B376,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,166,47,Clifford1q::to_circuit,BinaryOperator,replace / with % in Clifford1q::to_circuit,0
+B377,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,166,47,Clifford1q::to_circuit,BinaryOperator,replace / with * in Clifford1q::to_circuit,0
+B378,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,223,26,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B379,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,223,26,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B380,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,223,32,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B381,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,223,32,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B382,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,227,26,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B383,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,227,26,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B384,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,227,32,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B385,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,227,32,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B386,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,252,42,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B387,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,252,42,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B388,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,252,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B389,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,252,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B390,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,256,42,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B391,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,256,42,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B392,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,256,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B393,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,256,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B394,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,260,42,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B395,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,260,42,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B396,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,260,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B397,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,260,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B398,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,264,42,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B399,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,264,42,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B400,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,264,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B401,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,264,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B402,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,268,42,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B403,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,268,42,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B404,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,268,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B405,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,268,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B406,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,274,42,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B407,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,274,42,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B408,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,274,48,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B409,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,274,48,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B410,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,295,30,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B411,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,295,30,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B412,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,295,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B413,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,295,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B414,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,301,30,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B415,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,301,30,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B416,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,301,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B417,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,301,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B418,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,305,30,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B419,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,305,30,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B420,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,305,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B421,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,305,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B422,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,309,30,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B423,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,309,30,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B424,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,309,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B425,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,309,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B426,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,313,30,optimize_clifford_t_1q,BinaryOperator,replace -= with += in optimize_clifford_t_1q,0
+B427,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,313,30,optimize_clifford_t_1q,BinaryOperator,replace -= with /= in optimize_clifford_t_1q,0
+B428,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,313,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B429,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,313,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B430,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,317,30,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B431,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,317,30,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B432,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,317,36,optimize_clifford_t_1q,BinaryOperator,replace / with % in optimize_clifford_t_1q,0
+B433,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,317,36,optimize_clifford_t_1q,BinaryOperator,replace / with * in optimize_clifford_t_1q,0
+B434,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,327,18,optimize_clifford_t_1q,BinaryOperator,replace += with *= in optimize_clifford_t_1q,0
+B435,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/optimize_clifford_t.rs,327,18,optimize_clifford_t_1q,BinaryOperator,replace += with -= in optimize_clifford_t_1q,0
+B436,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/split_2q_unitaries.rs,197,80,run_split_2q_unitaries,BinaryOperator,replace + with * in run_split_2q_unitaries,0
+B437,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/split_2q_unitaries.rs,197,80,run_split_2q_unitaries,BinaryOperator,replace + with - in run_split_2q_unitaries,0
+B438,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1098,13,run_substitute_pi4_rotations,MatchArm,delete match arm 1 in run_substitute_pi4_rotations,0
+B439,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1115,37,run_substitute_pi4_rotations,BinaryOperator,replace += with *= in run_substitute_pi4_rotations,0
+B440,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1115,37,run_substitute_pi4_rotations,BinaryOperator,replace += with -= in run_substitute_pi4_rotations,0
+B441,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1117,13,run_substitute_pi4_rotations,MatchArm,delete match arm 2 in run_substitute_pi4_rotations,0
+B442,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1131,37,run_substitute_pi4_rotations,BinaryOperator,replace += with *= in run_substitute_pi4_rotations,0
+B443,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/substitute_pi4_rotations.rs,1131,37,run_substitute_pi4_rotations,BinaryOperator,replace += with -= in run_substitute_pi4_rotations,0
+B444,cargo-mutants,qiskit-transpiler,crates/transpiler/src/passes/unitary_synthesis/mod.rs,796,9,synthesize_matrix_onto,MatchArm,delete match arm [] in synthesize_matrix_onto,0
+B445,cosmic-ray,,qiskit/transpiler/passes/basis/decompose.py,89,23,,core/AddNot,,5
+B446,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,84,33,,core/NumberReplacer,,12
+B447,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,84,33,,core/NumberReplacer,,13
+B448,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,109,19,,core/AddNot,,6
+B449,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,111,20,,core/ReplaceAndWithOr,,0
+B450,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_annotated.py,305,37,,core/NumberReplacer,,18
+B451,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_annotated.py,305,37,,core/NumberReplacer,,19
+B452,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_annotated.py,306,36,,core/NumberReplacer,,20
+B453,cosmic-ray,,qiskit/transpiler/passes/optimization/optimize_annotated.py,306,36,,core/NumberReplacer,,21
+B454,cosmic-ray,,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,175,35,,core/NumberReplacer,,2
+B455,cosmic-ray,,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,175,35,,core/NumberReplacer,,3
+B456,cosmic-ray,,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,223,35,,core/NumberReplacer,,4
+B457,cosmic-ray,,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,223,35,,core/NumberReplacer,,5
+B458,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_BitAnd,,2
+B459,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_BitOr,,2
+B460,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_BitXor,,2
+B461,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_Div,,2
+B462,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_FloorDiv,,2
+B463,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_LShift,,2
+B464,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_Mod,,2
+B465,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_Mul,,2
+B466,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_Pow,,2
+B467,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_RShift,,2
+B468,cosmic-ray,,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,397,44,,core/ReplaceBinaryOperator_Add_Sub,,2
+B469,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,19,,core/AddNot,,117
+B470,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,40,,core/ReplaceComparisonOperator_NotEq_Eq,,1
+B471,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,40,,core/ReplaceComparisonOperator_NotEq_Gt,,1
+B472,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,40,,core/ReplaceComparisonOperator_NotEq_GtE,,1
+B473,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,40,,core/ReplaceComparisonOperator_NotEq_Lt,,1
+B474,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,40,,core/ReplaceComparisonOperator_NotEq_LtE,,1
+B475,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,43,,core/NumberReplacer,,162
+B476,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2651,43,,core/NumberReplacer,,163
+B477,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2787,37,,core/NumberReplacer,,176
+B478,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2787,37,,core/NumberReplacer,,177
+B479,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2794,36,,core/NumberReplacer,,180
+B480,cosmic-ray,,qiskit/transpiler/passes/synthesis/hls_plugins.py,2794,36,,core/NumberReplacer,,181
+B481,cosmic-ray,,qiskit/transpiler/passes/utils/unroll_forloops.py,61,40,,core/NumberReplacer,,4
+B482,cosmic-ray,,qiskit/transpiler/passes/utils/unroll_forloops.py,61,40,,core/NumberReplacer,,5

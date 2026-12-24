@@ -1,6 +1,6 @@
 # Confirmatory study: registration and frozen remedy
 
-Published before the full list of real faults is compiled and before any run. No result is in this folder.
+The registration was published in release 1.7.0, before the full list of real faults was compiled. The lists were added in release 1.8.0, before any run. No result is in this folder.
 
 | File | Content |
 |---|---|
@@ -13,4 +13,4 @@ Published before the full list of real faults is compiled and before any run. No
 
 Check the hashes: `sha256sum -c REMEDY.sha256`
 
-The final lists of faults, builds and calls will be added in the next release, before the first run.
+The folder `lists` holds the final lists of faults, builds and calls. Start with `lists/LISTS.md`.

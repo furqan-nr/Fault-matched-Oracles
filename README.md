@@ -2,12 +2,12 @@
 
 Reproducibility package for **"Matched oracles detect quantum transpiler faults invisible to output-equivalence testing"**
 (Nasir, Shah, Alam; arXiv:2609.24230) **and for its revised and extended version** on 23 Qiskit releases.
-This is release v1.7.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
+This is release v1.8.0; see `CHANGELOG.md` and `ERRATUM_v1.2.1.md`. This repository holds the oracle implementations, every
 verification and evaluation script, the already-executed evidence each reported number traces to,
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** [10.5281/zenodo.25531961](https://doi.org/10.5281/zenodo.25531961) (release v1.6.0). Release v1.4.0: [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** [10.5281/zenodo.25577340](https://doi.org/10.5281/zenodo.25577340) (release v1.7.0). Release v1.6.0: [10.5281/zenodo.25531961](https://doi.org/10.5281/zenodo.25531961). Release v1.4.0: [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -80,6 +80,11 @@ contract checker is an identity in Qiskit 2.x. See `ERRATUM_v1.2.1.md`.
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Release 1.8.0 additions
+
+- `confirmatory_study/lists/` - fault lists, exclusions, builds and calls of the confirmatory study, published before its
+  first run. See `confirmatory_study/lists/LISTS.md`.
 
 ## Release 1.7.0 additions
 
