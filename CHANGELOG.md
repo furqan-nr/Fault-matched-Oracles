@@ -1,4 +1,12 @@
-# Release 1.8.0 (2026-12-24)
+# Release 1.9.0 (2026-12-25)
+
+Added
+- `confirmatory_study/results/`: all rows, scripts and results of the confirmatory study. The registered claim is not
+  confirmed. By the registered rule the decision is "Narrowed" (`RESULTS.md`).
+- A correction: `lists/conftest_phase.py` did not fully compare up to phase. The file is unchanged,
+  `results/set_B/conftest_phase2.py` replaces it, and the affected mutants were run again.
+
+# Release 1.8.0 (2026-12-24, DOI 10.5281/zenodo.25587099)
 
 Added
 - `confirmatory_study/lists/`: the full list of real faults with every exclusion, the list of mutant candidates, and the

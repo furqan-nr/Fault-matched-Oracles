@@ -1,0 +1,13 @@
+{
+ "id": "B167",
+ "file": "crates/synthesis/src/matrix/two_qubit.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 23.0,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "55 passed, 12 subtests passed in 8.03s",
+ "usual_why": [],
+ "kept": true,
+ "t": 32.3
+}

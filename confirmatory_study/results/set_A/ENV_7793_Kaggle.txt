@@ -1,0 +1,46 @@
+appdirs==1.4.4
+autograd==1.9.1
+autoray==0.7.2
+cachetools==8.0.5
+certifi==2026.11.20
+charset-normalizer==3.5.3
+diastatic-malt==2.15.3
+idna==3.22
+jax==0.4.38
+jaxlib==0.4.38
+ml-dtypes==0.7.0
+networkx==3.6.1
+numpy==2.4.6
+opt-einsum==3.4.0
+packaging==26.4
+pennylane==0.42.0
+pennylane-lightning==0.44.0
+requests==2.34.2
+rustworkx==0.18.1
+scipy==1.15.3
+scipy-openblas32==0.3.34.481.7
+termcolor==3.4.0
+tomlkit==0.15.3
+typing-extensions==4.16.0
+urllib3==2.8.1
+4
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+CPU family:                              6
+Model:                                   79
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+Socket(s):                               1
+Stepping:                                0
+BogoMIPS:                                4400.27
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               64 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)

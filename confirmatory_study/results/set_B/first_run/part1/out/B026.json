@@ -1,0 +1,14 @@
+{
+ "id": "B026",
+ "file": "crates/synthesis/src/diagonal.rs",
+ "built": true,
+ "t_build": 14.5,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "12 passed, 10 subtests passed in 2.08s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "12 passed, 10 subtests passed in 2.15s",
+ "t": 20.4
+}

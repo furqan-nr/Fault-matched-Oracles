@@ -1,0 +1,13 @@
+{
+ "id": "B257",
+ "file": "crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 8.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "3125 passed, 926 subtests passed in 33.20s",
+ "usual_why": [],
+ "kept": true,
+ "t": 42.8
+}

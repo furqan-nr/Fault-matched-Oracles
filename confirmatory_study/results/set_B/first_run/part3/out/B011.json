@@ -1,0 +1,19 @@
+{
+ "id": "B011",
+ "file": "crates/synthesis/src/clifford/utils.rs",
+ "built": true,
+ "t_build": 9.0,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_6",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 16 passed, 23 subtests passed in 2.24s",
+ "kept": false,
+ "t": 12.3
+}

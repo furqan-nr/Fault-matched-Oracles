@@ -1,0 +1,500 @@
+{"i": 0, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2572}
+{"i": 1, "refused": "takes a two-qubit operator", "t": 0.0095}
+{"i": 2, "refused": "takes a two-qubit operator", "t": 0.0306}
+{"i": 3, "refused": "takes a two-qubit operator", "t": 0.0282}
+{"i": 4, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4494}
+{"i": 5, "refused": "takes a two-qubit operator", "t": 0.0309}
+{"i": 6, "refused": "takes a two-qubit operator", "t": 0.0081}
+{"i": 7, "refused": "takes a two-qubit operator", "t": 0.0178}
+{"i": 8, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2504}
+{"i": 9, "refused": "takes a two-qubit operator", "t": 0.0027}
+{"i": 10, "refused": "takes a two-qubit operator", "t": 0.0169}
+{"i": 11, "refused": "takes a two-qubit operator", "t": 0.0179}
+{"i": 12, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.265}
+{"i": 13, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 14, "refused": "takes a two-qubit operator", "t": 0.0179}
+{"i": 15, "refused": "takes a two-qubit operator", "t": 0.0189}
+{"i": 16, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3539}
+{"i": 17, "refused": "takes a two-qubit operator", "t": 0.0121}
+{"i": 18, "refused": "takes a two-qubit operator", "t": 0.0072}
+{"i": 19, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 20, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2643}
+{"i": 21, "refused": "takes a two-qubit operator", "t": 0.0078}
+{"i": 22, "refused": "takes a two-qubit operator", "t": 0.0036}
+{"i": 23, "refused": "takes a two-qubit operator", "t": 0.0146}
+{"i": 24, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3481}
+{"i": 25, "refused": "takes a two-qubit operator", "t": 0.0028}
+{"i": 26, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 27, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 28, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3392}
+{"i": 29, "refused": "takes a two-qubit operator", "t": 0.0115}
+{"i": 30, "refused": "takes a two-qubit operator", "t": 0.0086}
+{"i": 31, "refused": "takes a two-qubit operator", "t": 0.0189}
+{"i": 32, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.327}
+{"i": 33, "refused": "takes a two-qubit operator", "t": 0.0076}
+{"i": 34, "refused": "takes a two-qubit operator", "t": 0.0166}
+{"i": 35, "refused": "takes a two-qubit operator", "t": 0.0213}
+{"i": 36, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3305}
+{"i": 37, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 38, "refused": "takes a two-qubit operator", "t": 0.0129}
+{"i": 39, "refused": "takes a two-qubit operator", "t": 0.0112}
+{"i": 40, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3585}
+{"i": 41, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 42, "refused": "takes a two-qubit operator", "t": 0.0126}
+{"i": 43, "refused": "takes a two-qubit operator", "t": 0.0177}
+{"i": 44, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2705}
+{"i": 45, "refused": "takes a two-qubit operator", "t": 0.0029}
+{"i": 46, "refused": "takes a two-qubit operator", "t": 0.0025}
+{"i": 47, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 48, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2033}
+{"i": 49, "refused": "takes a two-qubit operator", "t": 0.0028}
+{"i": 50, "refused": "takes a two-qubit operator", "t": 0.0031}
+{"i": 51, "refused": "takes a two-qubit operator", "t": 0.0201}
+{"i": 52, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3568}
+{"i": 53, "refused": "takes a two-qubit operator", "t": 0.0108}
+{"i": 54, "refused": "takes a two-qubit operator", "t": 0.0076}
+{"i": 55, "refused": "takes a two-qubit operator", "t": 0.0195}
+{"i": 56, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3509}
+{"i": 57, "refused": "takes a two-qubit operator", "t": 0.0112}
+{"i": 58, "refused": "takes a two-qubit operator", "t": 0.018}
+{"i": 59, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 60, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3301}
+{"i": 61, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 62, "refused": "takes a two-qubit operator", "t": 0.0131}
+{"i": 63, "refused": "takes a two-qubit operator", "t": 0.0138}
+{"i": 64, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.5455}
+{"i": 65, "refused": "takes a two-qubit operator", "t": 0.0081}
+{"i": 66, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 67, "refused": "takes a two-qubit operator", "t": 0.0167}
+{"i": 68, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1999}
+{"i": 69, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 70, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 71, "refused": "takes a two-qubit operator", "t": 0.02}
+{"i": 72, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3878}
+{"i": 73, "refused": "takes a two-qubit operator", "t": 0.0136}
+{"i": 74, "refused": "takes a two-qubit operator", "t": 0.0074}
+{"i": 75, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 76, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3182}
+{"i": 77, "refused": "takes a two-qubit operator", "t": 0.0072}
+{"i": 78, "refused": "takes a two-qubit operator", "t": 0.0121}
+{"i": 79, "refused": "takes a two-qubit operator", "t": 0.0171}
+{"i": 80, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2969}
+{"i": 81, "refused": "takes a two-qubit operator", "t": 0.0116}
+{"i": 82, "refused": "takes a two-qubit operator", "t": 0.0179}
+{"i": 83, "refused": "takes a two-qubit operator", "t": 0.009}
+{"i": 84, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4217}
+{"i": 85, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 86, "refused": "takes a two-qubit operator", "t": 0.0126}
+{"i": 87, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 88, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1842}
+{"i": 89, "refused": "takes a two-qubit operator", "t": 0.0116}
+{"i": 90, "refused": "takes a two-qubit operator", "t": 0.0268}
+{"i": 91, "refused": "takes a two-qubit operator", "t": 0.0178}
+{"i": 92, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2433}
+{"i": 93, "refused": "takes a two-qubit operator", "t": 0.0081}
+{"i": 94, "refused": "takes a two-qubit operator", "t": 0.0108}
+{"i": 95, "refused": "takes a two-qubit operator", "t": 0.0088}
+{"i": 96, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2158}
+{"i": 97, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 98, "refused": "takes a two-qubit operator", "t": 0.0135}
+{"i": 99, "refused": "takes a two-qubit operator", "t": 0.0091}
+{"i": 100, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1858}
+{"i": 101, "refused": "takes a two-qubit operator", "t": 0.0072}
+{"i": 102, "refused": "takes a two-qubit operator", "t": 0.0126}
+{"i": 103, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 104, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3495}
+{"i": 105, "refused": "takes a two-qubit operator", "t": 0.008}
+{"i": 106, "refused": "takes a two-qubit operator", "t": 0.0023}
+{"i": 107, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 108, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1792}
+{"i": 109, "refused": "takes a two-qubit operator", "t": 0.0185}
+{"i": 110, "refused": "takes a two-qubit operator", "t": 0.011}
+{"i": 111, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 112, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2304}
+{"i": 113, "refused": "takes a two-qubit operator", "t": 0.0087}
+{"i": 114, "refused": "takes a two-qubit operator", "t": 0.0136}
+{"i": 115, "refused": "takes a two-qubit operator", "t": 0.0111}
+{"i": 116, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3709}
+{"i": 117, "refused": "takes a two-qubit operator", "t": 0.0032}
+{"i": 118, "refused": "takes a two-qubit operator", "t": 0.0147}
+{"i": 119, "refused": "takes a two-qubit operator", "t": 0.0028}
+{"i": 120, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2406}
+{"i": 121, "refused": "takes a two-qubit operator", "t": 0.0121}
+{"i": 122, "refused": "takes a two-qubit operator", "t": 0.0077}
+{"i": 123, "refused": "takes a two-qubit operator", "t": 0.018}
+{"i": 124, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4003}
+{"i": 125, "refused": "takes a two-qubit operator", "t": 0.0115}
+{"i": 126, "refused": "takes a two-qubit operator", "t": 0.0084}
+{"i": 127, "refused": "takes a two-qubit operator", "t": 0.0198}
+{"i": 128, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3229}
+{"i": 129, "refused": "takes a two-qubit operator", "t": 0.0029}
+{"i": 130, "refused": "takes a two-qubit operator", "t": 0.0078}
+{"i": 131, "refused": "takes a two-qubit operator", "t": 0.0139}
+{"i": 132, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2471}
+{"i": 133, "refused": "takes a two-qubit operator", "t": 0.0165}
+{"i": 134, "refused": "takes a two-qubit operator", "t": 0.0094}
+{"i": 135, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 136, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3472}
+{"i": 137, "refused": "takes a two-qubit operator", "t": 0.0111}
+{"i": 138, "refused": "takes a two-qubit operator", "t": 0.0185}
+{"i": 139, "refused": "takes a two-qubit operator", "t": 0.0179}
+{"i": 140, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4873}
+{"i": 141, "refused": "takes a two-qubit operator", "t": 0.0115}
+{"i": 142, "refused": "takes a two-qubit operator", "t": 0.0024}
+{"i": 143, "refused": "takes a two-qubit operator", "t": 0.0132}
+{"i": 144, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3009}
+{"i": 145, "refused": "takes a two-qubit operator", "t": 0.0032}
+{"i": 146, "refused": "takes a two-qubit operator", "t": 0.0103}
+{"i": 147, "refused": "takes a two-qubit operator", "t": 0.0172}
+{"i": 148, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2887}
+{"i": 149, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 150, "refused": "takes a two-qubit operator", "t": 0.0127}
+{"i": 151, "refused": "takes a two-qubit operator", "t": 0.0081}
+{"i": 152, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2644}
+{"i": 153, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 154, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 155, "refused": "takes a two-qubit operator", "t": 0.0192}
+{"i": 156, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2218}
+{"i": 157, "refused": "takes a two-qubit operator", "t": 0.003}
+{"i": 158, "refused": "takes a two-qubit operator", "t": 0.012}
+{"i": 159, "refused": "takes a two-qubit operator", "t": 0.02}
+{"i": 160, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3383}
+{"i": 161, "refused": "takes a two-qubit operator", "t": 0.0029}
+{"i": 162, "refused": "takes a two-qubit operator", "t": 0.0034}
+{"i": 163, "refused": "takes a two-qubit operator", "t": 0.01}
+{"i": 164, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2752}
+{"i": 165, "refused": "takes a two-qubit operator", "t": 0.0109}
+{"i": 166, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 167, "refused": "takes a two-qubit operator", "t": 0.0026}
+{"i": 168, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2268}
+{"i": 169, "refused": "takes a two-qubit operator", "t": 0.0032}
+{"i": 170, "refused": "takes a two-qubit operator", "t": 0.009}
+{"i": 171, "refused": "takes a two-qubit operator", "t": 0.0111}
+{"i": 172, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3736}
+{"i": 173, "refused": "takes a two-qubit operator", "t": 0.0087}
+{"i": 174, "refused": "takes a two-qubit operator", "t": 0.0109}
+{"i": 175, "refused": "takes a two-qubit operator", "t": 0.0193}
+{"i": 176, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2406}
+{"i": 177, "refused": "takes a two-qubit operator", "t": 0.0087}
+{"i": 178, "refused": "takes a two-qubit operator", "t": 0.0084}
+{"i": 179, "refused": "takes a two-qubit operator", "t": 0.0038}
+{"i": 180, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3457}
+{"i": 181, "refused": "takes a two-qubit operator", "t": 0.0174}
+{"i": 182, "refused": "takes a two-qubit operator", "t": 0.0132}
+{"i": 183, "refused": "takes a two-qubit operator", "t": 0.0146}
+{"i": 184, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.8}
+{"i": 185, "refused": "takes a two-qubit operator", "t": 0.0087}
+{"i": 186, "refused": "takes a two-qubit operator", "t": 0.0131}
+{"i": 187, "refused": "takes a two-qubit operator", "t": 0.0142}
+{"i": 188, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3175}
+{"i": 189, "refused": "takes a two-qubit operator", "t": 0.0023}
+{"i": 190, "refused": "takes a two-qubit operator", "t": 0.0024}
+{"i": 191, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 192, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2272}
+{"i": 193, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 194, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 195, "refused": "takes a two-qubit operator", "t": 0.0074}
+{"i": 196, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3237}
+{"i": 197, "refused": "takes a two-qubit operator", "t": 0.0071}
+{"i": 198, "refused": "takes a two-qubit operator", "t": 0.0138}
+{"i": 199, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 200, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2954}
+{"i": 201, "refused": "takes a two-qubit operator", "t": 0.0119}
+{"i": 202, "refused": "takes a two-qubit operator", "t": 0.0192}
+{"i": 203, "refused": "takes a two-qubit operator", "t": 0.0167}
+{"i": 204, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3285}
+{"i": 205, "refused": "takes a two-qubit operator", "t": 0.0113}
+{"i": 206, "refused": "takes a two-qubit operator", "t": 0.0244}
+{"i": 207, "refused": "takes a two-qubit operator", "t": 0.0239}
+{"i": 208, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4153}
+{"i": 209, "refused": "takes a two-qubit operator", "t": 0.002}
+{"i": 210, "refused": "takes a two-qubit operator", "t": 0.007}
+{"i": 211, "refused": "takes a two-qubit operator", "t": 0.0115}
+{"i": 212, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2488}
+{"i": 213, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 214, "refused": "takes a two-qubit operator", "t": 0.0066}
+{"i": 215, "refused": "takes a two-qubit operator", "t": 0.0127}
+{"i": 216, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2017}
+{"i": 217, "refused": "takes a two-qubit operator", "t": 0.01}
+{"i": 218, "refused": "takes a two-qubit operator", "t": 0.0079}
+{"i": 219, "refused": "takes a two-qubit operator", "t": 0.008}
+{"i": 220, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2366}
+{"i": 221, "refused": "takes a two-qubit operator", "t": 0.008}
+{"i": 222, "refused": "takes a two-qubit operator", "t": 0.0085}
+{"i": 223, "refused": "takes a two-qubit operator", "t": 0.0027}
+{"i": 224, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2253}
+{"i": 225, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 226, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 227, "refused": "takes a two-qubit operator", "t": 0.0079}
+{"i": 228, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2298}
+{"i": 229, "refused": "takes a two-qubit operator", "t": 0.0022}
+{"i": 230, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 231, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 232, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2171}
+{"i": 233, "refused": "takes a two-qubit operator", "t": 0.0119}
+{"i": 234, "refused": "takes a two-qubit operator", "t": 0.0148}
+{"i": 235, "refused": "takes a two-qubit operator", "t": 0.0148}
+{"i": 236, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2681}
+{"i": 237, "refused": "takes a two-qubit operator", "t": 0.0115}
+{"i": 238, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 239, "refused": "takes a two-qubit operator", "t": 0.0108}
+{"i": 240, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1505}
+{"i": 241, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 242, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 243, "refused": "takes a two-qubit operator", "t": 0.002}
+{"i": 244, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2653}
+{"i": 245, "refused": "takes a two-qubit operator", "t": 0.0025}
+{"i": 246, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 247, "refused": "takes a two-qubit operator", "t": 0.0089}
+{"i": 248, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1359}
+{"i": 249, "refused": "takes a two-qubit operator", "t": 0.008}
+{"i": 250, "refused": "takes a two-qubit operator", "t": 0.0029}
+{"i": 251, "refused": "takes a two-qubit operator", "t": 0.003}
+{"i": 252, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2255}
+{"i": 253, "refused": "takes a two-qubit operator", "t": 0.0104}
+{"i": 254, "refused": "takes a two-qubit operator", "t": 0.0026}
+{"i": 255, "refused": "takes a two-qubit operator", "t": 0.0152}
+{"i": 256, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2753}
+{"i": 257, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 258, "refused": "takes a two-qubit operator", "t": 0.0072}
+{"i": 259, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 260, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2202}
+{"i": 261, "refused": "takes a two-qubit operator", "t": 0.0112}
+{"i": 262, "refused": "takes a two-qubit operator", "t": 0.007}
+{"i": 263, "refused": "takes a two-qubit operator", "t": 0.0094}
+{"i": 264, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1658}
+{"i": 265, "refused": "takes a two-qubit operator", "t": 0.0077}
+{"i": 266, "refused": "takes a two-qubit operator", "t": 0.0066}
+{"i": 267, "refused": "takes a two-qubit operator", "t": 0.021}
+{"i": 268, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3583}
+{"i": 269, "refused": "takes a two-qubit operator", "t": 0.0079}
+{"i": 270, "refused": "takes a two-qubit operator", "t": 0.0294}
+{"i": 271, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 272, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3142}
+{"i": 273, "refused": "takes a two-qubit operator", "t": 0.0096}
+{"i": 274, "refused": "takes a two-qubit operator", "t": 0.0203}
+{"i": 275, "refused": "takes a two-qubit operator", "t": 0.0091}
+{"i": 276, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1838}
+{"i": 277, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 278, "refused": "takes a two-qubit operator", "t": 0.0121}
+{"i": 279, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 280, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2117}
+{"i": 281, "refused": "takes a two-qubit operator", "t": 0.0026}
+{"i": 282, "refused": "takes a two-qubit operator", "t": 0.0034}
+{"i": 283, "refused": "takes a two-qubit operator", "t": 0.0128}
+{"i": 284, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1322}
+{"i": 285, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 286, "refused": "takes a two-qubit operator", "t": 0.008}
+{"i": 287, "refused": "takes a two-qubit operator", "t": 0.0029}
+{"i": 288, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2631}
+{"i": 289, "refused": "takes a two-qubit operator", "t": 0.0102}
+{"i": 290, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 291, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 292, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2595}
+{"i": 293, "refused": "takes a two-qubit operator", "t": 0.0103}
+{"i": 294, "refused": "takes a two-qubit operator", "t": 0.0063}
+{"i": 295, "refused": "takes a two-qubit operator", "t": 0.0193}
+{"i": 296, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1775}
+{"i": 297, "refused": "takes a two-qubit operator", "t": 0.0138}
+{"i": 298, "refused": "takes a two-qubit operator", "t": 0.0067}
+{"i": 299, "refused": "takes a two-qubit operator", "t": 0.0092}
+{"i": 300, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2207}
+{"i": 301, "refused": "takes a two-qubit operator", "t": 0.0206}
+{"i": 302, "refused": "takes a two-qubit operator", "t": 0.0077}
+{"i": 303, "refused": "takes a two-qubit operator", "t": 0.0165}
+{"i": 304, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.5348}
+{"i": 305, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 306, "refused": "takes a two-qubit operator", "t": 0.0077}
+{"i": 307, "refused": "takes a two-qubit operator", "t": 0.0128}
+{"i": 308, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.155}
+{"i": 309, "refused": "takes a two-qubit operator", "t": 0.0043}
+{"i": 310, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 311, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 312, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2317}
+{"i": 313, "refused": "takes a two-qubit operator", "t": 0.0022}
+{"i": 314, "refused": "takes a two-qubit operator", "t": 0.0076}
+{"i": 315, "refused": "takes a two-qubit operator", "t": 0.0136}
+{"i": 316, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1599}
+{"i": 317, "refused": "takes a two-qubit operator", "t": 0.0062}
+{"i": 318, "refused": "takes a two-qubit operator", "t": 0.0129}
+{"i": 319, "refused": "takes a two-qubit operator", "t": 0.0175}
+{"i": 320, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.297}
+{"i": 321, "refused": "takes a two-qubit operator", "t": 0.0118}
+{"i": 322, "refused": "takes a two-qubit operator", "t": 0.0067}
+{"i": 323, "refused": "takes a two-qubit operator", "t": 0.0172}
+{"i": 324, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1921}
+{"i": 325, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 326, "refused": "takes a two-qubit operator", "t": 0.0018}
+{"i": 327, "refused": "takes a two-qubit operator", "t": 0.0027}
+{"i": 328, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1689}
+{"i": 329, "refused": "takes a two-qubit operator", "t": 0.0128}
+{"i": 330, "refused": "takes a two-qubit operator", "t": 0.018}
+{"i": 331, "refused": "takes a two-qubit operator", "t": 0.0091}
+{"i": 332, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1209}
+{"i": 333, "refused": "takes a two-qubit operator", "t": 0.0025}
+{"i": 334, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 335, "refused": "takes a two-qubit operator", "t": 0.0109}
+{"i": 336, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1214}
+{"i": 337, "refused": "takes a two-qubit operator", "t": 0.0028}
+{"i": 338, "refused": "takes a two-qubit operator", "t": 0.0086}
+{"i": 339, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 340, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3069}
+{"i": 341, "refused": "takes a two-qubit operator", "t": 0.0125}
+{"i": 342, "refused": "takes a two-qubit operator", "t": 0.0063}
+{"i": 343, "refused": "takes a two-qubit operator", "t": 0.0137}
+{"i": 344, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1635}
+{"i": 345, "refused": "takes a two-qubit operator", "t": 0.0033}
+{"i": 346, "refused": "takes a two-qubit operator", "t": 0.003}
+{"i": 347, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 348, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2198}
+{"i": 349, "refused": "takes a two-qubit operator", "t": 0.0025}
+{"i": 350, "refused": "takes a two-qubit operator", "t": 0.002}
+{"i": 351, "refused": "takes a two-qubit operator", "t": 0.0104}
+{"i": 352, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1816}
+{"i": 353, "refused": "takes a two-qubit operator", "t": 0.0167}
+{"i": 354, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 355, "refused": "takes a two-qubit operator", "t": 0.0135}
+{"i": 356, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2339}
+{"i": 357, "refused": "takes a two-qubit operator", "t": 0.0106}
+{"i": 358, "refused": "takes a two-qubit operator", "t": 0.0028}
+{"i": 359, "refused": "takes a two-qubit operator", "t": 0.003}
+{"i": 360, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1632}
+{"i": 361, "refused": "takes a two-qubit operator", "t": 0.0023}
+{"i": 362, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 363, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 364, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3026}
+{"i": 365, "refused": "takes a two-qubit operator", "t": 0.0066}
+{"i": 366, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 367, "refused": "takes a two-qubit operator", "t": 0.0063}
+{"i": 368, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3056}
+{"i": 369, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 370, "refused": "takes a two-qubit operator", "t": 0.0257}
+{"i": 371, "refused": "takes a two-qubit operator", "t": 0.0124}
+{"i": 372, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2301}
+{"i": 373, "refused": "takes a two-qubit operator", "t": 0.0022}
+{"i": 374, "refused": "takes a two-qubit operator", "t": 0.0075}
+{"i": 375, "refused": "takes a two-qubit operator", "t": 0.0128}
+{"i": 376, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.221}
+{"i": 377, "refused": "takes a two-qubit operator", "t": 0.0077}
+{"i": 378, "refused": "takes a two-qubit operator", "t": 0.012}
+{"i": 379, "refused": "takes a two-qubit operator", "t": 0.0022}
+{"i": 380, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2433}
+{"i": 381, "refused": "takes a two-qubit operator", "t": 0.0152}
+{"i": 382, "refused": "takes a two-qubit operator", "t": 0.0126}
+{"i": 383, "refused": "takes a two-qubit operator", "t": 0.0146}
+{"i": 384, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2606}
+{"i": 385, "refused": "takes a two-qubit operator", "t": 0.0104}
+{"i": 386, "refused": "takes a two-qubit operator", "t": 0.0076}
+{"i": 387, "refused": "takes a two-qubit operator", "t": 0.0117}
+{"i": 388, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.24}
+{"i": 389, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 390, "refused": "takes a two-qubit operator", "t": 0.0076}
+{"i": 391, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 392, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3102}
+{"i": 393, "refused": "takes a two-qubit operator", "t": 0.0081}
+{"i": 394, "refused": "takes a two-qubit operator", "t": 0.0187}
+{"i": 395, "refused": "takes a two-qubit operator", "t": 0.0175}
+{"i": 396, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2545}
+{"i": 397, "refused": "takes a two-qubit operator", "t": 0.0026}
+{"i": 398, "refused": "takes a two-qubit operator", "t": 0.0024}
+{"i": 399, "refused": "takes a two-qubit operator", "t": 0.0062}
+{"i": 400, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2008}
+{"i": 401, "refused": "takes a two-qubit operator", "t": 0.0103}
+{"i": 402, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 403, "refused": "takes a two-qubit operator", "t": 0.0132}
+{"i": 404, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.155}
+{"i": 405, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 406, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 407, "refused": "takes a two-qubit operator", "t": 0.0066}
+{"i": 408, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3293}
+{"i": 409, "refused": "takes a two-qubit operator", "t": 0.0035}
+{"i": 410, "refused": "takes a two-qubit operator", "t": 0.0291}
+{"i": 411, "refused": "takes a two-qubit operator", "t": 0.0153}
+{"i": 412, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.47}
+{"i": 413, "refused": "takes a two-qubit operator", "t": 0.0052}
+{"i": 414, "refused": "takes a two-qubit operator", "t": 0.0163}
+{"i": 415, "refused": "takes a two-qubit operator", "t": 0.0078}
+{"i": 416, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2728}
+{"i": 417, "refused": "takes a two-qubit operator", "t": 0.0183}
+{"i": 418, "refused": "takes a two-qubit operator", "t": 0.0087}
+{"i": 419, "refused": "takes a two-qubit operator", "t": 0.019}
+{"i": 420, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3191}
+{"i": 421, "refused": "takes a two-qubit operator", "t": 0.0133}
+{"i": 422, "refused": "takes a two-qubit operator", "t": 0.0126}
+{"i": 423, "refused": "takes a two-qubit operator", "t": 0.0083}
+{"i": 424, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.8641}
+{"i": 425, "refused": "takes a two-qubit operator", "t": 0.0074}
+{"i": 426, "refused": "takes a two-qubit operator", "t": 0.0116}
+{"i": 427, "refused": "takes a two-qubit operator", "t": 0.0168}
+{"i": 428, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3519}
+{"i": 429, "refused": "takes a two-qubit operator", "t": 0.0093}
+{"i": 430, "refused": "takes a two-qubit operator", "t": 0.0109}
+{"i": 431, "refused": "takes a two-qubit operator", "t": 0.0124}
+{"i": 432, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.1904}
+{"i": 433, "refused": "takes a two-qubit operator", "t": 0.0031}
+{"i": 434, "refused": "takes a two-qubit operator", "t": 0.0099}
+{"i": 435, "refused": "takes a two-qubit operator", "t": 0.02}
+{"i": 436, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3274}
+{"i": 437, "refused": "takes a two-qubit operator", "t": 0.0121}
+{"i": 438, "refused": "takes a two-qubit operator", "t": 0.0091}
+{"i": 439, "refused": "takes a two-qubit operator", "t": 0.0102}
+{"i": 440, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2389}
+{"i": 441, "refused": "takes a two-qubit operator", "t": 0.018}
+{"i": 442, "refused": "takes a two-qubit operator", "t": 0.0208}
+{"i": 443, "refused": "takes a two-qubit operator", "t": 0.0079}
+{"i": 444, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2183}
+{"i": 445, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 446, "refused": "takes a two-qubit operator", "t": 0.0199}
+{"i": 447, "refused": "takes a two-qubit operator", "t": 0.0249}
+{"i": 448, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4624}
+{"i": 449, "refused": "takes a two-qubit operator", "t": 0.0094}
+{"i": 450, "refused": "takes a two-qubit operator", "t": 0.0175}
+{"i": 451, "refused": "takes a two-qubit operator", "t": 0.0194}
+{"i": 452, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3504}
+{"i": 453, "refused": "takes a two-qubit operator", "t": 0.0025}
+{"i": 454, "refused": "takes a two-qubit operator", "t": 0.01}
+{"i": 455, "refused": "takes a two-qubit operator", "t": 0.018}
+{"i": 456, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3984}
+{"i": 457, "refused": "takes a two-qubit operator", "t": 0.0084}
+{"i": 458, "refused": "takes a two-qubit operator", "t": 0.0133}
+{"i": 459, "refused": "takes a two-qubit operator", "t": 0.0199}
+{"i": 460, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2609}
+{"i": 461, "refused": "takes a two-qubit operator", "t": 0.019}
+{"i": 462, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 463, "refused": "takes a two-qubit operator", "t": 0.0136}
+{"i": 464, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2818}
+{"i": 465, "refused": "takes a two-qubit operator", "t": 0.0082}
+{"i": 466, "refused": "takes a two-qubit operator", "t": 0.0364}
+{"i": 467, "refused": "takes a two-qubit operator", "t": 0.0114}
+{"i": 468, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3052}
+{"i": 469, "refused": "takes a two-qubit operator", "t": 0.0123}
+{"i": 470, "refused": "takes a two-qubit operator", "t": 0.0138}
+{"i": 471, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 472, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.193}
+{"i": 473, "refused": "takes a two-qubit operator", "t": 0.0173}
+{"i": 474, "refused": "takes a two-qubit operator", "t": 0.0099}
+{"i": 475, "refused": "takes a two-qubit operator", "t": 0.0102}
+{"i": 476, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.4539}
+{"i": 477, "refused": "takes a two-qubit operator", "t": 0.0084}
+{"i": 478, "refused": "takes a two-qubit operator", "t": 0.02}
+{"i": 479, "refused": "takes a two-qubit operator", "t": 0.0201}
+{"i": 480, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2734}
+{"i": 481, "refused": "takes a two-qubit operator", "t": 0.0078}
+{"i": 482, "refused": "takes a two-qubit operator", "t": 0.0109}
+{"i": 483, "refused": "takes a two-qubit operator", "t": 0.0176}
+{"i": 484, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3505}
+{"i": 485, "refused": "takes a two-qubit operator", "t": 0.0073}
+{"i": 486, "refused": "takes a two-qubit operator", "t": 0.0122}
+{"i": 487, "refused": "takes a two-qubit operator", "t": 0.019}
+{"i": 488, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.3755}
+{"i": 489, "refused": "takes a two-qubit operator", "t": 0.0086}
+{"i": 490, "refused": "takes a two-qubit operator", "t": 0.0084}
+{"i": 491, "refused": "takes a two-qubit operator", "t": 0.0229}
+{"i": 492, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2478}
+{"i": 493, "refused": "takes a two-qubit operator", "t": 0.007}
+{"i": 494, "refused": "takes a two-qubit operator", "t": 0.0134}
+{"i": 495, "refused": "takes a two-qubit operator", "t": 0.0033}
+{"i": 496, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 0.2412}
+{"i": 497, "refused": "takes a two-qubit operator", "t": 0.0078}
+{"i": 498, "refused": "takes a two-qubit operator", "t": 0.0141}
+{"i": 499, "refused": "takes a two-qubit operator", "t": 0.0087}

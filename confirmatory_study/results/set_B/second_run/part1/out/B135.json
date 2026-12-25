@@ -1,0 +1,31 @@
+{
+ "id": "B135",
+ "file": "crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 9.3,
+ "usual_new": [
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_1",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_2",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_3",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_4",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_5",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_6",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_7",
+  "test/python/synthesis/test_cx_cz_synthesis.py::TestCXCZSynth::test_cx_cz_synth_lnn_8"
+ ],
+ "usual_code": 1,
+ "usual_tail": "8 failed in 4.80s",
+ "usual_why": [
+  "AssertionError: Cliff[42 chars]lse, False, False],",
+  "AssertionError: Cliff[85 chars]rue, False],",
+  "AssertionError: Cliff[113 chars]rue, False],",
+  "AssertionError: Cliff[307 chars]     False],",
+  "AssertionError: Cliff[42 chars]rue, False,  True, False,  True],",
+  "AssertionError: Cliff[99 chars]lse,  True],",
+  "AssertionError: Cliff[63 chars]lse, False,",
+  "AssertionError: Cliff[335 chars]lse, False],"
+ ],
+ "kept": false,
+ "t": 15.2
+}

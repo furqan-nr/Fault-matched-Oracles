@@ -1,0 +1,13 @@
+{
+ "id": "B440",
+ "file": "crates/transpiler/src/passes/substitute_pi4_rotations.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 9.6,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "4283 passed in 17.25s",
+ "usual_why": [],
+ "kept": true,
+ "t": 28.1
+}

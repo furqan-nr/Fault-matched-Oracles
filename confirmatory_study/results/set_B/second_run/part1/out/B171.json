@@ -1,0 +1,30 @@
+{
+ "id": "B171",
+ "file": "crates/synthesis/src/multi_controlled/mcx.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 33.5,
+ "usual_new": [
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_n_dirty_i15_1_0",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_n_dirty_i15_2_1",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_n_dirty_i15_3_2",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_4_3",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_5_4",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_6_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_7_6",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_8_7",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_noaux_hp24_9_8",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_1_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_2_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "11 failed, 1212 passed in 105.88s (0:01:45)",
+ "usual_why": [
+  "AssertionError: 56 != 48",
+  "AssertionError: 72 != 64",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 0 but the index is 18446744073709551614",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 0 but the index is 18446744073709551615"
+ ],
+ "kept": false,
+ "t": 140.6
+}

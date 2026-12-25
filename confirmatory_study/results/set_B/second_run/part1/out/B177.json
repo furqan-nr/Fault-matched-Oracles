@@ -1,0 +1,36 @@
+{
+ "id": "B177",
+ "file": "crates/synthesis/src/multi_controlled/mcx.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 22.2,
+ "usual_new": [
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_081",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_082",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_083",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_085",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_087",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_089",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_091",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_093",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_103",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_104",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_117",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_118",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_119",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_121",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_123",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_125",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_127",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_129",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_137",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_create_mc_gates_139"
+ ],
+ "usual_code": 1,
+ "usual_tail": "61 failed, 1162 passed in 58.09s",
+ "usual_why": [
+  "AssertionError: False is not true"
+ ],
+ "kept": false,
+ "t": 81.5
+}

@@ -1,0 +1,20 @@
+{
+ "id": "B449",
+ "file": "qiskit/transpiler/passes/optimization/optimize_1q_gates.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.0,
+ "usual_new": [
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_phase_gate",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u1",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u2_cx"
+ ],
+ "usual_code": 1,
+ "usual_tail": "4 failed, 28 passed in 7.20s",
+ "usual_why": [
+  "AttributeError: 'NoneType' object has no attribute 'global_phase'"
+ ],
+ "kept": false,
+ "t": 9.3
+}

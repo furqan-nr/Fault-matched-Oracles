@@ -1,0 +1,13 @@
+{
+ "id": "B264",
+ "file": "crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs",
+ "built": true,
+ "t_build": 18.8,
+ "usual_new": [
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_mirror_ctrl"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 3126 passed, 926 subtests passed in 35.61s",
+ "kept": false,
+ "t": 55.7
+}

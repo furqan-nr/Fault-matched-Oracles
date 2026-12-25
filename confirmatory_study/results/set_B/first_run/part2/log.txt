@@ -1,0 +1,93 @@
+reference crates/synthesis/src/clifford/random_clifford.rs {'t_tests': 17.273542881011963} 254 passed, 52 subtests passed in 7.42s
+reference crates/synthesis/src/cnotdihedral/dihedral.rs {'t_tests': 13.507342100143433} 32 passed, 11 subtests passed in 6.19s
+reference crates/synthesis/src/discrete_basis/math.rs {'t_tests': 33.27265214920044, 't_frozen': 1873.8, 't_fuzz': 4021.3, 't_retro': 1502.9} 32 passed, 52 subtests passed in 15.84s
+reference crates/synthesis/src/evolution/pauli_network.rs {'t_tests': 16.097972631454468} 114 passed, 41 subtests passed in 9.48s
+reference crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs {'t_tests': 6.051039457321167} 8 passed in 2.21s
+reference crates/synthesis/src/matrix/sim.rs {'t_tests': 18.230335235595703, 't_frozen': 2.7, 't_fuzz': 2.8, 't_retro': 1.6} 90 passed, 111 subtests passed in 9.64s
+reference crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs {'t_tests': 77.51670932769775, 't_frozen': 1.9, 't_fuzz': 2.9, 't_retro': 5.1} 3127 passed, 926 subtests passed in 39.09s
+reference crates/synthesis/src/uc_gate.rs {'t_tests': 9.74251651763916} 52 passed in 4.13s
+reference crates/transpiler/src/passes/consolidate_blocks.rs {'t_tests': 5.9610435962677, 't_frozen': 2.7, 't_fuzz': 8.8, 't_retro': 18.0} 55 passed, 12 subtests passed in 2.22s
+reference crates/transpiler/src/passes/high_level_synthesis.rs {'t_tests': 11.72698450088501, 't_frozen': 5.1, 't_fuzz': 10.6, 't_retro': 15.1} 224 passed, 80 subtests passed in 5.08s
+reference qiskit/transpiler/passes/basis/decompose.py {'t_tests': 5.741144895553589, 't_frozen': 4.1, 't_fuzz': 9.0, 't_retro': 16.6} 22 passed in 2.03s
+reference qiskit/transpiler/passes/optimization/optimize_annotated.py {'t_tests': 6.114699125289917, 't_frozen': 4.7, 't_fuzz': 11.0, 't_retro': 18.6} 14 passed, 4 subtests passed in 2.23s
+reference qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py {'t_tests': 5.492328643798828, 't_frozen': 10.5, 't_fuzz': 19.7, 't_retro': 9.2} 15 passed in 1.97s
+reference qiskit/transpiler/passes/synthesis/hls_plugins.py {'t_tests': 11.467371940612793, 't_frozen': 5.1, 't_fuzz': 10.1, 't_retro': 14.5} 224 passed, 80 subtests passed in 5.01s
+B006 random_clifford.rs built   29.6 38.2
+B007 random_clifford.rs built   19.3 27.8
+B018 dihedral.rs built   27.0 32.1
+B019 dihedral.rs built   25.2 30.4
+B020 dihedral.rs built   23.6 29.0
+B021 dihedral.rs built   27.0 32.0
+B022 dihedral.rs built   9.4 14.8
+B023 dihedral.rs built   27.4 32.6
+B024 dihedral.rs built   20.5 27.2
+B025 dihedral.rs built   26.8 31.8
+B045 math.rs built kept strict 269 26.4 4646.2
+B046 math.rs built   26.5 43.4
+B047 math.rs built kept strict 269 24.5 4496.6
+B048 math.rs built kept strict None 25.1 4469.2
+B049 math.rs built kept strict 229 31.2 3273.9
+B050 math.rs built kept strict None 27.3 4484.6
+B051 math.rs built kept strict 400 11.7 4380.7
+B132 pauli_network.rs built kept  28.3 39.1
+B133 cx_cz_depth_lnn.rs built   21.3 24.4
+B134 cx_cz_depth_lnn.rs built   9.0 12.1
+B135 cx_cz_depth_lnn.rs built   9.2 12.3
+B136 cx_cz_depth_lnn.rs built   9.0 12.1
+B137 cx_cz_depth_lnn.rs built   9.0 12.0
+B138 cx_cz_depth_lnn.rs built   8.7 11.8
+B139 cx_cz_depth_lnn.rs built   11.7 14.8
+B140 cx_cz_depth_lnn.rs built   24.8 27.8
+B141 cx_cz_depth_lnn.rs built   23.9 27.1
+B142 cx_cz_depth_lnn.rs built   9.1 12.2
+B143 cx_cz_depth_lnn.rs built   8.7 11.6
+B144 cx_cz_depth_lnn.rs built   8.8 11.9
+B145 cx_cz_depth_lnn.rs built kept  9.0 14.6
+B146 cx_cz_depth_lnn.rs built   8.9 11.9
+B147 cx_cz_depth_lnn.rs built   9.3 12.3
+B148 cx_cz_depth_lnn.rs built kept  8.9 14.4
+B149 cx_cz_depth_lnn.rs built   8.8 11.9
+B150 cx_cz_depth_lnn.rs built   9.0 12.0
+B151 cx_cz_depth_lnn.rs built kept  9.3 14.8
+B152 cx_cz_depth_lnn.rs built   9.4 12.5
+B153 cx_cz_depth_lnn.rs built   11.9 15.0
+B154 cx_cz_depth_lnn.rs built   9.3 12.3
+B155 cx_cz_depth_lnn.rs built   18.2 21.2
+B156 cx_cz_depth_lnn.rs built   18.0 21.1
+B157 cx_cz_depth_lnn.rs built   18.2 21.3
+B158 cx_cz_depth_lnn.rs built   17.8 20.9
+B159 cx_cz_depth_lnn.rs built   18.2 21.3
+B160 cx_cz_depth_lnn.rs built   18.0 21.0
+B161 cx_cz_depth_lnn.rs built   18.3 21.3
+B162 cx_cz_depth_lnn.rs built   17.7 20.7
+B163 cx_cz_depth_lnn.rs built   18.2 21.3
+B164 cx_cz_depth_lnn.rs built   9.0 12.1
+B165 sim.rs built   23.4 31.2
+B166 sim.rs built kept strict 0 10.5 30.0
+B261 weyl_decomposition.rs built kept strict None 26.2 106.9
+B262 weyl_decomposition.rs built kept strict None 9.0 89.8
+B263 weyl_decomposition.rs built   20.6 57.5
+B264 weyl_decomposition.rs built   18.8 55.7
+B265 weyl_decomposition.rs built   9.3 45.8
+B266 weyl_decomposition.rs built   18.6 55.4
+B267 weyl_decomposition.rs built   19.1 56.1
+B268 weyl_decomposition.rs built   9.2 46.2
+B269 weyl_decomposition.rs built   9.2 46.5
+B270 weyl_decomposition.rs built   9.2 45.8
+B271 weyl_decomposition.rs built   9.1 45.9
+B272 weyl_decomposition.rs built   9.3 46.0
+B273 weyl_decomposition.rs built   10.3 56.7
+B274 weyl_decomposition.rs built   9.2 55.5
+B275 weyl_decomposition.rs built   9.8 55.6
+B276 weyl_decomposition.rs built kept strict None 9.3 89.2
+B277 weyl_decomposition.rs built kept strict None 9.2 89.3
+B278 weyl_decomposition.rs built kept strict None 8.9 88.9
+B279 weyl_decomposition.rs built   9.0 42.5
+B280 weyl_decomposition.rs built   9.3 40.2
+B281 weyl_decomposition.rs built   9.3 51.5
+B282 weyl_decomposition.rs built   9.2 39.7
+B283 weyl_decomposition.rs built   9.6 39.3
+B284 weyl_decomposition.rs built   9.0 41.1
+B285 weyl_decomposition.rs built   9.1 41.2
+time is up, start again to go on
+done 77 of 160

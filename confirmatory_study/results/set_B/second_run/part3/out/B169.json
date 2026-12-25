@@ -1,0 +1,13 @@
+{
+ "id": "B169",
+ "file": "crates/synthesis/src/multi_controlled/mcx.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 27.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "1223 passed in 60.19s (0:01:00)",
+ "usual_why": [],
+ "kept": true,
+ "t": 88.5
+}

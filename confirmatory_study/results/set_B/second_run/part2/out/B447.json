@@ -1,0 +1,13 @@
+{
+ "id": "B447",
+ "file": "qiskit/transpiler/passes/optimization/optimize_1q_gates.py",
+ "only_tests": true,
+ "built": true,
+ "t_build": 1.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed in 7.79s",
+ "usual_why": [],
+ "kept": true,
+ "t": 10.2
+}

@@ -1,0 +1,100 @@
+{"i": 0, "error": "time limit", "t": 59.9932}
+{"i": 1, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 58.5663}
+{"i": 2, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 49.9215}
+{"i": 3, "error": "time limit", "t": 59.9992}
+{"i": 4, "error": "time limit", "t": 60.0002}
+{"i": 5, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 57.0184}
+{"i": 6, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 52.8959}
+{"i": 7, "error": "time limit", "t": 59.9998}
+{"i": 8, "error": "time limit", "t": 59.9996}
+{"i": 9, "error": "time limit", "t": 59.9997}
+{"i": 10, "error": "time limit", "t": 59.9942}
+{"i": 11, "error": "time limit", "t": 59.9993}
+{"i": 12, "error": "time limit", "t": 59.9998}
+{"i": 13, "error": "time limit", "t": 59.9997}
+{"i": 14, "error": "time limit", "t": 59.9997}
+{"i": 15, "error": "time limit", "t": 59.9994}
+{"i": 16, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 57.4259}
+{"i": 17, "error": "time limit", "t": 60.0002}
+{"i": 18, "error": "time limit", "t": 59.999}
+{"i": 19, "error": "time limit", "t": 59.9999}
+{"i": 20, "error": "time limit", "t": 60.0008}
+{"i": 21, "error": "time limit", "t": 59.9982}
+{"i": 22, "error": "time limit", "t": 59.9995}
+{"i": 23, "error": "time limit", "t": 60.0005}
+{"i": 24, "error": "time limit", "t": 59.9982}
+{"i": 25, "error": "time limit", "t": 59.9995}
+{"i": 26, "error": "time limit", "t": 59.9998}
+{"i": 27, "error": "time limit", "t": 60.0}
+{"i": 28, "error": "time limit", "t": 59.9995}
+{"i": 29, "error": "time limit", "t": 59.9998}
+{"i": 30, "error": "time limit", "t": 59.9997}
+{"i": 31, "error": "time limit", "t": 59.9998}
+{"i": 32, "error": "time limit", "t": 60.0001}
+{"i": 33, "error": "time limit", "t": 59.9989}
+{"i": 34, "error": "time limit", "t": 59.9995}
+{"i": 35, "error": "time limit", "t": 59.9997}
+{"i": 36, "error": "time limit", "t": 59.9991}
+{"i": 37, "error": "time limit", "t": 60.0007}
+{"i": 38, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 58.242}
+{"i": 39, "error": "time limit", "t": 60.0008}
+{"i": 40, "error": "time limit", "t": 59.9993}
+{"i": 41, "error": "time limit", "t": 59.9996}
+{"i": 42, "error": "time limit", "t": 60.0006}
+{"i": 43, "error": "time limit", "t": 59.9988}
+{"i": 44, "error": "time limit", "t": 60.0}
+{"i": 45, "error": "time limit", "t": 60.0005}
+{"i": 46, "error": "time limit", "t": 59.9994}
+{"i": 47, "error": "time limit", "t": 59.9997}
+{"i": 48, "error": "time limit", "t": 59.9991}
+{"i": 49, "error": "time limit", "t": 60.0002}
+{"i": 50, "error": "time limit", "t": 59.9999}
+{"i": 51, "error": "time limit", "t": 59.9996}
+{"i": 52, "error": "time limit", "t": 59.9997}
+{"i": 53, "error": "time limit", "t": 59.9997}
+{"i": 54, "error": "time limit", "t": 59.999}
+{"i": 55, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 59.2901}
+{"i": 56, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 58.9093}
+{"i": 57, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 54.4041}
+{"i": 58, "error": "time limit", "t": 59.9999}
+{"i": 59, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 59.0951}
+{"i": 60, "error": "time limit", "t": 60.0005}
+{"i": 61, "error": "time limit", "t": 59.997}
+{"i": 62, "error": "time limit", "t": 60.0}
+{"i": 63, "error": "time limit", "t": 59.9984}
+{"i": 64, "error": "time limit", "t": 60.0003}
+{"i": 65, "error": "time limit", "t": 59.9989}
+{"i": 66, "error": "time limit", "t": 59.9993}
+{"i": 67, "error": "time limit", "t": 59.9992}
+{"i": 68, "error": "time limit", "t": 59.9997}
+{"i": 69, "error": "time limit", "t": 59.9999}
+{"i": 70, "error": "time limit", "t": 59.9993}
+{"i": 71, "error": "time limit", "t": 59.9994}
+{"i": 72, "error": "time limit", "t": 60.0006}
+{"i": 73, "error": "time limit", "t": 59.9998}
+{"i": 74, "error": "time limit", "t": 59.999}
+{"i": 75, "error": "time limit", "t": 59.9991}
+{"i": 76, "error": "time limit", "t": 60.0013}
+{"i": 77, "error": "time limit", "t": 59.9993}
+{"i": 78, "error": "time limit", "t": 59.9994}
+{"i": 79, "error": "time limit", "t": 60.0003}
+{"i": 80, "error": "time limit", "t": 60.0005}
+{"i": 81, "error": "time limit", "t": 60.0003}
+{"i": 82, "error": "time limit", "t": 59.9996}
+{"i": 83, "error": "time limit", "t": 60.0004}
+{"i": 84, "error": "time limit", "t": 59.9995}
+{"i": 85, "error": "time limit", "t": 59.9998}
+{"i": 86, "error": "time limit", "t": 60.0001}
+{"i": 87, "error": "time limit", "t": 60.0}
+{"i": 88, "error": "time limit", "t": 59.9988}
+{"i": 89, "error": "time limit", "t": 60.0009}
+{"i": 90, "error": "time limit", "t": 59.9995}
+{"i": 91, "error": "time limit", "t": 60.0}
+{"i": 92, "error": "time limit", "t": 60.0}
+{"i": 93, "error": "time limit", "t": 59.9996}
+{"i": 94, "error": "time limit", "t": 59.9998}
+{"i": 95, "error": "time limit", "t": 59.9994}
+{"i": 96, "error": "time limit", "t": 59.9993}
+{"i": 97, "error": "time limit", "t": 59.9995}
+{"i": 98, "error": "time limit", "t": 59.9999}
+{"i": 99, "error": "time limit", "t": 59.9995}

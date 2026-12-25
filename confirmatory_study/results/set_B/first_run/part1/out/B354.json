@@ -1,0 +1,62 @@
+{
+ "id": "B354",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 11.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "71 passed in 2.49s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_xgate_accumulation_1_basis_gates___rz____sx____x___circuit_gate_x",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_xgate_accumulation_4_basis_gates___rz____sx___circuit_gate_x",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_xgate_accumulation_7_basis_gates___rz____rx___circuit_gate_x"
+ ],
+ "strict_code": 1,
+ "strict_tail": "3 failed, 70 passed, 24 subtests passed in 2.62s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 3.2
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": 78,
+  "first_phase": 78,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 252,
+  "t": 7.0,
+  "judge": "phase",
+  "call": 0
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 15.8
+ },
+ "t": 43.9
+}

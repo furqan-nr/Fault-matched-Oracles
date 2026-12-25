@@ -1,0 +1,60 @@
+{
+ "id": "B050",
+ "file": "crates/synthesis/src/discrete_basis/math.rs",
+ "built": true,
+ "t_build": 27.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 15.64s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "32 passed, 52 subtests passed in 15.79s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 1787.0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 4,
+  "first_error": [
+   233,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 500,
+  "t": 2634.8
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 2.5
+ },
+ "t": 4484.6
+}

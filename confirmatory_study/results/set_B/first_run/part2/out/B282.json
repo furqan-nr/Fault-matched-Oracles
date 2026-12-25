@@ -1,0 +1,32 @@
+{
+ "id": "B282",
+ "file": "crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs",
+ "built": true,
+ "t_build": 9.2,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "kak_gate=\"Instruction(name='rxx',",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_01_seed_0",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_02_seed_1",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_03_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_04_seed_3",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_05_seed_4",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_06_seed_5",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_07_seed_6",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_08_seed_7",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_09_seed_8",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_10_seed_9",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_0_use_random_07_seed_6",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_0_use_random_09_seed_8",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_2_use_random_01_seed_0",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_2_use_random_02_seed_1",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_2_use_random_03_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_exact_supercontrolled_decompose_phase_2_use_random_04_seed_3"
+ ],
+ "usual_code": 1,
+ "usual_tail": "436 failed, 3091 passed, 526 subtests passed in 29.12s",
+ "kept": false,
+ "t": 39.7
+}

@@ -1,0 +1,148 @@
+reference crates/synthesis/src/clifford/utils.rs {'t_tests': 12.97570538520813} 23 passed, 23 subtests passed in 7.98s
+reference crates/synthesis/src/discrete_basis/basic_approximations.rs {'t_tests': 44.66709876060486, 't_frozen': 1952.6, 't_fuzz': 4212.4, 't_retro': 1503.3} 32 passed, 52 subtests passed in 26.89s
+reference crates/synthesis/src/evolution/pauli_network.rs {'t_tests': 20.23579168319702} 114 passed, 41 subtests passed in 13.63s
+reference crates/synthesis/src/matrix/sim.rs {'t_tests': 17.334424018859863, 't_frozen': 2.9, 't_fuzz': 2.9, 't_retro': 1.7} 7 failed, 90 passed, 104 subtests passed in 8.69s
+reference crates/synthesis/src/matrix/two_qubit.rs {'t_tests': 11.357211589813232} 55 passed, 12 subtests passed in 7.35s
+reference crates/synthesis/src/qft/qft_decompose_lnn.rs {'t_tests': 13.548429250717163} 85 passed, 60 subtests passed in 7.13s
+reference crates/synthesis/src/ross_selinger.rs {'t_tests': 30.1100332736969} 44 passed, 155 subtests passed in 16.84s
+reference crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs {'t_tests': 80.2363793849945, 't_frozen': 2.3, 't_fuzz': 3.0, 't_retro': 5.4} 3127 passed, 926 subtests passed in 40.97s
+reference crates/synthesis/src/uc_gate.rs {'t_tests': 16.40596103668213} 52 passed in 10.54s
+reference crates/transpiler/src/commutation_checker.rs {'t_tests': 60.11580991744995, 't_frozen': 3.3, 't_fuzz': 10.9, 't_retro': 19.5} 1 failed, 181 passed, 421 subtests passed in 16.62s
+reference crates/transpiler/src/passes/commutation_cancellation.rs {'t_tests': 12.577370882034302} 71 passed in 7.85s
+reference crates/transpiler/src/passes/convert_to_pauli_rotations.rs {'t_tests': 12.8809175491333, 't_frozen': 7.6, 't_fuzz': 5.4, 't_retro': 36.7} 16 passed in 8.21s
+reference crates/transpiler/src/passes/gate_direction.rs {'t_tests': 11.155741691589355, 't_frozen': 23.2, 't_fuzz': 45.0, 't_retro': 82.3} 28 passed in 7.29s
+reference crates/transpiler/src/passes/litinski_transformation.rs {'t_tests': 16.620841026306152, 't_frozen': 59.5, 't_fuzz': 89.9, 't_retro': 75.7} 171 passed in 10.43s
+reference qiskit/transpiler/passes/optimization/optimize_1q_gates.py {'t_tests': 10.774174690246582} 32 passed in 7.11s
+reference qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py {'t_tests': 11.397095680236816} 21 passed in 7.41s
+B008 utils.rs built   36.4 43.5
+B009 utils.rs built   10.7 17.1
+B010 utils.rs built   27.4 33.8
+B011 utils.rs built   9.9 16.3
+B012 utils.rs built   9.5 15.8
+B013 utils.rs built   20.9 27.3
+B014 utils.rs built   20.2 26.8
+B015 utils.rs built   9.6 15.9
+B016 utils.rs built   10.0 16.9
+B017 utils.rs built   9.8 16.2
+B041 basic_approximations.rs built kept strict 107 16.4 1189.3
+B043 basic_approximations.rs built kept strict 49 10.5 987.9
+B044 basic_approximations.rs built kept strict 52 9.9 1033.4
+B165 sim.rs built   28.1 37.8
+B183 qft_decompose_lnn.rs built   25.4 34.1
+B184 qft_decompose_lnn.rs built   10.1 18.6
+B185 qft_decompose_lnn.rs built   9.6 18.2
+B186 qft_decompose_lnn.rs built   9.8 17.0
+B187 qft_decompose_lnn.rs built   9.7 18.4
+B188 qft_decompose_lnn.rs built   9.8 18.5
+B189 qft_decompose_lnn.rs built   21.2 29.8
+B263 weyl_decomposition.rs built   22.2 63.7
+B264 weyl_decomposition.rs built kept strict 108 20.8 111.5
+B265 weyl_decomposition.rs built kept strict 108 10.0 108.5
+B266 weyl_decomposition.rs built   21.9 66.4
+B267 weyl_decomposition.rs built kept strict None 20.5 113.5
+B268 weyl_decomposition.rs built kept strict None 9.7 101.7
+B269 weyl_decomposition.rs built kept strict None 10.0 100.2
+B270 weyl_decomposition.rs built kept strict None 9.9 101.4
+B271 weyl_decomposition.rs built kept strict None 9.9 102.7
+B272 weyl_decomposition.rs built kept strict None 9.8 101.5
+B273 weyl_decomposition.rs built kept strict 0 11.1 129.8
+B274 weyl_decomposition.rs built kept strict 0 10.0 128.9
+B275 weyl_decomposition.rs built kept strict 0 10.6 132.5
+B279 weyl_decomposition.rs built kept strict 8 10.5 107.8
+B280 weyl_decomposition.rs built kept strict 8 9.7 97.4
+B281 weyl_decomposition.rs built kept strict 0 9.9 126.1
+B282 weyl_decomposition.rs built kept strict 0 10.3 102.8
+B283 weyl_decomposition.rs built kept strict 8 10.9 101.9
+B284 weyl_decomposition.rs built kept strict 8 10.1 104.2
+B285 weyl_decomposition.rs built kept strict 8 10.3 114.3
+B286 weyl_decomposition.rs built kept strict 8 9.8 106.6
+B287 weyl_decomposition.rs built kept strict None 10.0 100.2
+B288 weyl_decomposition.rs built kept strict 16 10.2 101.3
+B289 weyl_decomposition.rs built kept strict 8 9.7 116.6
+B290 weyl_decomposition.rs built kept strict 8 9.9 109.9
+B291 weyl_decomposition.rs built kept strict None 10.3 102.7
+B292 weyl_decomposition.rs built kept strict 16 10.4 96.7
+B293 weyl_decomposition.rs built kept strict 16 10.4 112.2
+B294 weyl_decomposition.rs built kept strict 16 11.1 103.4
+B295 weyl_decomposition.rs built kept strict 8 10.0 103.9
+B296 weyl_decomposition.rs built kept strict 8 10.1 118.5
+B297 weyl_decomposition.rs built kept strict None 20.7 112.6
+B298 weyl_decomposition.rs built kept strict None 19.9 109.8
+B299 weyl_decomposition.rs built kept strict None 10.4 102.5
+B300 weyl_decomposition.rs built kept strict 68 21.4 119.9
+B301 weyl_decomposition.rs built kept strict 8 20.5 130.1
+B302 weyl_decomposition.rs built kept strict None 10.3 103.6
+B303 weyl_decomposition.rs built kept strict 68 10.4 115.2
+B304 weyl_decomposition.rs built kept strict None 10.1 99.7
+B305 weyl_decomposition.rs built kept strict None 20.3 109.1
+B306 weyl_decomposition.rs built kept strict 108 19.4 112.7
+B307 weyl_decomposition.rs built kept strict None 10.2 98.4
+B308 weyl_decomposition.rs built kept strict None 9.6 108.2
+B309 weyl_decomposition.rs built kept strict None 10.1 105.5
+B310 weyl_decomposition.rs built kept strict None 21.6 116.0
+B311 weyl_decomposition.rs built kept strict 428 20.4 113.1
+B312 weyl_decomposition.rs built kept strict None 10.3 99.5
+B313 weyl_decomposition.rs built kept strict None 20.4 109.4
+B314 weyl_decomposition.rs built kept strict None 19.9 109.5
+B315 weyl_decomposition.rs built kept strict None 10.1 98.1
+B316 weyl_decomposition.rs built kept strict None 20.8 127.1
+B317 weyl_decomposition.rs built kept strict None 21.2 120.8
+B318 weyl_decomposition.rs built kept strict None 10.4 102.5
+B319 weyl_decomposition.rs built kept strict 0 9.9 133.5
+B320 weyl_decomposition.rs built kept strict None 10.6 104.4
+B321 weyl_decomposition.rs built kept strict 0 10.9 102.2
+B322 weyl_decomposition.rs built kept strict None 9.9 105.8
+B323 weyl_decomposition.rs built kept strict 0 10.8 102.3
+B324 weyl_decomposition.rs built kept strict None 9.7 100.0
+B325 weyl_decomposition.rs built kept strict 0 10.0 99.2
+B326 weyl_decomposition.rs built kept strict None 9.9 100.3
+B327 weyl_decomposition.rs built kept strict 0 9.6 100.8
+B328 weyl_decomposition.rs built kept strict None 10.7 104.8
+B329 uc_gate.rs built kept  10.7 27.6
+B330 uc_gate.rs built kept  10.0 27.0
+B331 uc_gate.rs built kept  9.7 26.9
+B332 uc_gate.rs built kept  9.8 26.4
+B333 commutation_checker.rs built   16.8 36.3
+B334 commutation_checker.rs built   32.9 51.7
+B335 commutation_checker.rs built   11.2 30.3
+B336 commutation_checker.rs built   11.3 30.3
+B337 commutation_checker.rs built   33.1 53.8
+B365 convert_to_pauli_rotations.rs built kept strict 0 31.8 89.3
+B366 gate_direction.rs built kept strict 1 34.9 149.5
+B367 gate_direction.rs built kept strict 0 28.6 132.6
+B368 gate_direction.rs built kept strict 0 11.8 122.3
+B371 litinski_transformation.rs built   42.0 56.8
+B372 litinski_transformation.rs built   33.4 46.9
+B039 basic_approximations.rs built kept  51.9 76.4
+B042 basic_approximations.rs built kept  10.7 34.3
+B132 pauli_network.rs built kept  25.5 39.5
+B167 two_qubit.rs built kept  23.0 32.3
+B168 two_qubit.rs built kept  10.5 19.7
+B191 ross_selinger.rs built kept  21.7 40.3
+B192 ross_selinger.rs built kept  10.6 29.6
+B193 ross_selinger.rs built kept  10.3 28.6
+B194 ross_selinger.rs built kept  10.1 28.4
+B195 ross_selinger.rs built kept  10.4 28.7
+B196 ross_selinger.rs built kept  9.7 28.2
+B340 commutation_cancellation.rs built kept  24.3 33.6
+B341 commutation_cancellation.rs built kept  22.2 31.9
+B344 commutation_cancellation.rs built kept  21.5 31.2
+B345 commutation_cancellation.rs built kept  20.5 29.9
+B348 commutation_cancellation.rs built kept  37.4 47.8
+B349 commutation_cancellation.rs built kept  11.3 20.7
+B351 commutation_cancellation.rs built kept  12.6 23.2
+B352 commutation_cancellation.rs built kept  11.5 21.1
+B353 commutation_cancellation.rs built kept  11.4 21.0
+B354 commutation_cancellation.rs built kept  11.4 20.9
+B355 commutation_cancellation.rs built kept  11.6 21.4
+B356 commutation_cancellation.rs built kept  11.6 21.4
+B357 commutation_cancellation.rs built kept  11.1 20.7
+B358 commutation_cancellation.rs built kept  11.3 20.8
+B373 litinski_transformation.rs built kept  33.1 47.4
+B446 optimize_1q_gates.py built kept  3.1 12.5
+B447 optimize_1q_gates.py built kept  1.1 10.2
+B454 commuting_2q_gate_router.py built kept  1.1 10.8
+B455 commuting_2q_gate_router.py built kept  1.1 10.4
+B456 commuting_2q_gate_router.py built kept  1.1 11.0
+B457 commuting_2q_gate_router.py built kept  1.1 11.3
+done 131 of 131

@@ -1,0 +1,17 @@
+{
+ "id": "B115",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 9.0,
+ "usual_new": [
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_float_input_angles_and_phase"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 3221 passed, 928 subtests passed in 50.32s",
+ "usual_why": [
+  "AssertionError: 2.356194490192345 != -0.7853981633974483 within 7 places (3.141592653589793 difference)"
+ ],
+ "kept": false,
+ "t": 60.7
+}

@@ -1,0 +1,13 @@
+{
+ "id": "B194",
+ "file": "crates/synthesis/src/ross_selinger.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 10.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "44 passed, 155 subtests passed in 17.14s",
+ "usual_why": [],
+ "kept": true,
+ "t": 28.4
+}

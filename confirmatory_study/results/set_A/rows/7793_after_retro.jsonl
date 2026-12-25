@@ -1,0 +1,100 @@
+{"i": 0, "error": "time limit", "t": 59.9482}
+{"i": 1, "error": "time limit", "t": 60.0065}
+{"i": 2, "error": "time limit", "t": 60.0469}
+{"i": 3, "error": "time limit", "t": 60.0451}
+{"i": 4, "error": "time limit", "t": 60.0491}
+{"i": 5, "error": "time limit", "t": 60.0178}
+{"i": 6, "error": "time limit", "t": 60.043}
+{"i": 7, "error": "time limit", "t": 60.0039}
+{"i": 8, "error": "time limit", "t": 60.051}
+{"i": 9, "flagged": [], "t": 36.5706}
+{"i": 10, "error": "time limit", "t": 60.0431}
+{"i": 11, "error": "time limit", "t": 60.0213}
+{"i": 12, "error": "time limit", "t": 60.0158}
+{"i": 13, "error": "time limit", "t": 60.0536}
+{"i": 14, "error": "time limit", "t": 60.0265}
+{"i": 15, "error": "time limit", "t": 60.0375}
+{"i": 16, "error": "time limit", "t": 60.0475}
+{"i": 17, "error": "time limit", "t": 60.0091}
+{"i": 18, "error": "IndexError: list index out of range", "t": 4.4158}
+{"i": 19, "error": "time limit", "t": 60.0281}
+{"i": 20, "error": "time limit", "t": 60.0308}
+{"i": 21, "error": "time limit", "t": 60.021}
+{"i": 22, "error": "time limit", "t": 60.0497}
+{"i": 23, "error": "time limit", "t": 60.0405}
+{"i": 24, "error": "time limit", "t": 60.0405}
+{"i": 25, "error": "IndexError: list index out of range", "t": 0.1252}
+{"i": 26, "error": "time limit", "t": 60.0116}
+{"i": 27, "error": "time limit", "t": 60.0391}
+{"i": 28, "error": "time limit", "t": 60.009}
+{"i": 29, "error": "time limit", "t": 60.0222}
+{"i": 30, "error": "time limit", "t": 60.0489}
+{"i": 31, "error": "time limit", "t": 60.0051}
+{"i": 32, "error": "time limit", "t": 60.0368}
+{"i": 33, "error": "time limit", "t": 60.0478}
+{"i": 34, "error": "IndexError: list index out of range", "t": 0.1802}
+{"i": 35, "error": "time limit", "t": 60.0018}
+{"i": 36, "error": "ValueError: Skew was not decreased for state EllipseState(e1=Ellipse(a=1.427173362378977, b=-0.017028358094933083, d=0.7008888978350232, p=(4640.011237968551, -1597.5964821206549)), e2=Ellipse(a=0.218254069479772", "t": 23.9215}
+{"i": 37, "error": "time limit", "t": 60.0204}
+{"i": 38, "error": "time limit", "t": 60.0451}
+{"i": 39, "error": "time limit", "t": 60.0309}
+{"i": 40, "error": "time limit", "t": 60.0415}
+{"i": 41, "error": "IndexError: list index out of range", "t": 0.2952}
+{"i": 42, "error": "time limit", "t": 60.0436}
+{"i": 43, "error": "time limit", "t": 60.0128}
+{"i": 44, "error": "time limit", "t": 60.0086}
+{"i": 45, "error": "time limit", "t": 60.0397}
+{"i": 46, "error": "time limit", "t": 60.0344}
+{"i": 47, "error": "time limit", "t": 60.0468}
+{"i": 48, "error": "time limit", "t": 60.0475}
+{"i": 49, "error": "time limit", "t": 60.0421}
+{"i": 50, "error": "time limit", "t": 60.0492}
+{"i": 51, "error": "time limit", "t": 60.0322}
+{"i": 52, "error": "time limit", "t": 60.0258}
+{"i": 53, "error": "time limit", "t": 60.0411}
+{"i": 54, "error": "time limit", "t": 60.0424}
+{"i": 55, "error": "time limit", "t": 60.0443}
+{"i": 56, "error": "IndexError: list index out of range", "t": 21.9775}
+{"i": 57, "error": "time limit", "t": 60.0361}
+{"i": 58, "error": "time limit", "t": 60.0364}
+{"i": 59, "error": "time limit", "t": 60.0459}
+{"i": 60, "error": "time limit", "t": 60.0129}
+{"i": 61, "error": "time limit", "t": 60.0354}
+{"i": 62, "error": "time limit", "t": 60.0249}
+{"i": 63, "error": "time limit", "t": 60.041}
+{"i": 64, "error": "time limit", "t": 60.045}
+{"i": 65, "error": "time limit", "t": 60.0209}
+{"i": 66, "error": "time limit", "t": 60.0142}
+{"i": 67, "error": "time limit", "t": 60.0395}
+{"i": 68, "error": "time limit", "t": 60.0304}
+{"i": 69, "error": "time limit", "t": 60.0041}
+{"i": 70, "error": "time limit", "t": 60.0425}
+{"i": 71, "error": "time limit", "t": 60.035}
+{"i": 72, "error": "IndexError: list index out of range", "t": 0.0369}
+{"i": 73, "error": "time limit", "t": 60.0454}
+{"i": 74, "error": "time limit", "t": 60.0206}
+{"i": 75, "error": "time limit", "t": 60.0007}
+{"i": 76, "error": "time limit", "t": 60.0379}
+{"i": 77, "error": "time limit", "t": 60.0453}
+{"i": 78, "error": "time limit", "t": 60.0484}
+{"i": 79, "error": "time limit", "t": 60.0266}
+{"i": 80, "error": "time limit", "t": 60.0432}
+{"i": 81, "error": "time limit", "t": 60.0139}
+{"i": 82, "error": "time limit", "t": 60.045}
+{"i": 83, "error": "time limit", "t": 60.0218}
+{"i": 84, "error": "ValueError: Skew was not decreased for state EllipseState(e1=Ellipse(a=1.1034310793212163, b=-0.18040080777606526, d=0.9357579922418644, p=(-5508.269118517415, -1668.1898494785964)), e2=Ellipse(a=0.14718625761429", "t": 4.867}
+{"i": 85, "error": "time limit", "t": 60.0355}
+{"i": 86, "error": "time limit", "t": 60.045}
+{"i": 87, "error": "time limit", "t": 60.0434}
+{"i": 88, "error": "time limit", "t": 60.0393}
+{"i": 89, "error": "time limit", "t": 60.0189}
+{"i": 90, "error": "time limit", "t": 60.0113}
+{"i": 91, "error": "time limit", "t": 60.0344}
+{"i": 92, "error": "time limit", "t": 60.019}
+{"i": 93, "error": "time limit", "t": 60.0241}
+{"i": 94, "error": "time limit", "t": 60.0396}
+{"i": 95, "error": "time limit", "t": 60.0379}
+{"i": 96, "flagged": [], "t": 2852.2854}
+{"i": 97, "error": "time limit", "t": 60.0168}
+{"i": 98, "error": "time limit", "t": 60.0279}
+{"i": 99, "error": "time limit", "t": 60.0278}

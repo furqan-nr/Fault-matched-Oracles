@@ -1,0 +1,15 @@
+{
+ "id": "B339",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 32.9,
+ "usual_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_02_basis_gates___rz____sx____x___circuit_gate_tdg",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_08_basis_gates___u1____sx___circuit_gate_tdg",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_14_basis_gates___p____sx___circuit_gate_tdg"
+ ],
+ "usual_code": 1,
+ "usual_tail": "3 failed, 68 passed in 2.65s",
+ "kept": false,
+ "t": 36.7
+}

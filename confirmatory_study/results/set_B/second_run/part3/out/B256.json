@@ -1,0 +1,40 @@
+{
+ "id": "B256",
+ "file": "crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 24.0,
+ "usual_new": [
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_193_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_194_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_195_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_196_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_197_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_198_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_199_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_200_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_201_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_202_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_203_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_204_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_205_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_206_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_207_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_208_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_209_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_210_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_211_seed_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitControlledUDecompose::test_correct_unitary_212_seed_2"
+ ],
+ "usual_code": 1,
+ "usual_tail": "101 failed, 3024 passed, 926 subtests passed in 42.07s",
+ "usual_why": [
+  "AssertionError: Operator([[ 0.064922  +0.18725523j, -0.36304137-0.41[483 chars], 2)) != Operator([[nan+nanj, nan+nanj, nan+nanj, nan+nanj],",
+  "AssertionError: Operator([[ 0.86839215+0.20506329j,  0.1493747 +0.18[483 chars], 2)) != Operator([[nan+nanj, nan+nanj, nan+nanj, nan+nanj],",
+  "AssertionError: Operator([[-0.35656974-0.03721457j, -0.45223323-0.23[483 chars], 2)) != Operator([[nan+nanj, nan+nanj, nan+nanj, nan+nanj],",
+  "AssertionError: Operator([[-0.44202867-0.36197061j,  0.08256933+0.09[483 chars], 2)) != Operator([[nan+nanj, nan+nanj, nan+nanj, nan+nanj],",
+  "AssertionError: Operator([[-0.47360777-0.0116269j , -0.31543755+0.49[483 chars], 2)) != Operator([[nan+nanj, nan+nanj, nan+nanj, nan+nanj],"
+ ],
+ "kept": false,
+ "t": 67.4
+}

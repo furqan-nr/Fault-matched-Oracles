@@ -1,0 +1,23 @@
+{
+ "id": "B024",
+ "file": "crates/synthesis/src/cnotdihedral/dihedral.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 20.2,
+ "usual_new": [
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_expand_method",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_composed_and_strided_inputs",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_full_2",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_two_qubits_2",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_two_qubits_exact_circuits",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_tensor_method",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_to_matrix"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 26 passed, 10 subtests passed in 8.83s",
+ "usual_why": [
+  "qiskit.exceptions.QiskitError: '2-qubit element is not CNOT-Dihedral.'"
+ ],
+ "kept": false,
+ "t": 30.1
+}

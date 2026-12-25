@@ -1,0 +1,32 @@
+{
+ "id": "B185",
+ "file": "crates/synthesis/src/qft/qft_decompose_lnn.rs",
+ "built": true,
+ "t_build": 8.9,
+ "usual_new": [
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_03",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_04",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_05",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_06",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_07",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_08",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_09",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_10",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_11",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_12",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_13",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_14",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_01",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_02",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_03",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_04",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_05",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_06",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_07",
+  "test/python/synthesis/test_qft_synthesis.py::TestQFTLNN::test_qft_lnn_approximated_08"
+ ],
+ "usual_code": 1,
+ "usual_tail": "28 failed, 85 passed, 32 subtests passed in 4.52s",
+ "kept": false,
+ "t": 14.5
+}

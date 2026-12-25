@@ -1,0 +1,21 @@
+{
+ "id": "B023",
+ "file": "crates/synthesis/src/cnotdihedral/dihedral.rs",
+ "built": true,
+ "t_build": 27.4,
+ "usual_new": [
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_conjugate",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_expand_method",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_init_circuit_decompose",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_random_decompose",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_full_2",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_two_qubits_2",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_synth_two_qubits_exact_circuits",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_tensor_method",
+  "test/python/quantum_info/operators/test_dihedral.py::TestCNOTDihedral::test_to_matrix"
+ ],
+ "usual_code": 1,
+ "usual_tail": "9 failed, 24 passed, 10 subtests passed in 4.10s",
+ "kept": false,
+ "t": 32.6
+}

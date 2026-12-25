@@ -1,0 +1,14 @@
+{
+ "id": "B132",
+ "file": "crates/synthesis/src/evolution/pauli_network.rs",
+ "built": true,
+ "t_build": 28.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "114 passed, 41 subtests passed in 4.82s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "114 passed, 41 subtests passed in 4.45s",
+ "t": 39.1
+}

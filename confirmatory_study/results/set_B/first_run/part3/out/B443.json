@@ -1,0 +1,13 @@
+{
+ "id": "B443",
+ "file": "crates/transpiler/src/passes/substitute_pi4_rotations.rs",
+ "built": true,
+ "t_build": 10.4,
+ "usual_new": [
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_nested_control_flow"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 4282 passed in 13.86s",
+ "kept": false,
+ "t": 25.7
+}

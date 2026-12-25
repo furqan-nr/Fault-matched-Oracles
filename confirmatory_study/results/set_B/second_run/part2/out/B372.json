@@ -1,0 +1,36 @@
+{
+ "id": "B372",
+ "file": "crates/transpiler/src/passes/litinski_transformation.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 33.4,
+ "usual_new": [
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_blocked_by_anticommuting_ppm",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_blocked_by_anticommuting_ppr",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_parametric_ppr_gates",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_ppr_gates",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_pprs_to_clifford_1_True",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_pprs_to_clifford_2_False",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_with_ppr_ppm",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_clifford_ppr_pi2_angle",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_11",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_12",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_13",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_14",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_15",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_16",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_17",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_18",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_19",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_litinski_with_ppr_ppm_input_20",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_on_circuits_with_ppr_ppm"
+ ],
+ "usual_code": 1,
+ "usual_tail": "30 failed, 141 passed in 12.29s",
+ "usual_why": [
+  "pyo3_runtime.PanicException: internal error: entered unreachable code: We cannot have unsupported names at this step of Litinski Transformation: pauli_product_r"
+ ],
+ "kept": false,
+ "t": 46.9
+}

@@ -1,0 +1,13 @@
+{
+ "id": "B455",
+ "file": "qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py",
+ "only_tests": true,
+ "built": true,
+ "t_build": 1.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "21 passed in 8.07s",
+ "usual_why": [],
+ "kept": true,
+ "t": 10.4
+}

@@ -1,0 +1,32 @@
+{
+ "id": "B111",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "built": true,
+ "t_build": 12.3,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "kak_gate=\"Instruction(name='rxx',",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_float_input_angles_and_phase",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_07_test_one_qubit_clifford_U1X_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_08_test_one_qubit_clifford_U1X_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_09_test_one_qubit_clifford_PSX_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_10_test_one_qubit_clifford_PSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_11_test_one_qubit_clifford_ZSX_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_12_test_one_qubit_clifford_ZSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_13_test_one_qubit_clifford_ZSXX_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_14_test_one_qubit_clifford_ZSXX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_07_test_one_qubit_hard_thetas_U1X_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_08_test_one_qubit_hard_thetas_U1X_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_09_test_one_qubit_hard_thetas_PSX_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_10_test_one_qubit_hard_thetas_PSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_11_test_one_qubit_hard_thetas_ZSX_basis_simplify_False",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_12_test_one_qubit_hard_thetas_ZSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_hard_thetas_all_basis_13_test_one_qubit_hard_thetas_ZSXX_basis_simplify_False"
+ ],
+ "usual_code": 1,
+ "usual_tail": "788 failed, 2754 passed, 608 subtests passed in 61.34s (0:01:01)",
+ "kept": false,
+ "t": 75.2
+}

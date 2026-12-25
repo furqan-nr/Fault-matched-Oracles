@@ -1,0 +1,26 @@
+{
+ "id": "B008",
+ "file": "crates/synthesis/src/clifford/utils.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 36.4,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_6",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_1",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 16 passed, 23 subtests passed in 5.64s",
+ "usual_why": [
+  "AssertionError: Cliff[135 chars]lse,  True],",
+  "pyo3_runtime.PanicException: assertion failed: index < dim",
+  "AssertionError: Cliff[179 chars]rue,  True],",
+  "AssertionError: Cliff[49 chars]lse, False],"
+ ],
+ "kept": false,
+ "t": 43.5
+}

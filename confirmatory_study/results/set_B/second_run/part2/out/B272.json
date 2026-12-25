@@ -1,0 +1,61 @@
+{
+ "id": "B272",
+ "file": "crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 9.8,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "3127 passed, 926 subtests passed in 41.31s",
+ "usual_why": [],
+ "kept": true,
+ "strict_new": [
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_flip_swap",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_swap"
+ ],
+ "strict_code": 1,
+ "strict_tail": "2 failed, 3125 passed, 926 subtests passed in 38.14s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 2.0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 2.7
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 5.2
+ },
+ "t": 101.5
+}

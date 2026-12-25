@@ -1,0 +1,62 @@
+{
+ "id": "B479",
+ "file": "qiskit/transpiler/passes/synthesis/hls_plugins.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "224 passed, 80 subtests passed in 10.42s",
+ "usual_why": [],
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_high_level_synthesis.py::TestAnnotatedSynthesisPlugins::test_conjugate_reduction_applies_1",
+  "test/python/transpiler/test_high_level_synthesis.py::TestAnnotatedSynthesisPlugins::test_conjugate_reduction_applies_2",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_definition_with_annotations"
+ ],
+ "strict_code": 1,
+ "strict_tail": "4 failed, 222 passed, 78 subtests passed in 5.22s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 5.3
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 10.5
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 14.6
+ },
+ "t": 48.8
+}

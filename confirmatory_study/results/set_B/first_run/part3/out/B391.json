@@ -1,0 +1,60 @@
+{
+ "id": "B391",
+ "file": "crates/transpiler/src/passes/optimize_clifford_t.rs",
+ "built": true,
+ "t_build": 10.4,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "18 passed in 12.71s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_optimize_clifford_t.py::TestOptimizeCliffordT::test_combines_tdg_gates"
+ ],
+ "strict_code": 1,
+ "strict_tail": "1 failed, 17 passed in 12.56s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": 78,
+  "first_phase": 78,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 242,
+  "t": 2.9,
+  "judge": "phase",
+  "call": 0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 11.0
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 17.4
+ },
+ "t": 68.5
+}

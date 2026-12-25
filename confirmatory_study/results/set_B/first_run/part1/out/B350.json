@@ -1,0 +1,13 @@
+{
+ "id": "B350",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 10.5,
+ "usual_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_simple_if_else"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 70 passed in 2.62s",
+ "kept": false,
+ "t": 14.4
+}

@@ -1,0 +1,175 @@
+reference crates/synthesis/src/clifford/utils.rs {'t_tests': 6.748162508010864} 23 passed, 23 subtests passed in 2.22s
+reference crates/synthesis/src/discrete_basis/basic_approximations.rs {'t_tests': 33.012240171432495, 't_frozen': 1828.1, 't_fuzz': 4046.2, 't_retro': 1920.3} 32 passed, 52 subtests passed in 15.94s
+reference crates/synthesis/src/evolution/mcts.rs {'t_tests': 15.045311689376831} 114 passed, 41 subtests passed in 8.81s
+reference crates/synthesis/src/matrix/two_qubit.rs {'t_tests': 5.673221111297607, 't_frozen': 2.4, 't_fuzz': 8.4, 't_retro': 16.0} 55 passed, 12 subtests passed in 2.02s
+reference crates/synthesis/src/qft/qft_decompose_lnn.rs {'t_tests': 9.920598030090332} 85 passed, 60 subtests passed in 4.22s
+reference crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs {'t_tests': 81.73472809791565, 't_frozen': 17.6, 't_fuzz': 68.6, 't_retro': 28.5} 3242 passed, 926 subtests passed in 42.08s
+reference crates/transpiler/src/passes/convert_to_pauli_rotations.rs {'t_tests': 6.875428915023804, 't_frozen': 6.9, 't_fuzz': 5.0, 't_retro': 35.5} 16 passed in 2.64s
+reference crates/transpiler/src/passes/optimize_clifford_t.rs {'t_tests': 26.78651785850525, 't_frozen': 4.8, 't_fuzz': 11.0, 't_retro': 16.3} 18 passed in 12.59s
+reference crates/transpiler/src/passes/split_2q_unitaries.rs {'t_tests': 5.429212808609009, 't_frozen': 2.5, 't_fuzz': 8.5, 't_retro': 15.8} 16 passed in 1.95s
+reference crates/transpiler/src/passes/substitute_pi4_rotations.rs {'t_tests': 25.411279439926147, 't_frozen': 5.0, 't_fuzz': 11.3, 't_retro': 28.4} 4283 passed in 13.70s
+reference qiskit/transpiler/passes/optimization/optimize_1q_gates.py {'t_tests': 7.079291820526123, 't_frozen': 6.7, 't_fuzz': 10.9, 't_retro': 15.8} 32 passed in 2.50s
+reference qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py {'t_tests': 6.111726760864258, 't_frozen': 2.7, 't_fuzz': 8.9, 't_retro': 15.4} 21 passed in 2.34s
+B008 utils.rs built   34.3 37.7
+B009 utils.rs built   9.5 12.8
+B010 utils.rs built   25.4 28.7
+B011 utils.rs built   9.0 12.3
+B012 utils.rs built   8.7 11.9
+B013 utils.rs built   19.8 23.2
+B014 utils.rs built   18.5 22.0
+B015 utils.rs built   9.2 12.6
+B016 utils.rs built   9.5 13.0
+B017 utils.rs built   9.6 13.1
+B036 basic_approximations.rs built   15.1 32.2
+B037 basic_approximations.rs built   9.6 26.9
+B038 basic_approximations.rs built   23.0 40.2
+B039 basic_approximations.rs built kept strict 52 21.7 2245.5
+B040 basic_approximations.rs built   9.9 26.9
+B041 basic_approximations.rs built   9.5 26.4
+B042 basic_approximations.rs built kept strict None 9.3 4594.7
+B043 basic_approximations.rs built   12.0 29.4
+B044 basic_approximations.rs built   9.4 26.3
+B130 mcts.rs built kept  22.5 33.3
+B131 mcts.rs built kept  9.0 19.4
+B167 two_qubit.rs built kept strict 0 21.1 46.8
+B168 two_qubit.rs built kept strict 0 9.5 33.4
+B183 qft_decompose_lnn.rs built   17.6 23.1
+B184 qft_decompose_lnn.rs built   9.1 14.6
+B185 qft_decompose_lnn.rs built   8.9 14.5
+B186 qft_decompose_lnn.rs built   8.9 13.0
+B187 qft_decompose_lnn.rs built   8.8 14.4
+B188 qft_decompose_lnn.rs built   8.8 14.4
+B189 qft_decompose_lnn.rs built   20.1 25.6
+B197 basis_decomposer.rs built kept strict 0 19.6 213.1
+B198 basis_decomposer.rs built kept strict 0 9.0 201.3
+B199 basis_decomposer.rs built kept strict 0 9.1 203.6
+B200 basis_decomposer.rs built kept strict 0 9.4 203.1
+B201 basis_decomposer.rs built kept strict 0 10.3 205.2
+B202 basis_decomposer.rs built kept strict None 8.9 202.7
+B203 basis_decomposer.rs built kept strict 0 10.1 205.6
+B204 basis_decomposer.rs built kept strict None 8.9 204.4
+B205 basis_decomposer.rs built kept strict 0 10.0 203.0
+B206 basis_decomposer.rs built kept strict 0 8.9 205.3
+B207 basis_decomposer.rs built   10.4 52.9
+B208 basis_decomposer.rs built   8.8 51.5
+B209 basis_decomposer.rs built   9.2 50.9
+B210 basis_decomposer.rs built   8.9 51.5
+B211 basis_decomposer.rs built   10.0 52.3
+B212 basis_decomposer.rs built kept strict None 8.7 204.7
+B213 basis_decomposer.rs built   10.2 53.2
+B214 basis_decomposer.rs built kept strict None 9.2 209.5
+B215 basis_decomposer.rs built   10.5 53.8
+B216 basis_decomposer.rs built kept strict None 9.2 208.7
+B217 basis_decomposer.rs built   8.9 50.7
+B218 basis_decomposer.rs built kept strict None 8.8 203.7
+B219 basis_decomposer.rs built   9.2 51.4
+B220 basis_decomposer.rs built kept strict None 9.3 205.5
+B221 basis_decomposer.rs built kept strict None 9.2 205.1
+B222 basis_decomposer.rs built kept strict None 9.4 206.1
+B223 basis_decomposer.rs built   9.2 51.4
+B224 basis_decomposer.rs built   9.0 51.1
+B225 basis_decomposer.rs built   9.2 51.2
+B226 basis_decomposer.rs built   8.9 50.8
+B227 basis_decomposer.rs built kept strict None 8.9 203.3
+B228 basis_decomposer.rs built kept strict None 9.3 202.7
+B229 basis_decomposer.rs built   9.3 51.0
+B230 basis_decomposer.rs built kept strict 8 8.9 204.0
+B231 basis_decomposer.rs built   9.2 72.7
+B232 basis_decomposer.rs built   8.9 73.3
+B233 basis_decomposer.rs built   9.2 73.0
+B234 basis_decomposer.rs built   9.2 72.4
+B235 basis_decomposer.rs built   9.1 50.4
+B236 basis_decomposer.rs built kept strict None 9.2 201.9
+B237 basis_decomposer.rs built   9.0 72.4
+B238 basis_decomposer.rs built   9.2 65.2
+B239 basis_decomposer.rs built   8.8 72.3
+B240 basis_decomposer.rs built   8.9 64.9
+B241 basis_decomposer.rs built   8.9 73.3
+B242 basis_decomposer.rs built   8.8 65.8
+B243 basis_decomposer.rs built   9.0 73.0
+B244 basis_decomposer.rs built   9.2 66.6
+B245 basis_decomposer.rs built   18.6 59.9
+B246 basis_decomposer.rs built   22.8 64.7
+B247 basis_decomposer.rs built   21.0 62.8
+B248 basis_decomposer.rs built kept strict 1 20.6 142.1
+B249 basis_decomposer.rs built kept strict 1 9.3 131.0
+B365 convert_to_pauli_rotations.rs built   38.1 41.9
+B374 optimize_clifford_t.rs built kept strict 0 31.0 80.1
+B375 optimize_clifford_t.rs built kept strict 1 20.2 69.4
+B376 optimize_clifford_t.rs built kept strict 1 10.4 59.6
+B377 optimize_clifford_t.rs built kept strict 1 10.3 57.1
+B378 optimize_clifford_t.rs built kept strict 2 10.3 59.5
+B379 optimize_clifford_t.rs built kept strict 2 10.4 59.2
+B380 optimize_clifford_t.rs built kept strict 2 10.4 57.7
+B381 optimize_clifford_t.rs built kept strict 2 10.5 59.5
+B382 optimize_clifford_t.rs built kept strict 1 10.6 63.4
+B383 optimize_clifford_t.rs built kept strict 1 10.4 60.7
+B384 optimize_clifford_t.rs built kept strict 1 10.5 63.3
+B385 optimize_clifford_t.rs built kept strict 1 10.4 61.6
+B386 optimize_clifford_t.rs built kept strict 19 10.3 68.5
+B387 optimize_clifford_t.rs built kept strict 19 10.4 68.3
+B388 optimize_clifford_t.rs built kept strict 19 10.3 68.4
+B389 optimize_clifford_t.rs built kept strict 19 10.5 66.1
+B390 optimize_clifford_t.rs built kept strict 78 10.3 68.1
+B391 optimize_clifford_t.rs built kept strict 78 10.4 68.5
+B392 optimize_clifford_t.rs built kept strict 78 10.3 69.4
+B393 optimize_clifford_t.rs built kept strict 78 10.3 69.3
+B394 optimize_clifford_t.rs built kept strict 97 10.3 70.3
+B395 optimize_clifford_t.rs built kept strict 97 10.4 70.6
+B396 optimize_clifford_t.rs built kept strict 97 10.3 68.8
+B397 optimize_clifford_t.rs built kept strict 97 10.4 70.3
+B398 optimize_clifford_t.rs built kept strict 109 10.2 70.6
+B399 optimize_clifford_t.rs built kept strict 109 10.3 70.8
+B400 optimize_clifford_t.rs built kept strict 109 10.3 70.2
+B401 optimize_clifford_t.rs built kept strict 109 10.3 70.5
+B402 optimize_clifford_t.rs built kept strict 432 10.4 71.1
+B403 optimize_clifford_t.rs built kept strict 432 10.4 71.1
+B404 optimize_clifford_t.rs built kept strict 432 10.3 70.5
+B405 optimize_clifford_t.rs built kept strict 432 10.4 70.4
+B406 optimize_clifford_t.rs built kept strict 185 10.4 71.0
+B407 optimize_clifford_t.rs built kept strict 185 10.4 71.0
+B408 optimize_clifford_t.rs built kept strict 185 10.4 71.2
+B409 optimize_clifford_t.rs built kept strict 185 10.5 68.6
+B410 optimize_clifford_t.rs built kept strict 235 10.3 70.2
+B411 optimize_clifford_t.rs built kept strict 235 10.3 68.3
+B412 optimize_clifford_t.rs built kept strict 235 10.4 69.8
+B413 optimize_clifford_t.rs built kept strict 235 10.4 68.4
+B414 optimize_clifford_t.rs built kept strict None 10.3 67.1
+B415 optimize_clifford_t.rs built kept strict None 10.2 68.4
+B416 optimize_clifford_t.rs built kept strict None 10.3 68.7
+B417 optimize_clifford_t.rs built kept strict None 10.3 68.4
+B418 optimize_clifford_t.rs built kept strict None 10.4 72.1
+B419 optimize_clifford_t.rs built kept strict None 10.4 71.4
+B420 optimize_clifford_t.rs built kept strict None 10.3 70.7
+B421 optimize_clifford_t.rs built kept strict None 10.5 71.0
+B422 optimize_clifford_t.rs built kept strict 283 10.3 65.9
+B423 optimize_clifford_t.rs built kept strict 283 10.3 65.3
+B424 optimize_clifford_t.rs built kept strict 283 10.2 65.0
+B425 optimize_clifford_t.rs built kept strict 283 10.2 67.5
+B426 optimize_clifford_t.rs built kept strict 2 10.3 58.4
+B427 optimize_clifford_t.rs built kept strict 2 10.3 57.6
+B428 optimize_clifford_t.rs built kept strict 2 10.2 58.8
+B429 optimize_clifford_t.rs built kept strict 2 10.3 58.9
+B430 optimize_clifford_t.rs built kept strict 1 10.1 62.6
+B431 optimize_clifford_t.rs built kept strict 1 10.6 61.9
+B432 optimize_clifford_t.rs built kept strict 1 10.4 62.5
+B433 optimize_clifford_t.rs built kept strict 1 10.3 62.0
+B434 optimize_clifford_t.rs built kept strict 1 10.1 59.2
+B435 optimize_clifford_t.rs built kept strict 1 10.5 60.3
+B436 split_2q_unitaries.rs built kept strict None 20.4 53.9
+B437 split_2q_unitaries.rs built kept strict None 10.5 42.8
+B438 substitute_pi4_rotations.rs built   34.0 63.4
+B439 substitute_pi4_rotations.rs built kept strict 0 32.7 87.0
+B440 substitute_pi4_rotations.rs built kept strict 0 10.3 65.1
+B441 substitute_pi4_rotations.rs built   30.7 66.1
+B442 substitute_pi4_rotations.rs built   30.3 45.6
+B443 substitute_pi4_rotations.rs built   10.4 25.7
+B446 optimize_1q_gates.py built kept strict 8 2.8 29.5
+B447 optimize_1q_gates.py built kept strict 8 1.0 27.3
+B448 optimize_1q_gates.py built   1.0 4.2
+B449 optimize_1q_gates.py built   1.0 4.1
+B454 commuting_2q_gate_router.py built kept strict 0 0.9 26.0
+B455 commuting_2q_gate_router.py built kept strict 0 0.9 24.9
+B456 commuting_2q_gate_router.py built kept strict None 1.0 33.7
+B457 commuting_2q_gate_router.py built kept strict None 1.0 34.8
+done 162 of 162

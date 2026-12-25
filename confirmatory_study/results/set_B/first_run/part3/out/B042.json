@@ -1,0 +1,68 @@
+{
+ "id": "B042",
+ "file": "crates/synthesis/src/discrete_basis/basic_approximations.rs",
+ "built": true,
+ "t_build": 9.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 15.66s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "32 passed, 52 subtests passed in 15.74s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 1,
+  "first_error": [
+   159,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 500,
+  "t": 1853.4
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 3,
+  "first_error": [
+   162,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 500,
+  "t": 2635.5
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 3,
+  "first_error": [
+   17,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 100,
+  "t": 63.7
+ },
+ "t": 4594.7
+}

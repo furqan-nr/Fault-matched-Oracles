@@ -1,0 +1,25 @@
+{
+ "id": "B165",
+ "file": "crates/synthesis/src/matrix/sim.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 28.1,
+ "usual_new": [
+  "test/python/quantum_info/operators/test_operator.py::TestUnitarySim::test_equivalence",
+  "test/python/quantum_info/operators/test_operator.py::TestUnitarySim::test_equivalence_with_barriers"
+ ],
+ "usual_code": 1,
+ "usual_tail": "9 failed, 88 passed, 104 subtests passed in 8.49s",
+ "usual_why": [
+  "AssertionError: Operator([[-0.81016031-0.4977252j ,  0.59139448-0.0675632[1952 chars], 2)) != Operator([[-0.81504731-0.49350214j,  0.57962158-0.0325894[1952 cha",
+  "AssertionError:",
+  "AssertionError: Operator([[-0.81016031-0.4977252j ,  0.74391891+0.2309501[1952 chars], 2)) != Operator([[-0.81891023-0.49043626j,  0.72204928+0.2922296[1952 cha",
+  "AssertionError: Operator([[-0.81016031-0.4977252j ,  0.74391891+0.2309501[1952 chars], 2)) != Operator([[-0.81203803-0.49605451j,  0.73953508+0.2446245[1952 cha",
+  "AssertionError: Operator([[-3.74694725e-01-0.25085891j,  6.71471342e-[2212 chars], 2)) != Operator([[-0.46108031-0.21563706j,  0.34881898+0.489[1956 chars], 2))",
+  "AssertionError: Operator([[-3.74694725e-01-0.25085891j,  3.49237672e-[2212 chars], 2)) != Operator([[-4.72153711e-01-0.21566647j, -2.79767173e-[2212 chars], 2))",
+  "AssertionError: Operator([[-0.37469473-0.25085891j,  0.67147134+0.06518[1954 chars], 2)) != Operator([[-0.44189169-0.21773337j,  0.43712868+0.42337[1954 chars],",
+  "AssertionError: Operator([[-0.37469473-0.25085891j,  0.34923767-1.06525[1954 chars], 2)) != Operator([[-0.45384526-0.21610479j,  0.06081988-0.66432[1954 chars],"
+ ],
+ "kept": false,
+ "t": 37.8
+}

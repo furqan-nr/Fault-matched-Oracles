@@ -1,0 +1,60 @@
+{
+ "id": "B468",
+ "file": "qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.0,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "15 passed in 7.34s",
+ "usual_why": [],
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_dynamical_decoupling.py::TestPadDynamicalDecoupling::test_parameterized_global_phase"
+ ],
+ "strict_code": 1,
+ "strict_tail": "1 failed, 15 passed in 2.10s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 11.5
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 22.0
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 1.4
+ },
+ "t": 47.0
+}

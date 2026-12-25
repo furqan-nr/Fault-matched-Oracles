@@ -1,0 +1,2 @@
+{"i": 0, "error": "AttributeError: 'numpy.ndarray' object has no attribute '_data'", "t": 0.0052}
+{"i": 1, "error": "AttributeError: 'numpy.ndarray' object has no attribute '_data'", "t": 0.0044}

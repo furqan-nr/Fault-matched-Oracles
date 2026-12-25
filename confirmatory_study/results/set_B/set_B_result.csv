@@ -1,0 +1,483 @@
+id,file,kept_first_run,kept,examined,in_set,in_draw,remedy_20,up_to_phase_20,qutefuzz_20,remedy_100,up_to_phase_100,qutefuzz_100,remedy_500,up_to_phase_500,qutefuzz_500,upstream_tests,retroq_frozen_100,retroq_whole_100
+B001,crates/synthesis/src/clifford/bm_synthesis.rs,False,False,,False,False,,,,,,,,,,,,
+B002,crates/synthesis/src/clifford/bm_synthesis.rs,False,False,,False,False,,,,,,,,,,,,
+B003,crates/synthesis/src/clifford/bm_synthesis.rs,False,False,,False,False,,,,,,,,,,,,
+B004,crates/synthesis/src/clifford/bm_synthesis.rs,False,False,,False,False,,,,,,,,,,,,
+B005,crates/synthesis/src/clifford/bm_synthesis.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B006,crates/synthesis/src/clifford/random_clifford.rs,False,False,,False,False,,,,,,,,,,,,
+B007,crates/synthesis/src/clifford/random_clifford.rs,False,False,,False,False,,,,,,,,,,,,
+B008,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B009,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B010,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B011,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B012,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B013,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B014,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B015,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B016,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B017,crates/synthesis/src/clifford/utils.rs,False,False,,False,False,,,,,,,,,,,,
+B018,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B019,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B020,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B021,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B022,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B023,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B024,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B025,crates/synthesis/src/cnotdihedral/dihedral.rs,False,False,,False,False,,,,,,,,,,,,
+B026,crates/synthesis/src/diagonal.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B027,crates/synthesis/src/diagonal.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B028,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B029,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B030,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B031,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B032,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B033,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B034,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B035,crates/synthesis/src/diagonal.rs,False,False,,False,False,,,,,,,,,,,,
+B036,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,True,0,0,1,1,0,1,1,0,1,1,0,0
+B037,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,True,0,0,1,1,0,1,1,0,1,1,0,0
+B038,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B039,crates/synthesis/src/discrete_basis/basic_approximations.rs,True,True,,True,True,0,0,1,1,0,1,1,0,1,0,0,0
+B040,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,False,,False,False,,,,,,,,,,,,
+B041,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,False,0,0,0,0,0,1,1,0,1,1,0,0
+B042,crates/synthesis/src/discrete_basis/basic_approximations.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B043,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,True,0,0,1,1,0,1,1,0,1,1,0,0
+B044,crates/synthesis/src/discrete_basis/basic_approximations.rs,False,True,,True,True,0,0,1,1,0,1,1,0,1,1,0,0
+B045,crates/synthesis/src/discrete_basis/math.rs,True,True,not a phase fault,False,False,0,0,0,0,0,0,1,1,0,0,0,0
+B046,crates/synthesis/src/discrete_basis/math.rs,False,True,,True,True,0,0,1,0,0,1,1,0,1,1,0,0
+B047,crates/synthesis/src/discrete_basis/math.rs,True,True,not a phase fault,False,False,0,0,0,0,0,0,1,1,0,0,0,0
+B048,crates/synthesis/src/discrete_basis/math.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B049,crates/synthesis/src/discrete_basis/math.rs,True,True,,True,False,0,0,1,0,0,1,1,0,1,1,0,0
+B050,crates/synthesis/src/discrete_basis/math.rs,True,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B051,crates/synthesis/src/discrete_basis/math.rs,True,True,undecided,True,True,0,0,0,0,0,0,1,1,0,0,0,0
+B052,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B053,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B054,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B055,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B056,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B057,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B058,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B059,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B060,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B061,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B062,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B063,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B064,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B065,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B066,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B067,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B068,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B069,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B070,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B071,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B072,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B073,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B074,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B075,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B076,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B077,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B078,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B079,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B080,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B081,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B082,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B083,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B084,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B085,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B086,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B087,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B088,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B089,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B090,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B091,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B092,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B093,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B094,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B095,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B096,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B097,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B098,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B099,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B100,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B101,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B102,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B103,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B104,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B105,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B106,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B107,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B108,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B109,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B110,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B111,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B112,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B113,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B114,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B115,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B116,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B117,crates/synthesis/src/euler_one_qubit_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B118,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B119,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B120,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B121,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B122,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B123,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B124,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B125,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B126,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B127,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B128,crates/synthesis/src/euler_one_qubit_decomposer.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B129,crates/synthesis/src/euler_one_qubit_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B130,crates/synthesis/src/evolution/mcts.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B131,crates/synthesis/src/evolution/mcts.rs,True,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B132,crates/synthesis/src/evolution/pauli_network.rs,True,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B133,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B134,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B135,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B136,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B137,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B138,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B139,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B140,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B141,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B142,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B143,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B144,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B145,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B146,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B147,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B148,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B149,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B150,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B151,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B152,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B153,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B154,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B155,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B156,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B157,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B158,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B159,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B160,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B161,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B162,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B163,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B164,crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B165,crates/synthesis/src/matrix/sim.rs,False,False,,False,False,,,,,,,,,,,,
+B166,crates/synthesis/src/matrix/sim.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,0,0,0
+B167,crates/synthesis/src/matrix/two_qubit.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B168,crates/synthesis/src/matrix/two_qubit.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B169,crates/synthesis/src/multi_controlled/mcx.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B170,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B171,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B172,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B173,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B174,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B175,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B176,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B177,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B178,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B179,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B180,crates/synthesis/src/multi_controlled/mcx.rs,False,False,,False,False,,,,,,,,,,,,
+B181,crates/synthesis/src/pauli_evolution.rs,False,False,,False,False,,,,,,,,,,,,
+B182,crates/synthesis/src/pauli_evolution.rs,False,False,,False,False,,,,,,,,,,,,
+B183,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B184,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B185,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B186,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B187,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B188,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B189,crates/synthesis/src/qft/qft_decompose_lnn.rs,False,False,,False,False,,,,,,,,,,,,
+B190,crates/synthesis/src/ross_selinger.rs,False,False,,False,False,,,,,,,,,,,,
+B191,crates/synthesis/src/ross_selinger.rs,True,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B192,crates/synthesis/src/ross_selinger.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B193,crates/synthesis/src/ross_selinger.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B194,crates/synthesis/src/ross_selinger.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B195,crates/synthesis/src/ross_selinger.rs,True,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B196,crates/synthesis/src/ross_selinger.rs,True,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B197,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B198,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B199,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B200,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B201,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B202,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B203,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B204,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B205,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B206,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B207,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B208,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B209,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B210,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B211,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B212,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B213,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B214,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B215,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B216,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B217,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B218,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B219,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B220,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B221,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B222,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B223,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B224,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B225,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B226,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B227,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B228,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B229,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B230,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B231,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B232,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B233,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B234,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B235,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B236,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B237,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B238,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B239,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B240,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B241,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B242,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B243,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B244,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B245,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B246,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B247,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B248,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B249,crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B250,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B251,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B252,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,1,0,0
+B253,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B254,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B255,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B256,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,False,False,,False,False,,,,,,,,,,,,
+B257,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B258,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B259,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B260,crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B261,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B262,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B263,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,False,,False,False,,,,,,,,,,,,
+B264,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,0,0,0,0,0,0,1,0,0,1,0,0
+B265,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,0,0,0,0,0,0,1,0,0,1,0,0
+B266,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,False,,False,False,,,,,,,,,,,,
+B267,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B268,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B269,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B270,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B271,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B272,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B273,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B274,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B275,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B276,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B277,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B278,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B279,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B280,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B281,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B282,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B283,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B284,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B285,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,False,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B286,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B287,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B288,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B289,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B290,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B291,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B292,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B293,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B294,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B295,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B296,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B297,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B298,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B299,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B300,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B301,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B302,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B303,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B304,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B305,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B306,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,0,0,0,0,0,0,1,0,0,1,0,0
+B307,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B308,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B309,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B310,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B311,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,0,0,0,0,0,0,1,0,0,1,0,0
+B312,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B313,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B314,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B315,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B316,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B317,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B318,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B319,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B320,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B321,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B322,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B323,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B324,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B325,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B326,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B327,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B328,crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B329,crates/synthesis/src/uc_gate.rs,not reached,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B330,crates/synthesis/src/uc_gate.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B331,crates/synthesis/src/uc_gate.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B332,crates/synthesis/src/uc_gate.rs,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B333,crates/transpiler/src/commutation_checker.rs,False,False,,False,False,,,,,,,,,,,,
+B334,crates/transpiler/src/commutation_checker.rs,False,False,,False,False,,,,,,,,,,,,
+B335,crates/transpiler/src/commutation_checker.rs,False,False,,False,False,,,,,,,,,,,,
+B336,crates/transpiler/src/commutation_checker.rs,False,False,,False,False,,,,,,,,,,,,
+B337,crates/transpiler/src/commutation_checker.rs,False,False,,False,False,,,,,,,,,,,,
+B338,crates/transpiler/src/passes/commutation_cancellation.rs,False,False,,False,False,,,,,,,,,,,,
+B339,crates/transpiler/src/passes/commutation_cancellation.rs,False,False,,False,False,,,,,,,,,,,,
+B340,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,1,1,0,1,1,0,1,1,0,1,1,0
+B341,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B342,crates/transpiler/src/passes/commutation_cancellation.rs,False,False,,False,False,,,,,,,,,,,,
+B343,crates/transpiler/src/passes/commutation_cancellation.rs,False,False,,False,False,,,,,,,,,,,,
+B344,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,1,1,0,1,1,0,1,1,0,1,1,0
+B345,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B346,crates/transpiler/src/passes/commutation_cancellation.rs,False,False,,False,False,,,,,,,,,,,,
+B347,crates/transpiler/src/passes/commutation_cancellation.rs,False,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B348,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B349,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,equivalent,False,False,0,0,0,0,0,0,0,0,0,0,0,0
+B350,crates/transpiler/src/passes/commutation_cancellation.rs,False,True,,True,True,0,0,1,0,0,1,1,0,1,1,0,0
+B351,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,False,0,0,0,0,0,1,1,0,1,1,0,0
+B352,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,False,0,0,0,0,0,1,1,0,1,1,0,0
+B353,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,False,0,0,0,0,0,1,1,0,1,1,0,0
+B354,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,0,0,0,0,0,1,0,0,1,1,0,0
+B355,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,False,0,0,0,1,0,0,1,0,0,1,0,0
+B356,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B357,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B358,crates/transpiler/src/passes/commutation_cancellation.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B359,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,True,missed,True,False,0,0,0,0,0,0,0,0,0,0,0,0
+B360,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B361,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,False,,False,False,,,,,,,,,,,,
+B362,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,False,,False,False,,,,,,,,,,,,
+B363,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,False,,False,False,,,,,,,,,,,,
+B364,crates/transpiler/src/passes/consolidate_blocks.rs,not reached,False,,False,False,,,,,,,,,,,,
+B365,crates/transpiler/src/passes/convert_to_pauli_rotations.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B366,crates/transpiler/src/passes/gate_direction.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B367,crates/transpiler/src/passes/gate_direction.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B368,crates/transpiler/src/passes/gate_direction.rs,False,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B369,crates/transpiler/src/passes/high_level_synthesis.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B370,crates/transpiler/src/passes/high_level_synthesis.rs,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B371,crates/transpiler/src/passes/litinski_transformation.rs,False,False,,False,False,,,,,,,,,,,,
+B372,crates/transpiler/src/passes/litinski_transformation.rs,False,False,,False,False,,,,,,,,,,,,
+B373,crates/transpiler/src/passes/litinski_transformation.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B374,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B375,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B376,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B377,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B378,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B379,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B380,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B381,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B382,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,1,1,0,1,1,0,0
+B383,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,0,1,0,1,1,0,1,1,0,0
+B384,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,1,1,0,1,1,0,0
+B385,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,1,1,0,1,1,0,0
+B386,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B387,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B388,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,0,1,0,0,1,0,0,1,0,0
+B389,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,0,1,0,0,1,0,0
+B390,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B391,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,1,0,0
+B392,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,1,0,0,1,0,0,1,0,0
+B393,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,1,0,0,1,0,0,1,0,0
+B394,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,0,0,0
+B395,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,1,0,0,1,0,0,0,0,0
+B396,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,1,0,0,1,0,0,0,0,0
+B397,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,1,0,0,1,0,0,0,0,0
+B398,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B399,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B400,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B401,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B402,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B403,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B404,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B405,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B406,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B407,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B408,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,0,0,0,0
+B409,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,0,0,0,0
+B410,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,1,0,0,0
+B411,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,1,0,0,0
+B412,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,0,1,0,1,0,0,0
+B413,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,1,0,1,0,0,0
+B414,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,1,0,0,1,1,0,0
+B415,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,1,0,0,1,1,0,0
+B416,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,1,0,0,1,1,0,0
+B417,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,1,0,0,1,1,0,0
+B418,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,0,0,1,0,0,0
+B419,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,0,0,1,0,0,0
+B420,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,0,0,1,0,0,0
+B421,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,0,0,0,1,0,0,0
+B422,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,1,1,0,1,0,0,0
+B423,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,0,0,0,0,0,1,1,0,1,0,0,0
+B424,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,1,1,0,1,0,0,0
+B425,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,0,0,0,0,0,1,1,0,1,0,0,0
+B426,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B427,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B428,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B429,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B430,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,0,1,0,1,1,0,1,0,0,0
+B431,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,False,1,0,0,1,0,1,1,0,1,0,0,0
+B432,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,0,1,0,1,1,0,1,0,0,0
+B433,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,0,1,0,1,1,0,1,0,0,0
+B434,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B435,crates/transpiler/src/passes/optimize_clifford_t.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B436,crates/transpiler/src/passes/split_2q_unitaries.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B437,crates/transpiler/src/passes/split_2q_unitaries.rs,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B438,crates/transpiler/src/passes/substitute_pi4_rotations.rs,False,False,,False,False,,,,,,,,,,,,
+B439,crates/transpiler/src/passes/substitute_pi4_rotations.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B440,crates/transpiler/src/passes/substitute_pi4_rotations.rs,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B441,crates/transpiler/src/passes/substitute_pi4_rotations.rs,False,False,,False,False,,,,,,,,,,,,
+B442,crates/transpiler/src/passes/substitute_pi4_rotations.rs,False,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B443,crates/transpiler/src/passes/substitute_pi4_rotations.rs,False,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B444,crates/transpiler/src/passes/unitary_synthesis/mod.rs,True,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B445,qiskit/transpiler/passes/basis/decompose.py,not reached,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B446,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B447,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,True,True,,True,False,1,0,1,1,0,1,1,0,1,1,0,0
+B448,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,False,False,,False,False,,,,,,,,,,,,
+B449,qiskit/transpiler/passes/optimization/optimize_1q_gates.py,False,False,,False,False,,,,,,,,,,,,
+B450,qiskit/transpiler/passes/optimization/optimize_annotated.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B451,qiskit/transpiler/passes/optimization/optimize_annotated.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B452,qiskit/transpiler/passes/optimization/optimize_annotated.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B453,qiskit/transpiler/passes/optimization/optimize_annotated.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B454,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B455,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,True,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B456,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B457,qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B458,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B459,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B460,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B461,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B462,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B463,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B464,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B465,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B466,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,True,,True,True,1,0,1,1,0,1,1,0,1,1,0,0
+B467,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,False,,False,False,,,,,,,,,,,,
+B468,qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py,not reached,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B469,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B470,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B471,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,True,missed,True,True,0,0,0,0,0,0,0,0,0,0,0,0
+B472,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B473,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B474,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B475,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B476,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,False,,False,False,,,,,,,,,,,,
+B477,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B478,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B479,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B480,qiskit/transpiler/passes/synthesis/hls_plugins.py,not reached,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0
+B481,qiskit/transpiler/passes/utils/unroll_forloops.py,True,True,,True,False,0,0,0,0,0,0,0,0,0,1,0,0
+B482,qiskit/transpiler/passes/utils/unroll_forloops.py,True,True,,True,True,0,0,0,0,0,0,0,0,0,1,0,0

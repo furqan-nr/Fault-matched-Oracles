@@ -1,0 +1,146 @@
+reference crates/synthesis/src/clifford/bm_synthesis.rs {'t_tests': 12.418512105941772} 23 passed, 23 subtests passed in 7.66s
+reference crates/synthesis/src/cnotdihedral/dihedral.rs {'t_tests': 20.832025289535522} 32 passed, 11 subtests passed in 13.46s
+reference crates/synthesis/src/discrete_basis/basic_approximations.rs {'t_tests': 38.455679178237915, 't_frozen': 1865.5, 't_fuzz': 4063.9, 't_retro': 1848.3} 32 passed, 52 subtests passed in 21.02s
+reference crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs {'t_tests': 8.534011125564575} 8 passed in 4.72s
+reference crates/synthesis/src/multi_controlled/mcx.rs {'t_tests': 112.50815773010254, 't_frozen': 5.1, 't_fuzz': 10.3, 't_retro': 14.0} 1223 passed in 56.80s
+reference crates/synthesis/src/pauli_evolution.rs {'t_tests': 18.132221221923828} 114 passed, 41 subtests passed in 12.02s
+reference crates/synthesis/src/ross_selinger.rs {'t_tests': 32.85763764381409, 't_frozen': 243.8, 't_fuzz': 521.4, 't_retro': 725.0} 44 passed, 155 subtests passed in 15.88s
+reference crates/transpiler/src/passes/commutation_cancellation.rs {'t_tests': 11.455788373947144, 't_frozen': 3.0, 't_fuzz': 9.2, 't_retro': 16.2} 71 passed in 7.47s
+reference crates/transpiler/src/passes/optimize_clifford_t.rs {'t_tests': 31.817657947540283} 18 passed in 17.60s
+reference qiskit/transpiler/passes/optimization/optimize_1q_gates.py {'t_tests': 10.582752466201782, 't_frozen': 6.0, 't_fuzz': 10.9, 't_retro': 16.7} 32 passed in 6.96s
+reference qiskit/transpiler/passes/optimization/optimize_annotated.py {'t_tests': 11.197807788848877, 't_frozen': 4.4, 't_fuzz': 11.1, 't_retro': 18.1} 14 passed, 4 subtests passed in 7.30s
+B001 bm_synthesis.rs built   30.1 36.4
+B002 bm_synthesis.rs built   25.7 32.1
+B003 bm_synthesis.rs built   9.3 15.5
+B004 bm_synthesis.rs built   25.8 32.0
+B018 dihedral.rs built   26.7 35.8
+B019 dihedral.rs built   26.2 35.2
+B020 dihedral.rs built   24.2 33.4
+B021 dihedral.rs built   25.9 34.8
+B022 dihedral.rs built   9.0 18.0
+B023 dihedral.rs built   27.4 36.5
+B024 dihedral.rs built   20.2 30.1
+B025 dihedral.rs built   26.3 35.1
+B036 basic_approximations.rs built kept strict 49 26.1 1057.1
+B037 basic_approximations.rs built kept strict 98 9.5 1319.1
+B038 basic_approximations.rs built kept strict 52 25.4 4346.2
+B040 basic_approximations.rs built   25.3 48.0
+B133 cx_cz_depth_lnn.rs built   20.0 25.9
+B134 cx_cz_depth_lnn.rs built   9.2 15.1
+B135 cx_cz_depth_lnn.rs built   9.3 15.2
+B136 cx_cz_depth_lnn.rs built   9.6 15.3
+B137 cx_cz_depth_lnn.rs built   9.4 15.2
+B138 cx_cz_depth_lnn.rs built   9.4 15.1
+B139 cx_cz_depth_lnn.rs built   12.0 17.8
+B140 cx_cz_depth_lnn.rs built   25.5 31.2
+B141 cx_cz_depth_lnn.rs built   24.8 30.6
+B142 cx_cz_depth_lnn.rs built   9.2 15.1
+B143 cx_cz_depth_lnn.rs built   9.2 15.0
+B144 cx_cz_depth_lnn.rs built   9.4 15.3
+B146 cx_cz_depth_lnn.rs built   9.5 15.3
+B147 cx_cz_depth_lnn.rs built   9.4 15.2
+B149 cx_cz_depth_lnn.rs built   9.4 15.1
+B150 cx_cz_depth_lnn.rs built   9.3 15.1
+B152 cx_cz_depth_lnn.rs built   9.3 15.0
+B153 cx_cz_depth_lnn.rs built   12.2 17.9
+B154 cx_cz_depth_lnn.rs built   9.6 15.5
+B155 cx_cz_depth_lnn.rs built   18.8 24.6
+B156 cx_cz_depth_lnn.rs built   18.6 24.5
+B157 cx_cz_depth_lnn.rs built   18.9 24.6
+B158 cx_cz_depth_lnn.rs built   18.4 24.2
+B159 cx_cz_depth_lnn.rs built   18.9 24.7
+B160 cx_cz_depth_lnn.rs built   18.3 24.1
+B161 cx_cz_depth_lnn.rs built   19.1 25.0
+B162 cx_cz_depth_lnn.rs built   18.2 24.0
+B163 cx_cz_depth_lnn.rs built   18.8 24.8
+B164 cx_cz_depth_lnn.rs built   9.3 15.2
+B170 mcx.rs built   22.3 152.9
+B171 mcx.rs built   33.5 140.6
+B172 mcx.rs built   21.2 74.9
+B173 mcx.rs built   9.7 64.7
+B174 mcx.rs built   22.3 82.4
+B175 mcx.rs built   11.0 70.7
+B176 mcx.rs built   11.4 69.8
+B177 mcx.rs built   22.2 81.5
+B178 mcx.rs built   9.8 69.6
+B179 mcx.rs built   9.5 67.9
+B180 mcx.rs built   12.8 104.3
+B181 pauli_evolution.rs built   15.6 30.0
+B182 pauli_evolution.rs built   19.9 33.7
+B190 ross_selinger.rs built   26.3 41.3
+B338 commutation_cancellation.rs built   46.1 55.2
+B339 commutation_cancellation.rs built   32.7 41.5
+B342 commutation_cancellation.rs built   33.6 42.6
+B343 commutation_cancellation.rs built   32.7 41.5
+B346 commutation_cancellation.rs built   33.5 42.7
+B347 commutation_cancellation.rs built kept strict 3 34.3 66.1
+B350 commutation_cancellation.rs built kept strict 166 10.6 45.1
+B448 optimize_1q_gates.py built   3.1 11.6
+B449 optimize_1q_gates.py built   1.0 9.3
+B450 optimize_annotated.py built kept strict None 1.0 45.6
+B451 optimize_annotated.py built kept strict None 1.0 47.8
+B452 optimize_annotated.py built kept strict None 1.1 47.1
+B453 optimize_annotated.py built kept strict None 1.0 47.0
+B374 optimize_clifford_t.rs built kept  33.2 52.2
+B375 optimize_clifford_t.rs built kept  20.6 39.4
+B376 optimize_clifford_t.rs built kept  10.8 29.7
+B377 optimize_clifford_t.rs built kept  10.8 29.6
+B378 optimize_clifford_t.rs built kept  10.8 29.5
+B379 optimize_clifford_t.rs built kept  10.8 29.6
+B380 optimize_clifford_t.rs built kept  11.1 29.9
+B381 optimize_clifford_t.rs built kept  11.3 30.2
+B382 optimize_clifford_t.rs built kept  11.0 30.2
+B383 optimize_clifford_t.rs built kept  11.7 32.4
+B384 optimize_clifford_t.rs built kept  11.4 30.5
+B385 optimize_clifford_t.rs built kept  11.3 30.4
+B386 optimize_clifford_t.rs built kept  10.9 30.1
+B387 optimize_clifford_t.rs built kept  11.0 29.6
+B388 optimize_clifford_t.rs built kept  11.1 29.8
+B389 optimize_clifford_t.rs built kept  11.1 29.9
+B390 optimize_clifford_t.rs built kept  10.8 29.8
+B391 optimize_clifford_t.rs built kept  11.0 29.7
+B392 optimize_clifford_t.rs built kept  10.9 29.6
+B393 optimize_clifford_t.rs built kept  10.9 29.8
+B394 optimize_clifford_t.rs built kept  10.8 29.4
+B395 optimize_clifford_t.rs built kept  10.9 29.5
+B396 optimize_clifford_t.rs built kept  10.7 29.4
+B397 optimize_clifford_t.rs built kept  11.1 29.8
+B398 optimize_clifford_t.rs built kept  10.7 29.6
+B399 optimize_clifford_t.rs built kept  10.8 29.5
+B400 optimize_clifford_t.rs built kept  10.9 29.6
+B401 optimize_clifford_t.rs built kept  11.1 30.0
+B402 optimize_clifford_t.rs built kept  10.9 29.9
+B403 optimize_clifford_t.rs built kept  10.8 29.7
+B404 optimize_clifford_t.rs built kept  10.8 29.7
+B405 optimize_clifford_t.rs built kept  11.2 29.9
+B406 optimize_clifford_t.rs built kept  10.8 29.6
+B407 optimize_clifford_t.rs built kept  10.9 29.6
+B408 optimize_clifford_t.rs built kept  10.8 29.6
+B409 optimize_clifford_t.rs built kept  10.7 29.7
+B410 optimize_clifford_t.rs built kept  10.9 29.7
+B411 optimize_clifford_t.rs built kept  10.8 29.7
+B412 optimize_clifford_t.rs built kept  11.2 30.1
+B413 optimize_clifford_t.rs built kept  10.9 30.2
+B414 optimize_clifford_t.rs built kept  11.0 30.0
+B415 optimize_clifford_t.rs built kept  11.0 29.9
+B416 optimize_clifford_t.rs built kept  11.0 30.0
+B417 optimize_clifford_t.rs built kept  11.0 30.3
+B418 optimize_clifford_t.rs built kept  10.9 29.8
+B419 optimize_clifford_t.rs built kept  11.0 29.8
+B420 optimize_clifford_t.rs built kept  11.0 30.0
+B421 optimize_clifford_t.rs built kept  10.8 29.8
+B422 optimize_clifford_t.rs built kept  10.9 29.9
+B423 optimize_clifford_t.rs built kept  10.7 29.6
+B424 optimize_clifford_t.rs built kept  10.9 29.7
+B425 optimize_clifford_t.rs built kept  10.7 29.6
+B426 optimize_clifford_t.rs built kept  10.6 29.2
+B427 optimize_clifford_t.rs built kept  10.9 29.6
+B428 optimize_clifford_t.rs built kept  10.9 29.6
+B429 optimize_clifford_t.rs built kept  10.9 30.0
+B430 optimize_clifford_t.rs built kept  10.9 29.8
+B431 optimize_clifford_t.rs built kept  10.9 29.5
+B432 optimize_clifford_t.rs built kept  11.0 29.9
+B433 optimize_clifford_t.rs built kept  10.8 29.6
+B434 optimize_clifford_t.rs built kept  11.0 29.8
+B435 optimize_clifford_t.rs built kept  10.7 29.3
+done 134 of 134

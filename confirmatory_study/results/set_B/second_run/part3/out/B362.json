@@ -1,0 +1,18 @@
+{
+ "id": "B362",
+ "file": "crates/transpiler/src/passes/consolidate_blocks.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 26.2,
+ "usual_new": [
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed",
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed_up_to_phase"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 53 passed, 12 subtests passed in 7.76s",
+ "usual_why": [
+  "AssertionError: The two circuits are not equal."
+ ],
+ "kept": false,
+ "t": 35.1
+}

@@ -1,0 +1,93 @@
+reference crates/synthesis/src/clifford/bm_synthesis.rs {'t_tests': 11.266303539276123} 23 passed, 23 subtests passed in 7.07s
+reference crates/synthesis/src/diagonal.rs {'t_tests': 17.11228060722351} 12 passed, 10 subtests passed in 13.61s
+reference crates/synthesis/src/discrete_basis/math.rs {'t_tests': 35.58543276786804} 32 passed, 52 subtests passed in 19.48s
+reference crates/synthesis/src/euler_one_qubit_decomposer.rs {'t_tests': 79.08258390426636, 't_frozen': 44.5, 't_fuzz': 87.7, 't_retro': 159.3} 3222 passed, 928 subtests passed in 42.29s
+reference crates/synthesis/src/evolution/mcts.rs {'t_tests': 16.596288204193115} 114 passed, 41 subtests passed in 10.99s
+reference crates/synthesis/src/matrix/sim.rs {'t_tests': 15.0492525100708} 7 failed, 90 passed, 104 subtests passed in 7.54s
+reference crates/synthesis/src/two_qubit_decompose/controlled_u_decomposer.rs {'t_tests': 69.75132942199707} 3125 passed, 926 subtests passed in 36.73s
+reference crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs {'t_tests': 67.18848443031311} 3127 passed, 926 subtests passed in 34.18s
+reference crates/transpiler/src/passes/substitute_pi4_rotations.rs {'t_tests': 28.50748109817505} 4283 passed in 17.48s
+reference crates/transpiler/src/passes/unitary_synthesis/mod.rs {'t_tests': 26.601712226867676} 104 passed, 28 subtests passed in 14.96s
+reference qiskit/transpiler/passes/basis/decompose.py {'t_tests': 9.692054271697998, 't_frozen': 3.7, 't_fuzz': 8.3, 't_retro': 13.8} 22 passed in 6.37s
+B052 euler_one_qubit_decomposer.rs built kept strict 0 22.1 288.4
+B053 euler_one_qubit_decomposer.rs built   8.7 37.1
+B054 euler_one_qubit_decomposer.rs built kept strict 0 9.1 278.4
+B055 euler_one_qubit_decomposer.rs built kept strict 0 8.6 277.8
+B056 euler_one_qubit_decomposer.rs built kept strict 0 8.7 274.1
+B057 euler_one_qubit_decomposer.rs built kept strict 0 8.6 275.2
+B058 euler_one_qubit_decomposer.rs built kept strict 2 8.6 258.6
+B059 euler_one_qubit_decomposer.rs built kept strict 2 8.6 260.1
+B060 euler_one_qubit_decomposer.rs built kept strict 2 8.3 255.7
+B061 euler_one_qubit_decomposer.rs built kept strict 2 8.6 258.5
+B062 euler_one_qubit_decomposer.rs built kept strict 1 8.7 252.3
+B063 euler_one_qubit_decomposer.rs built kept strict 1 8.5 257.0
+B064 euler_one_qubit_decomposer.rs built kept strict 0 8.3 267.2
+B065 euler_one_qubit_decomposer.rs built kept strict 0 8.4 264.3
+B066 euler_one_qubit_decomposer.rs built kept strict 0 8.8 266.1
+B067 euler_one_qubit_decomposer.rs built kept strict 0 8.3 268.4
+B068 euler_one_qubit_decomposer.rs built kept strict 0 8.6 266.3
+B069 euler_one_qubit_decomposer.rs built kept strict 0 8.5 259.7
+B070 euler_one_qubit_decomposer.rs built kept strict 0 8.6 263.2
+B071 euler_one_qubit_decomposer.rs built kept strict 0 8.6 265.9
+B072 euler_one_qubit_decomposer.rs built kept strict 1 9.3 252.2
+B073 euler_one_qubit_decomposer.rs built kept strict 1 8.4 255.9
+B074 euler_one_qubit_decomposer.rs built kept strict 1 8.6 257.5
+B075 euler_one_qubit_decomposer.rs built kept strict 1 8.4 257.7
+B076 euler_one_qubit_decomposer.rs built kept strict 1 8.6 258.5
+B077 euler_one_qubit_decomposer.rs built kept strict 0 8.4 274.6
+B078 euler_one_qubit_decomposer.rs built kept strict 0 8.3 268.1
+B079 euler_one_qubit_decomposer.rs built kept strict 1 8.4 271.1
+B080 euler_one_qubit_decomposer.rs built kept strict 0 10.6 258.2
+B081 euler_one_qubit_decomposer.rs built kept strict 0 8.4 259.1
+B082 euler_one_qubit_decomposer.rs built kept strict 0 9.1 258.1
+B083 euler_one_qubit_decomposer.rs built kept strict 0 8.9 259.3
+B084 euler_one_qubit_decomposer.rs built kept strict 0 9.7 258.4
+B085 euler_one_qubit_decomposer.rs built kept strict 1 8.3 255.7
+B086 euler_one_qubit_decomposer.rs built kept strict 1 8.6 256.6
+B087 euler_one_qubit_decomposer.rs built kept strict 1 8.3 254.2
+B088 euler_one_qubit_decomposer.rs built kept strict 0 9.8 259.8
+B089 euler_one_qubit_decomposer.rs built kept strict 0 8.5 260.0
+B090 euler_one_qubit_decomposer.rs built kept strict 0 8.6 262.3
+B091 euler_one_qubit_decomposer.rs built kept strict 0 9.0 261.2
+B092 euler_one_qubit_decomposer.rs built   10.7 53.3
+B093 euler_one_qubit_decomposer.rs built   8.2 78.1
+B094 euler_one_qubit_decomposer.rs built   17.0 71.1
+B095 euler_one_qubit_decomposer.rs built   17.2 71.2
+B096 euler_one_qubit_decomposer.rs built   8.1 62.6
+B097 euler_one_qubit_decomposer.rs built   8.3 62.4
+B098 euler_one_qubit_decomposer.rs built   8.2 61.4
+B099 euler_one_qubit_decomposer.rs built   17.1 70.9
+B100 euler_one_qubit_decomposer.rs built   16.7 70.4
+B101 euler_one_qubit_decomposer.rs built   8.2 61.8
+B445 decompose.py built kept strict 1 2.5 29.2
+B005 bm_synthesis.rs built kept  16.9 22.2
+B026 diagonal.rs built kept  12.4 22.9
+B027 diagonal.rs built kept  16.9 27.3
+B045 math.rs built kept  23.1 44.0
+B047 math.rs built kept  20.2 40.2
+B048 math.rs built kept  20.3 40.4
+B049 math.rs built kept  22.3 42.6
+B050 math.rs built kept  22.1 42.4
+B051 math.rs built kept  8.5 28.7
+B130 mcts.rs built kept  23.3 35.0
+B131 mcts.rs built kept  8.5 20.3
+B166 sim.rs built kept  24.6 32.7
+B250 controlled_u_decomposer.rs built kept  24.0 58.5
+B251 controlled_u_decomposer.rs built kept  12.9 47.2
+B252 controlled_u_decomposer.rs built kept  8.3 42.5
+B253 controlled_u_decomposer.rs built kept  8.1 42.7
+B254 controlled_u_decomposer.rs built kept  8.2 42.5
+B255 controlled_u_decomposer.rs built kept  8.5 42.9
+B257 controlled_u_decomposer.rs built kept  8.3 42.8
+B258 controlled_u_decomposer.rs built kept  8.2 42.8
+B259 controlled_u_decomposer.rs built kept  8.4 42.9
+B260 controlled_u_decomposer.rs built kept  8.6 42.7
+B261 weyl_decomposition.rs built kept  10.0 44.4
+B262 weyl_decomposition.rs built kept  8.0 43.2
+B276 weyl_decomposition.rs built kept  10.5 45.1
+B277 weyl_decomposition.rs built kept  8.5 43.1
+B278 weyl_decomposition.rs built kept  8.2 42.8
+B439 substitute_pi4_rotations.rs built kept  26.4 44.8
+B440 substitute_pi4_rotations.rs built kept  9.6 28.1
+B444 mod.rs built kept  30.6 46.0
+done 81 of 81

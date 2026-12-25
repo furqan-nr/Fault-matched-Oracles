@@ -1,0 +1,39 @@
+{
+ "id": "B334",
+ "file": "crates/transpiler/src/commutation_checker.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 32.9,
+ "usual_new": [
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_2q_pauli_rot_with_non_cached",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_annotated_operations_no_commute",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_caching_negative_results",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_caching_store_and_lookup_with_non_overlapping_qubits",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_complex_gates",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_custom_gate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_custom_gate_caching",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_pauli_based_with_matrix_2_pauli",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_pauli_based_with_matrix_3_rotation",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_01_RXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_02_RYGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_03_RZGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_04_PhaseGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_05_RXXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_06_RYYGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_07_RZZGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_08_RZXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_09_CRXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_10_CRYGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_11_CRZGate"
+ ],
+ "usual_code": 1,
+ "usual_tail": "96 failed, 172 passed, 335 subtests passed in 17.67s",
+ "usual_why": [
+  "AssertionError: True is not false",
+  "AssertionError: True != False",
+  "AssertionError: The two circuits are not equal.",
+  "AssertionError: False != True"
+ ],
+ "kept": false,
+ "t": 51.7
+}

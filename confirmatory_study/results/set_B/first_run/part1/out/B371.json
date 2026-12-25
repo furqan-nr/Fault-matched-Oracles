@@ -1,0 +1,32 @@
+{
+ "id": "B371",
+ "file": "crates/transpiler/src/passes/litinski_transformation.rs",
+ "built": true,
+ "t_build": 38.1,
+ "usual_new": [
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_all_supported_clifford_gates",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_barrier_1_True",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_barrier_2_False",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_after_removed_rotations",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_to_clifford_is_always_ppr_1_True",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_to_clifford_is_always_ppr_2_False",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_combine_to_clifford_with_negative_sign",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_cx_t",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_cx_tdg",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_default",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_h_t",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_h_tdg",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_omit_clifford_gates_1__False__False_",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_omit_clifford_gates_2__False__True_",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_omit_clifford_gates_3__True__False_",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_omit_clifford_gates_4__True__True_",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_on_circuits_with_measures",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_on_circuits_with_rotations_measures",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_p",
+  "test/python/transpiler/test_litinski_transformation.py::TestLitinskiTransformation::test_parametric_all_identity_ppr"
+ ],
+ "usual_code": 1,
+ "usual_tail": "125 failed, 46 passed in 5.67s",
+ "kept": false,
+ "t": 45.0
+}

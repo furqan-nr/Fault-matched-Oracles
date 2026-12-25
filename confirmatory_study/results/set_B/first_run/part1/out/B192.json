@@ -1,0 +1,58 @@
+{
+ "id": "B192",
+ "file": "crates/synthesis/src/ross_selinger.rs",
+ "built": true,
+ "t_build": 10.8,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "44 passed, 155 subtests passed in 11.75s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_gridsynth_unitary_correct"
+ ],
+ "strict_code": 1,
+ "strict_tail": "18 failed, 44 passed, 137 subtests passed in 11.53s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 247.0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 553.6
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 712.4
+ },
+ "t": 1548.9
+}

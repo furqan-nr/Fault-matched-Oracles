@@ -1,0 +1,36 @@
+{
+ "id": "B029",
+ "file": "crates/synthesis/src/diagonal.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 19.7,
+ "usual_new": [
+  ",",
+  "0,",
+  "0.4745659979411635,",
+  "0.8]')",
+  "0]')",
+  "1,",
+  "1.6803656995774774,",
+  "3.496991675487915,",
+  "4.251856911280663,",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_1__0__0_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_2__0__0_8_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_3__0__0__1__1_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_4__0__1__0_5__1_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_5",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_6",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_7"
+ ],
+ "usual_code": 1,
+ "usual_tail": "17 failed, 5 passed in 11.68s",
+ "usual_why": [
+  "pyo3_runtime.PanicException: index out of bounds: the len is 2 but the index is 18446744073709551615",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 32 but the index is 18446744073709551615",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 8 but the index is 18446744073709551615",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 4 but the index is 18446744073709551615",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 16 but the index is 18446744073709551615"
+ ],
+ "kept": false,
+ "t": 32.5
+}

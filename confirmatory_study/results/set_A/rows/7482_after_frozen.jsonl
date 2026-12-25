@@ -1,0 +1,500 @@
+{"i": 0, "t_call": 0.01018, "strict": true, "usual": true, "t_cmp": 0.00331, "judge": "equal", "t": 0.0045}
+{"i": 1, "t_call": 0.03183, "strict": true, "usual": true, "t_cmp": 0.01444, "judge": "equal", "t": 0.0181}
+{"i": 2, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 3, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 4, "t_call": 0.00578, "strict": true, "usual": true, "t_cmp": 0.00314, "judge": "equal", "t": 0.0049}
+{"i": 5, "t_call": 0.0193, "strict": true, "usual": true, "t_cmp": 0.01007, "judge": "equal", "t": 0.0137}
+{"i": 6, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 7, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 8, "t_call": 0.00452, "strict": true, "usual": true, "t_cmp": 0.00334, "judge": "equal", "t": 0.0048}
+{"i": 9, "t_call": 0.01975, "strict": true, "usual": true, "t_cmp": 0.00962, "judge": "equal", "t": 0.0126}
+{"i": 10, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 11, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 12, "t_call": 0.00487, "strict": true, "usual": true, "t_cmp": 0.00418, "judge": "equal", "t": 0.0062}
+{"i": 13, "t_call": 0.0175, "strict": true, "usual": true, "t_cmp": 0.00829, "judge": "equal", "t": 0.0111}
+{"i": 14, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 15, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 16, "t_call": 0.00553, "strict": true, "usual": true, "t_cmp": 0.0045, "judge": "equal", "t": 0.0061}
+{"i": 17, "t_call": 0.01737, "strict": true, "usual": true, "t_cmp": 0.00872, "judge": "equal", "t": 0.012}
+{"i": 18, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 19, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 20, "t_call": 0.00629, "strict": true, "usual": true, "t_cmp": 0.00672, "judge": "equal", "t": 0.0092}
+{"i": 21, "t_call": 0.02985, "strict": true, "usual": true, "t_cmp": 0.01666, "judge": "equal", "t": 0.0234}
+{"i": 22, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 23, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 24, "t_call": 0.00624, "strict": true, "usual": true, "t_cmp": 0.00483, "judge": "equal", "t": 0.0067}
+{"i": 25, "t_call": 0.01792, "strict": true, "usual": true, "t_cmp": 0.00976, "judge": "equal", "t": 0.0134}
+{"i": 26, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 27, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 28, "t_call": 0.00572, "strict": true, "usual": true, "t_cmp": 0.00496, "judge": "equal", "t": 0.0067}
+{"i": 29, "t_call": 0.01884, "strict": true, "usual": true, "t_cmp": 0.01036, "judge": "equal", "t": 0.0141}
+{"i": 30, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 31, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 32, "t_call": 0.00558, "strict": true, "usual": true, "t_cmp": 0.00414, "judge": "equal", "t": 0.0057}
+{"i": 33, "t_call": 0.01822, "strict": true, "usual": true, "t_cmp": 0.01262, "judge": "equal", "t": 0.0162}
+{"i": 34, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 35, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 36, "t_call": 0.00593, "strict": true, "usual": true, "t_cmp": 0.00513, "judge": "equal", "t": 0.0071}
+{"i": 37, "t_call": 0.01725, "strict": true, "usual": true, "t_cmp": 0.00966, "judge": "equal", "t": 0.0134}
+{"i": 38, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 39, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 40, "t_call": 0.01004, "strict": true, "usual": true, "t_cmp": 0.00493, "judge": "equal", "t": 0.0111}
+{"i": 41, "t_call": 0.02676, "strict": true, "usual": true, "t_cmp": 0.01334, "judge": "equal", "t": 0.0207}
+{"i": 42, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 43, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 44, "t_call": 0.00956, "strict": true, "usual": true, "t_cmp": 0.00529, "judge": "equal", "t": 0.0068}
+{"i": 45, "t_call": 0.02652, "strict": true, "usual": true, "t_cmp": 0.00989, "judge": "equal", "t": 0.0133}
+{"i": 46, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 47, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 48, "t_call": 0.00371, "strict": true, "usual": true, "t_cmp": 0.00267, "judge": "equal", "t": 0.0036}
+{"i": 49, "t_call": 0.01798, "strict": true, "usual": true, "t_cmp": 0.0096, "judge": "equal", "t": 0.0129}
+{"i": 50, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 51, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 52, "t_call": 0.00549, "strict": true, "usual": true, "t_cmp": 0.0042, "judge": "equal", "t": 0.0059}
+{"i": 53, "t_call": 0.01813, "strict": true, "usual": true, "t_cmp": 0.00879, "judge": "equal", "t": 0.012}
+{"i": 54, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 55, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 56, "t_call": 0.00564, "strict": true, "usual": true, "t_cmp": 0.00413, "judge": "equal", "t": 0.0056}
+{"i": 57, "t_call": 0.01895, "strict": true, "usual": true, "t_cmp": 0.01101, "judge": "equal", "t": 0.0149}
+{"i": 58, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 59, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 60, "t_call": 0.00517, "strict": true, "usual": true, "t_cmp": 0.00403, "judge": "equal", "t": 0.0056}
+{"i": 61, "t_call": 0.01561, "strict": true, "usual": true, "t_cmp": 0.00765, "judge": "equal", "t": 0.0107}
+{"i": 62, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 63, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 64, "t_call": 0.00527, "strict": true, "usual": true, "t_cmp": 0.00427, "judge": "equal", "t": 0.0058}
+{"i": 65, "t_call": 0.01893, "strict": true, "usual": true, "t_cmp": 0.01095, "judge": "equal", "t": 0.0152}
+{"i": 66, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 67, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 68, "t_call": 0.00414, "strict": true, "usual": true, "t_cmp": 0.00325, "judge": "equal", "t": 0.0045}
+{"i": 69, "t_call": 0.01894, "strict": true, "usual": true, "t_cmp": 0.01107, "judge": "equal", "t": 0.015}
+{"i": 70, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 71, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 72, "t_call": 0.00479, "strict": true, "usual": true, "t_cmp": 0.00301, "judge": "equal", "t": 0.0041}
+{"i": 73, "t_call": 0.0176, "strict": true, "usual": true, "t_cmp": 0.00909, "judge": "equal", "t": 0.0127}
+{"i": 74, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 75, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 76, "t_call": 0.00535, "strict": true, "usual": true, "t_cmp": 0.00393, "judge": "equal", "t": 0.0054}
+{"i": 77, "t_call": 0.01762, "strict": true, "usual": true, "t_cmp": 0.00831, "judge": "equal", "t": 0.0117}
+{"i": 78, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 79, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 80, "t_call": 0.0059, "strict": true, "usual": true, "t_cmp": 0.00526, "judge": "equal", "t": 0.0072}
+{"i": 81, "t_call": 0.019, "strict": true, "usual": true, "t_cmp": 0.01368, "judge": "equal", "t": 0.0169}
+{"i": 82, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 83, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 84, "t_call": 0.01111, "strict": true, "usual": true, "t_cmp": 0.01126, "judge": "equal", "t": 0.0184}
+{"i": 85, "t_call": 0.02756, "strict": true, "usual": true, "t_cmp": 0.0131, "judge": "equal", "t": 0.0207}
+{"i": 86, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 87, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 88, "t_call": 0.00924, "strict": true, "usual": true, "t_cmp": 0.00376, "judge": "equal", "t": 0.005}
+{"i": 89, "t_call": 0.03119, "strict": true, "usual": true, "t_cmp": 0.01182, "judge": "equal", "t": 0.015}
+{"i": 90, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 91, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 92, "t_call": 0.00529, "strict": true, "usual": true, "t_cmp": 0.0039, "judge": "equal", "t": 0.0055}
+{"i": 93, "t_call": 0.01821, "strict": true, "usual": true, "t_cmp": 0.00928, "judge": "equal", "t": 0.0129}
+{"i": 94, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 95, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 96, "t_call": 0.00378, "strict": true, "usual": true, "t_cmp": 0.00261, "judge": "equal", "t": 0.0036}
+{"i": 97, "t_call": 0.01847, "strict": true, "usual": true, "t_cmp": 0.00935, "judge": "equal", "t": 0.0125}
+{"i": 98, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 99, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 100, "t_call": 0.00522, "strict": true, "usual": true, "t_cmp": 0.00388, "judge": "equal", "t": 0.0055}
+{"i": 101, "t_call": 0.01935, "strict": true, "usual": true, "t_cmp": 0.00983, "judge": "equal", "t": 0.0134}
+{"i": 102, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 103, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 104, "t_call": 0.00645, "strict": true, "usual": true, "t_cmp": 0.00537, "judge": "equal", "t": 0.0078}
+{"i": 105, "t_call": 0.01963, "strict": true, "usual": true, "t_cmp": 0.01549, "judge": "equal", "t": 0.0198}
+{"i": 106, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 107, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 108, "t_call": 0.00424, "strict": true, "usual": true, "t_cmp": 0.00696, "judge": "equal", "t": 0.0079}
+{"i": 109, "t_call": 0.021, "strict": true, "usual": true, "t_cmp": 0.01686, "judge": "equal", "t": 0.0201}
+{"i": 110, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 111, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 112, "t_call": 0.00745, "strict": true, "usual": true, "t_cmp": 0.00268, "judge": "equal", "t": 0.0036}
+{"i": 113, "t_call": 0.02559, "strict": true, "usual": true, "t_cmp": 0.01748, "judge": "equal", "t": 0.0211}
+{"i": 114, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 115, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 116, "t_call": 0.00997, "strict": true, "usual": true, "t_cmp": 0.00514, "judge": "equal", "t": 0.0072}
+{"i": 117, "t_call": 0.01894, "strict": true, "usual": true, "t_cmp": 0.00936, "judge": "equal", "t": 0.0127}
+{"i": 118, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 119, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 120, "t_call": 0.00368, "strict": true, "usual": true, "t_cmp": 0.00299, "judge": "equal", "t": 0.004}
+{"i": 121, "t_call": 0.01793, "strict": true, "usual": true, "t_cmp": 0.00947, "judge": "equal", "t": 0.013}
+{"i": 122, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 123, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 124, "t_call": 0.00538, "strict": true, "usual": true, "t_cmp": 0.0044, "judge": "equal", "t": 0.0061}
+{"i": 125, "t_call": 0.01653, "strict": true, "usual": true, "t_cmp": 0.00834, "judge": "equal", "t": 0.0115}
+{"i": 126, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 127, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 128, "t_call": 0.00611, "strict": true, "usual": true, "t_cmp": 0.00506, "judge": "equal", "t": 0.0072}
+{"i": 129, "t_call": 0.01776, "strict": true, "usual": true, "t_cmp": 0.00909, "judge": "equal", "t": 0.0124}
+{"i": 130, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 131, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 132, "t_call": 0.00851, "strict": true, "usual": true, "t_cmp": 0.00355, "judge": "equal", "t": 0.005}
+{"i": 133, "t_call": 0.02327, "strict": true, "usual": true, "t_cmp": 0.01868, "judge": "equal", "t": 0.0268}
+{"i": 134, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 135, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 136, "t_call": 0.00958, "strict": true, "usual": true, "t_cmp": 0.00409, "judge": "equal", "t": 0.0099}
+{"i": 137, "t_call": 0.03162, "strict": true, "usual": true, "t_cmp": 0.01319, "judge": "equal", "t": 0.0163}
+{"i": 138, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 139, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 140, "t_call": 0.0083, "strict": true, "usual": true, "t_cmp": 0.00753, "judge": "equal", "t": 0.0105}
+{"i": 141, "t_call": 0.01718, "strict": true, "usual": true, "t_cmp": 0.00724, "judge": "equal", "t": 0.0102}
+{"i": 142, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 143, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 144, "t_call": 0.0059, "strict": true, "usual": true, "t_cmp": 0.0049, "judge": "equal", "t": 0.011}
+{"i": 145, "t_call": 0.03138, "strict": true, "usual": true, "t_cmp": 0.01376, "judge": "equal", "t": 0.0172}
+{"i": 146, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 147, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 148, "t_call": 0.00441, "strict": true, "usual": true, "t_cmp": 0.00716, "judge": "equal", "t": 0.0083}
+{"i": 149, "t_call": 0.03367, "strict": true, "usual": true, "t_cmp": 0.01476, "judge": "equal", "t": 0.0186}
+{"i": 150, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 151, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 152, "t_call": 0.00568, "strict": true, "usual": true, "t_cmp": 0.00948, "judge": "equal", "t": 0.0113}
+{"i": 153, "t_call": 0.0268, "strict": true, "usual": true, "t_cmp": 0.01377, "judge": "equal", "t": 0.0216}
+{"i": 154, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 155, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 156, "t_call": 0.00885, "strict": true, "usual": true, "t_cmp": 0.00369, "judge": "equal", "t": 0.0092}
+{"i": 157, "t_call": 0.02637, "strict": true, "usual": true, "t_cmp": 0.01334, "judge": "equal", "t": 0.021}
+{"i": 158, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 159, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 160, "t_call": 0.00976, "strict": true, "usual": true, "t_cmp": 0.00412, "judge": "equal", "t": 0.0057}
+{"i": 161, "t_call": 0.03167, "strict": true, "usual": true, "t_cmp": 0.0141, "judge": "equal", "t": 0.0231}
+{"i": 162, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 163, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 164, "t_call": 0.01049, "strict": true, "usual": true, "t_cmp": 0.01216, "judge": "equal", "t": 0.0144}
+{"i": 165, "t_call": 0.027, "strict": true, "usual": true, "t_cmp": 0.00932, "judge": "equal", "t": 0.0129}
+{"i": 166, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 167, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 168, "t_call": 0.00441, "strict": true, "usual": true, "t_cmp": 0.00273, "judge": "equal", "t": 0.0037}
+{"i": 169, "t_call": 0.01871, "strict": true, "usual": true, "t_cmp": 0.00998, "judge": "equal", "t": 0.0137}
+{"i": 170, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 171, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 172, "t_call": 0.00612, "strict": true, "usual": true, "t_cmp": 0.00513, "judge": "equal", "t": 0.0073}
+{"i": 173, "t_call": 0.01889, "strict": true, "usual": true, "t_cmp": 0.00985, "judge": "equal", "t": 0.0133}
+{"i": 174, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 175, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 176, "t_call": 0.00506, "strict": true, "usual": true, "t_cmp": 0.00361, "judge": "equal", "t": 0.0052}
+{"i": 177, "t_call": 0.0187, "strict": true, "usual": true, "t_cmp": 0.01063, "judge": "equal", "t": 0.0146}
+{"i": 178, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 179, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 180, "t_call": 0.00555, "strict": true, "usual": true, "t_cmp": 0.00388, "judge": "equal", "t": 0.0054}
+{"i": 181, "t_call": 0.01867, "strict": true, "usual": true, "t_cmp": 0.01019, "judge": "equal", "t": 0.014}
+{"i": 182, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 183, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 184, "t_call": 0.00617, "strict": true, "usual": true, "t_cmp": 0.00522, "judge": "equal", "t": 0.0074}
+{"i": 185, "t_call": 0.01727, "strict": true, "usual": true, "t_cmp": 0.00962, "judge": "equal", "t": 0.0128}
+{"i": 186, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 187, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 188, "t_call": 0.00595, "strict": true, "usual": true, "t_cmp": 0.00515, "judge": "equal", "t": 0.007}
+{"i": 189, "t_call": 0.01867, "strict": true, "usual": true, "t_cmp": 0.01033, "judge": "equal", "t": 0.0151}
+{"i": 190, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 191, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 192, "t_call": 0.00343, "strict": true, "usual": true, "t_cmp": 0.00281, "judge": "equal", "t": 0.0038}
+{"i": 193, "t_call": 0.01875, "strict": true, "usual": true, "t_cmp": 0.00989, "judge": "equal", "t": 0.0136}
+{"i": 194, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 195, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 196, "t_call": 0.00516, "strict": true, "usual": true, "t_cmp": 0.00395, "judge": "equal", "t": 0.0054}
+{"i": 197, "t_call": 0.01947, "strict": true, "usual": true, "t_cmp": 0.01104, "judge": "equal", "t": 0.0156}
+{"i": 198, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 199, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 200, "t_call": 0.00558, "strict": true, "usual": true, "t_cmp": 0.00334, "judge": "equal", "t": 0.0047}
+{"i": 201, "t_call": 0.02287, "strict": true, "usual": true, "t_cmp": 0.01438, "judge": "equal", "t": 0.0224}
+{"i": 202, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 203, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 204, "t_call": 0.01274, "strict": true, "usual": true, "t_cmp": 0.00405, "judge": "equal", "t": 0.006}
+{"i": 205, "t_call": 0.03507, "strict": true, "usual": true, "t_cmp": 0.01515, "judge": "equal", "t": 0.0192}
+{"i": 206, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 207, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 208, "t_call": 0.00634, "strict": true, "usual": true, "t_cmp": 0.00513, "judge": "equal", "t": 0.0072}
+{"i": 209, "t_call": 0.01704, "strict": true, "usual": true, "t_cmp": 0.0093, "judge": "equal", "t": 0.0129}
+{"i": 210, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 211, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 212, "t_call": 0.00647, "strict": true, "usual": true, "t_cmp": 0.00501, "judge": "equal", "t": 0.0069}
+{"i": 213, "t_call": 0.01956, "strict": true, "usual": true, "t_cmp": 0.00953, "judge": "equal", "t": 0.013}
+{"i": 214, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 215, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 216, "t_call": 0.0047, "strict": true, "usual": true, "t_cmp": 0.00447, "judge": "equal", "t": 0.0064}
+{"i": 217, "t_call": 0.02961, "strict": true, "usual": true, "t_cmp": 0.01569, "judge": "equal", "t": 0.0213}
+{"i": 218, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 219, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 220, "t_call": 0.0109, "strict": true, "usual": true, "t_cmp": 0.00921, "judge": "equal", "t": 0.0125}
+{"i": 221, "t_call": 0.03321, "strict": true, "usual": true, "t_cmp": 0.01985, "judge": "equal", "t": 0.0273}
+{"i": 222, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 223, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 224, "t_call": 0.00941, "strict": true, "usual": true, "t_cmp": 0.00682, "judge": "equal", "t": 0.0097}
+{"i": 225, "t_call": 0.03195, "strict": true, "usual": true, "t_cmp": 0.0155, "judge": "equal", "t": 0.0208}
+{"i": 226, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 227, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 228, "t_call": 0.00889, "strict": true, "usual": true, "t_cmp": 0.00636, "judge": "equal", "t": 0.0089}
+{"i": 229, "t_call": 0.03207, "strict": true, "usual": true, "t_cmp": 0.01856, "judge": "equal", "t": 0.026}
+{"i": 230, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 231, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 232, "t_call": 0.00554, "strict": true, "usual": true, "t_cmp": 0.00483, "judge": "equal", "t": 0.0065}
+{"i": 233, "t_call": 0.0311, "strict": true, "usual": true, "t_cmp": 0.01041, "judge": "equal", "t": 0.0143}
+{"i": 234, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 235, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 236, "t_call": 0.00589, "strict": true, "usual": true, "t_cmp": 0.00458, "judge": "equal", "t": 0.0064}
+{"i": 237, "t_call": 0.0196, "strict": true, "usual": true, "t_cmp": 0.00915, "judge": "equal", "t": 0.0125}
+{"i": 238, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 239, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 240, "t_call": 0.00414, "strict": true, "usual": true, "t_cmp": 0.00335, "judge": "equal", "t": 0.0045}
+{"i": 241, "t_call": 0.01859, "strict": true, "usual": true, "t_cmp": 0.00974, "judge": "equal", "t": 0.0132}
+{"i": 242, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 243, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 244, "t_call": 0.00625, "strict": true, "usual": true, "t_cmp": 0.00512, "judge": "equal", "t": 0.0069}
+{"i": 245, "t_call": 0.01911, "strict": true, "usual": true, "t_cmp": 0.00911, "judge": "equal", "t": 0.0123}
+{"i": 246, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 247, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 248, "t_call": 0.00425, "strict": true, "usual": true, "t_cmp": 0.00307, "judge": "equal", "t": 0.0042}
+{"i": 249, "t_call": 0.01789, "strict": true, "usual": true, "t_cmp": 0.00961, "judge": "equal", "t": 0.0135}
+{"i": 250, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 251, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 252, "t_call": 0.00586, "strict": true, "usual": true, "t_cmp": 0.00396, "judge": "equal", "t": 0.0055}
+{"i": 253, "t_call": 0.01838, "strict": true, "usual": true, "t_cmp": 0.00945, "judge": "equal", "t": 0.013}
+{"i": 254, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 255, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 256, "t_call": 0.00565, "strict": true, "usual": true, "t_cmp": 0.0043, "judge": "equal", "t": 0.0059}
+{"i": 257, "t_call": 0.01905, "strict": true, "usual": true, "t_cmp": 0.00941, "judge": "equal", "t": 0.0127}
+{"i": 258, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 259, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 260, "t_call": 0.00573, "strict": true, "usual": true, "t_cmp": 0.00463, "judge": "equal", "t": 0.0063}
+{"i": 261, "t_call": 0.01878, "strict": true, "usual": true, "t_cmp": 0.01078, "judge": "equal", "t": 0.0162}
+{"i": 262, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 263, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 264, "t_call": 0.0048, "strict": true, "usual": true, "t_cmp": 0.00331, "judge": "equal", "t": 0.0047}
+{"i": 265, "t_call": 0.02027, "strict": true, "usual": true, "t_cmp": 0.00958, "judge": "equal", "t": 0.0129}
+{"i": 266, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 267, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 268, "t_call": 0.00504, "strict": true, "usual": true, "t_cmp": 0.00348, "judge": "equal", "t": 0.0048}
+{"i": 269, "t_call": 0.0206, "strict": true, "usual": true, "t_cmp": 0.01116, "judge": "equal", "t": 0.0154}
+{"i": 270, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 271, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 272, "t_call": 0.00497, "strict": true, "usual": true, "t_cmp": 0.00338, "judge": "equal", "t": 0.0047}
+{"i": 273, "t_call": 0.01675, "strict": true, "usual": true, "t_cmp": 0.00815, "judge": "equal", "t": 0.0116}
+{"i": 274, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 275, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 276, "t_call": 0.00578, "strict": true, "usual": true, "t_cmp": 0.00371, "judge": "equal", "t": 0.005}
+{"i": 277, "t_call": 0.02156, "strict": true, "usual": true, "t_cmp": 0.00995, "judge": "equal", "t": 0.0139}
+{"i": 278, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 279, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 280, "t_call": 0.00485, "strict": true, "usual": true, "t_cmp": 0.0038, "judge": "equal", "t": 0.0052}
+{"i": 281, "t_call": 0.01929, "strict": true, "usual": true, "t_cmp": 0.01035, "judge": "equal", "t": 0.0138}
+{"i": 282, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 283, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 284, "t_call": 0.00311, "strict": true, "usual": true, "t_cmp": 0.00228, "judge": "equal", "t": 0.003}
+{"i": 285, "t_call": 0.01772, "strict": true, "usual": true, "t_cmp": 0.00814, "judge": "equal", "t": 0.0111}
+{"i": 286, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 287, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 288, "t_call": 0.0064, "strict": true, "usual": true, "t_cmp": 0.00527, "judge": "equal", "t": 0.0073}
+{"i": 289, "t_call": 0.01935, "strict": true, "usual": true, "t_cmp": 0.01005, "judge": "equal", "t": 0.0136}
+{"i": 290, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 291, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 292, "t_call": 0.00537, "strict": true, "usual": true, "t_cmp": 0.00401, "judge": "equal", "t": 0.0055}
+{"i": 293, "t_call": 0.01782, "strict": true, "usual": true, "t_cmp": 0.00911, "judge": "equal", "t": 0.0124}
+{"i": 294, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 295, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 296, "t_call": 0.00386, "strict": true, "usual": true, "t_cmp": 0.00297, "judge": "equal", "t": 0.0041}
+{"i": 297, "t_call": 0.01185, "strict": true, "usual": true, "t_cmp": 0.00731, "judge": "equal", "t": 0.0101}
+{"i": 298, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 299, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 300, "t_call": 0.00538, "strict": true, "usual": true, "t_cmp": 0.00421, "judge": "equal", "t": 0.006}
+{"i": 301, "t_call": 0.02011, "strict": true, "usual": true, "t_cmp": 0.01003, "judge": "equal", "t": 0.0134}
+{"i": 302, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 303, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 304, "t_call": 0.00517, "strict": true, "usual": true, "t_cmp": 0.00353, "judge": "equal", "t": 0.0049}
+{"i": 305, "t_call": 0.01756, "strict": true, "usual": true, "t_cmp": 0.01074, "judge": "equal", "t": 0.0145}
+{"i": 306, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 307, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 308, "t_call": 0.00345, "strict": true, "usual": true, "t_cmp": 0.00296, "judge": "equal", "t": 0.004}
+{"i": 309, "t_call": 0.01881, "strict": true, "usual": true, "t_cmp": 0.01064, "judge": "equal", "t": 0.0146}
+{"i": 310, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 311, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 312, "t_call": 0.00629, "strict": true, "usual": true, "t_cmp": 0.00418, "judge": "equal", "t": 0.0058}
+{"i": 313, "t_call": 0.01861, "strict": true, "usual": true, "t_cmp": 0.01714, "judge": "equal", "t": 0.0217}
+{"i": 314, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 315, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 316, "t_call": 0.00531, "strict": true, "usual": true, "t_cmp": 0.00315, "judge": "equal", "t": 0.0044}
+{"i": 317, "t_call": 0.01891, "strict": true, "usual": true, "t_cmp": 0.00932, "judge": "equal", "t": 0.0128}
+{"i": 318, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 319, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 320, "t_call": 0.00494, "strict": true, "usual": true, "t_cmp": 0.00427, "judge": "equal", "t": 0.006}
+{"i": 321, "t_call": 0.02179, "strict": true, "usual": true, "t_cmp": 0.00942, "judge": "equal", "t": 0.0137}
+{"i": 322, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 323, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 324, "t_call": 0.00484, "strict": true, "usual": true, "t_cmp": 0.00331, "judge": "equal", "t": 0.0049}
+{"i": 325, "t_call": 0.02379, "strict": true, "usual": true, "t_cmp": 0.01101, "judge": "equal", "t": 0.0151}
+{"i": 326, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 327, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 328, "t_call": 0.00469, "strict": true, "usual": true, "t_cmp": 0.00482, "judge": "equal", "t": 0.0059}
+{"i": 329, "t_call": 0.01872, "strict": true, "usual": true, "t_cmp": 0.00873, "judge": "equal", "t": 0.012}
+{"i": 330, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 331, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 332, "t_call": 0.00443, "strict": true, "usual": true, "t_cmp": 0.00365, "judge": "equal", "t": 0.0048}
+{"i": 333, "t_call": 0.01931, "strict": true, "usual": true, "t_cmp": 0.01067, "judge": "equal", "t": 0.0147}
+{"i": 334, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 335, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 336, "t_call": 0.0032, "strict": true, "usual": true, "t_cmp": 0.00257, "judge": "equal", "t": 0.0035}
+{"i": 337, "t_call": 0.01889, "strict": true, "usual": true, "t_cmp": 0.01028, "judge": "equal", "t": 0.0138}
+{"i": 338, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 339, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 340, "t_call": 0.00609, "strict": true, "usual": true, "t_cmp": 0.00517, "judge": "equal", "t": 0.0076}
+{"i": 341, "t_call": 0.01962, "strict": true, "usual": true, "t_cmp": 0.01016, "judge": "equal", "t": 0.0139}
+{"i": 342, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 343, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 344, "t_call": 0.00398, "strict": true, "usual": true, "t_cmp": 0.0028, "judge": "equal", "t": 0.0038}
+{"i": 345, "t_call": 0.01783, "strict": true, "usual": true, "t_cmp": 0.00823, "judge": "equal", "t": 0.0115}
+{"i": 346, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 347, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 348, "t_call": 0.00625, "strict": true, "usual": true, "t_cmp": 0.00424, "judge": "equal", "t": 0.0059}
+{"i": 349, "t_call": 0.01768, "strict": true, "usual": true, "t_cmp": 0.00817, "judge": "equal", "t": 0.0113}
+{"i": 350, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 351, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 352, "t_call": 0.00469, "strict": true, "usual": true, "t_cmp": 0.00293, "judge": "equal", "t": 0.0041}
+{"i": 353, "t_call": 0.01938, "strict": true, "usual": true, "t_cmp": 0.01001, "judge": "equal", "t": 0.014}
+{"i": 354, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 355, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 356, "t_call": 0.00594, "strict": true, "usual": true, "t_cmp": 0.00483, "judge": "equal", "t": 0.0068}
+{"i": 357, "t_call": 0.01336, "strict": true, "usual": true, "t_cmp": 0.00646, "judge": "equal", "t": 0.0089}
+{"i": 358, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 359, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 360, "t_call": 0.00386, "strict": true, "usual": true, "t_cmp": 0.00272, "judge": "equal", "t": 0.0038}
+{"i": 361, "t_call": 0.01869, "strict": true, "usual": true, "t_cmp": 0.00817, "judge": "equal", "t": 0.0113}
+{"i": 362, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 363, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 364, "t_call": 0.00553, "strict": true, "usual": true, "t_cmp": 0.00879, "judge": "equal", "t": 0.0108}
+{"i": 365, "t_call": 0.02772, "strict": true, "usual": true, "t_cmp": 0.01232, "judge": "equal", "t": 0.0154}
+{"i": 366, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 367, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 368, "t_call": 0.0059, "strict": true, "usual": true, "t_cmp": 0.00515, "judge": "equal", "t": 0.0071}
+{"i": 369, "t_call": 0.01843, "strict": true, "usual": true, "t_cmp": 0.01193, "judge": "equal", "t": 0.0158}
+{"i": 370, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 371, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 372, "t_call": 0.00542, "strict": true, "usual": true, "t_cmp": 0.00428, "judge": "equal", "t": 0.0058}
+{"i": 373, "t_call": 0.01739, "strict": true, "usual": true, "t_cmp": 0.00905, "judge": "equal", "t": 0.0124}
+{"i": 374, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 375, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 376, "t_call": 0.00456, "strict": true, "usual": true, "t_cmp": 0.00334, "judge": "equal", "t": 0.0045}
+{"i": 377, "t_call": 0.01827, "strict": true, "usual": true, "t_cmp": 0.01058, "judge": "equal", "t": 0.0146}
+{"i": 378, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 379, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 380, "t_call": 0.00515, "strict": true, "usual": true, "t_cmp": 0.00335, "judge": "equal", "t": 0.0047}
+{"i": 381, "t_call": 0.0175, "strict": true, "usual": true, "t_cmp": 0.00822, "judge": "equal", "t": 0.0113}
+{"i": 382, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 383, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 384, "t_call": 0.00541, "strict": true, "usual": true, "t_cmp": 0.0043, "judge": "equal", "t": 0.0059}
+{"i": 385, "t_call": 0.0203, "strict": true, "usual": true, "t_cmp": 0.00976, "judge": "equal", "t": 0.0132}
+{"i": 386, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 387, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 388, "t_call": 0.00551, "strict": true, "usual": true, "t_cmp": 0.00451, "judge": "equal", "t": 0.0062}
+{"i": 389, "t_call": 0.01835, "strict": true, "usual": true, "t_cmp": 0.00993, "judge": "equal", "t": 0.0138}
+{"i": 390, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 391, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 392, "t_call": 0.00533, "strict": true, "usual": true, "t_cmp": 0.00401, "judge": "equal", "t": 0.0055}
+{"i": 393, "t_call": 0.01778, "strict": true, "usual": true, "t_cmp": 0.0093, "judge": "equal", "t": 0.013}
+{"i": 394, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 395, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 396, "t_call": 0.00417, "strict": true, "usual": true, "t_cmp": 0.00302, "judge": "equal", "t": 0.0041}
+{"i": 397, "t_call": 0.01708, "strict": true, "usual": true, "t_cmp": 0.00869, "judge": "equal", "t": 0.0121}
+{"i": 398, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 399, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 400, "t_call": 0.0054, "strict": true, "usual": true, "t_cmp": 0.0041, "judge": "equal", "t": 0.0058}
+{"i": 401, "t_call": 0.02612, "strict": true, "usual": true, "t_cmp": 0.01442, "judge": "equal", "t": 0.0179}
+{"i": 402, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 403, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 404, "t_call": 0.00508, "strict": true, "usual": true, "t_cmp": 0.00424, "judge": "equal", "t": 0.0057}
+{"i": 405, "t_call": 0.02062, "strict": true, "usual": true, "t_cmp": 0.01046, "judge": "equal", "t": 0.0143}
+{"i": 406, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 407, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 408, "t_call": 0.00537, "strict": true, "usual": true, "t_cmp": 0.00395, "judge": "equal", "t": 0.0058}
+{"i": 409, "t_call": 0.01823, "strict": true, "usual": true, "t_cmp": 0.00962, "judge": "equal", "t": 0.0133}
+{"i": 410, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 411, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 412, "t_call": 0.00578, "strict": true, "usual": true, "t_cmp": 0.00501, "judge": "equal", "t": 0.0071}
+{"i": 413, "t_call": 0.01804, "strict": true, "usual": true, "t_cmp": 0.0096, "judge": "equal", "t": 0.0128}
+{"i": 414, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 415, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 416, "t_call": 0.00537, "strict": true, "usual": true, "t_cmp": 0.00415, "judge": "equal", "t": 0.0058}
+{"i": 417, "t_call": 0.01828, "strict": true, "usual": true, "t_cmp": 0.00809, "judge": "equal", "t": 0.0113}
+{"i": 418, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 419, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 420, "t_call": 0.00708, "strict": true, "usual": true, "t_cmp": 0.00389, "judge": "equal", "t": 0.0054}
+{"i": 421, "t_call": 0.0183, "strict": true, "usual": true, "t_cmp": 0.0092, "judge": "equal", "t": 0.0126}
+{"i": 422, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 423, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 424, "t_call": 0.00517, "strict": true, "usual": true, "t_cmp": 0.00391, "judge": "equal", "t": 0.0054}
+{"i": 425, "t_call": 0.01767, "strict": true, "usual": true, "t_cmp": 0.00898, "judge": "equal", "t": 0.0123}
+{"i": 426, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 427, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 428, "t_call": 0.00499, "strict": true, "usual": true, "t_cmp": 0.00376, "judge": "equal", "t": 0.0052}
+{"i": 429, "t_call": 0.01806, "strict": true, "usual": true, "t_cmp": 0.01041, "judge": "equal", "t": 0.0142}
+{"i": 430, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 431, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 432, "t_call": 0.00333, "strict": true, "usual": true, "t_cmp": 0.00261, "judge": "equal", "t": 0.0035}
+{"i": 433, "t_call": 0.01472, "strict": true, "usual": true, "t_cmp": 0.0075, "judge": "equal", "t": 0.0104}
+{"i": 434, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 435, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 436, "t_call": 0.00594, "strict": true, "usual": true, "t_cmp": 0.00544, "judge": "equal", "t": 0.0075}
+{"i": 437, "t_call": 0.01809, "strict": true, "usual": true, "t_cmp": 0.00998, "judge": "equal", "t": 0.013}
+{"i": 438, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 439, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 440, "t_call": 0.00448, "strict": true, "usual": true, "t_cmp": 0.00307, "judge": "equal", "t": 0.0041}
+{"i": 441, "t_call": 0.01894, "strict": true, "usual": true, "t_cmp": 0.011, "judge": "equal", "t": 0.015}
+{"i": 442, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 443, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 444, "t_call": 0.0038, "strict": true, "usual": true, "t_cmp": 0.00247, "judge": "equal", "t": 0.0034}
+{"i": 445, "t_call": 0.01792, "strict": true, "usual": true, "t_cmp": 0.00935, "judge": "equal", "t": 0.0127}
+{"i": 446, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 447, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 448, "t_call": 0.00592, "strict": true, "usual": true, "t_cmp": 0.00524, "judge": "equal", "t": 0.0074}
+{"i": 449, "t_call": 0.01816, "strict": true, "usual": true, "t_cmp": 0.00866, "judge": "equal", "t": 0.0119}
+{"i": 450, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 451, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 452, "t_call": 0.00545, "strict": true, "usual": true, "t_cmp": 0.00433, "judge": "equal", "t": 0.0058}
+{"i": 453, "t_call": 0.01687, "strict": true, "usual": true, "t_cmp": 0.00776, "judge": "equal", "t": 0.0109}
+{"i": 454, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 455, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 456, "t_call": 0.00536, "strict": true, "usual": true, "t_cmp": 0.00406, "judge": "equal", "t": 0.0058}
+{"i": 457, "t_call": 0.01766, "strict": true, "usual": true, "t_cmp": 0.01004, "judge": "equal", "t": 0.0134}
+{"i": 458, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 459, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 460, "t_call": 0.00347, "strict": true, "usual": true, "t_cmp": 0.00326, "judge": "equal", "t": 0.0046}
+{"i": 461, "t_call": 0.02245, "strict": true, "usual": true, "t_cmp": 0.01294, "judge": "equal", "t": 0.0183}
+{"i": 462, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 463, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 464, "t_call": 0.00546, "strict": true, "usual": true, "t_cmp": 0.00303, "judge": "equal", "t": 0.0041}
+{"i": 465, "t_call": 0.01917, "strict": true, "usual": true, "t_cmp": 0.01074, "judge": "equal", "t": 0.0145}
+{"i": 466, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 467, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 468, "t_call": 0.00518, "strict": true, "usual": true, "t_cmp": 0.00345, "judge": "equal", "t": 0.0047}
+{"i": 469, "t_call": 0.01878, "strict": true, "usual": true, "t_cmp": 0.00983, "judge": "equal", "t": 0.0129}
+{"i": 470, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 471, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 472, "t_call": 0.00354, "strict": true, "usual": true, "t_cmp": 0.00264, "judge": "equal", "t": 0.0035}
+{"i": 473, "t_call": 0.01814, "strict": true, "usual": true, "t_cmp": 0.01072, "judge": "equal", "t": 0.0155}
+{"i": 474, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 475, "refused": "no decomposition above three qubits", "t": 0.0001}
+{"i": 476, "t_call": 0.00897, "strict": true, "usual": true, "t_cmp": 0.00699, "judge": "equal", "t": 0.0095}
+{"i": 477, "t_call": 0.01691, "strict": true, "usual": true, "t_cmp": 0.00785, "judge": "equal", "t": 0.0107}
+{"i": 478, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 479, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 480, "t_call": 0.00411, "strict": true, "usual": true, "t_cmp": 0.00294, "judge": "equal", "t": 0.004}
+{"i": 481, "t_call": 0.01797, "strict": true, "usual": true, "t_cmp": 0.00927, "judge": "equal", "t": 0.0123}
+{"i": 482, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 483, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 484, "t_call": 0.00512, "strict": true, "usual": true, "t_cmp": 0.00447, "judge": "equal", "t": 0.0063}
+{"i": 485, "t_call": 0.01786, "strict": true, "usual": true, "t_cmp": 0.0089, "judge": "equal", "t": 0.0124}
+{"i": 486, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 487, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 488, "t_call": 0.00647, "strict": true, "usual": true, "t_cmp": 0.00444, "judge": "equal", "t": 0.0062}
+{"i": 489, "t_call": 0.02062, "strict": true, "usual": true, "t_cmp": 0.01079, "judge": "equal", "t": 0.0157}
+{"i": 490, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 491, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 492, "t_call": 0.00379, "strict": true, "usual": true, "t_cmp": 0.00345, "judge": "equal", "t": 0.0044}
+{"i": 493, "t_call": 0.01227, "strict": true, "usual": true, "t_cmp": 0.00712, "judge": "equal", "t": 0.0092}
+{"i": 494, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 495, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 496, "t_call": 0.00504, "strict": true, "usual": true, "t_cmp": 0.00374, "judge": "equal", "t": 0.0052}
+{"i": 497, "t_call": 0.01709, "strict": true, "usual": true, "t_cmp": 0.00816, "judge": "equal", "t": 0.0111}
+{"i": 498, "refused": "no decomposition above three qubits", "t": 0.0}
+{"i": 499, "refused": "no decomposition above three qubits", "t": 0.0}

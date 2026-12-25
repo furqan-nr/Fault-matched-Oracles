@@ -1,0 +1,19 @@
+{
+ "id": "B363",
+ "file": "crates/transpiler/src/passes/consolidate_blocks.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 27.5,
+ "usual_new": [
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_approximation_degree",
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_1q_unitary_is_removed",
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_1q_unitary_is_removed_up_to_phase"
+ ],
+ "usual_code": 1,
+ "usual_tail": "3 failed, 53 passed, 11 subtests passed in 7.68s",
+ "usual_why": [
+  "AssertionError: The two circuits are not equal."
+ ],
+ "kept": false,
+ "t": 36.4
+}

@@ -1,0 +1,32 @@
+{
+ "id": "B040",
+ "file": "crates/synthesis/src/discrete_basis/basic_approximations.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 25.3,
+ "usual_new": [
+  "'qiskit.circuit.library.standard_gates.rx.RXGate'>\",",
+  "'qiskit.circuit.library.standard_gates.ry.RYGate'>\",",
+  "'qiskit.circuit.library.standard_gates.rz.RZGate'>\",",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_ppr",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_str_basis_gates",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_unitary_synthesis_1_default",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_unitary_synthesis_2_sk",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_1",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_2",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_3",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_4",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_5",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "52 failed, 29 passed, 3 subtests passed in 21.54s",
+ "usual_why": [
+  "numpy.linalg.LinAlgError: Internal error in scipy.linalg.sqrtm: -102",
+  "AssertionError: np.float64(nan) not less than 0.002",
+  "AssertionError: np.float64(nan) not less than 1e-10",
+  "AssertionError: np.float64(nan) not less than 0.5"
+ ],
+ "kept": false,
+ "t": 48.0
+}

@@ -1,0 +1,5 @@
+SUBFAILED(i="<class 'qiskit.circuit.library.generalized_gates.mcmt.MCMTGate'>") test/python/circuit/test_controlled_gate.py::TestControlledGate::test_base_gate_params_reference
+FAILED test/python/circuit/test_controlled_gate.py::TestControlledGate::test_modify_cugate_params_slice
+FAILED test/python/circuit/test_controlled_gate.py::TestOpenControlledToMatrix::test_open_controlled_to_matrix_15
+FAILED test/python/circuit/test_controlled_gate.py::TestOpenControlledToMatrix::test_open_controlled_to_matrix_16
+4 failed, 1264 passed, 16 skipped, 888 subtests passed in 178.65s (0:02:58)

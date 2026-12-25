@@ -1,0 +1,14 @@
+{
+ "id": "B165",
+ "file": "crates/synthesis/src/matrix/sim.rs",
+ "built": true,
+ "t_build": 23.4,
+ "usual_new": [
+  "test/python/quantum_info/operators/test_operator.py::TestUnitarySim::test_equivalence",
+  "test/python/quantum_info/operators/test_operator.py::TestUnitarySim::test_equivalence_with_barriers"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 88 passed, 111 subtests passed in 6.80s",
+ "kept": false,
+ "t": 31.2
+}

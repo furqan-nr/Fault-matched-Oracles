@@ -1,0 +1,14 @@
+{
+ "id": "B367",
+ "file": "crates/transpiler/src/passes/gate_direction.rs",
+ "built": true,
+ "t_build": 25.8,
+ "usual_new": [
+  "test/python/transpiler/test_gate_direction.py::TestGateDirection::test_coupling_map_control_flow",
+  "test/python/transpiler/test_gate_direction.py::TestGateDirection::test_target_control_flow"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 26 passed in 2.19s",
+ "kept": false,
+ "t": 29.1
+}

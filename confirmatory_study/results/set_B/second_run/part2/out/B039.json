@@ -1,0 +1,13 @@
+{
+ "id": "B039",
+ "file": "crates/synthesis/src/discrete_basis/basic_approximations.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 51.9,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 23.21s",
+ "usual_why": [],
+ "kept": true,
+ "t": 76.4
+}

@@ -1,0 +1,822 @@
+[
+ {
+  "tool": "qiskit",
+  "pr": "14078",
+  "component": "BasisTranslator",
+  "call": true,
+  "frozen_before": {
+   "equal": 131,
+   "phase": 369
+  },
+  "frozen_strict": {
+   "hits": 369,
+   "first": 2,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "equal": 304,
+   "phase": 196
+  },
+  "fuzz_strict": {
+   "hits": 196,
+   "first": 5,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 468,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "14217",
+  "component": "SolovayKitaev",
+  "call": true,
+  "frozen_before": {
+   "different": 96,
+   "equal": 4
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 100
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 100
+  },
+  "frozen_rejected_after": {
+   "strict": 96,
+   "of": 100,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "different": 90,
+   "equal": 9,
+   "phase": 1
+  },
+  "fuzz_strict": {
+   "hits": 1,
+   "first": 79,
+   "of": 100
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 100
+  },
+  "fuzz_rejected_after": {
+   "strict": 90,
+   "of": 100,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 100,
+   "flagged_after": 10,
+   "not_run": 72
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "15034",
+  "component": "sim_unitary_circuit (internal)",
+  "call": true,
+  "frozen_before": {
+   "phase": 500
+  },
+  "frozen_strict": {
+   "hits": 500,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "error": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 500
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 0,
+   "not_run": 500
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 2
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "15944",
+  "component": "Template library: clifford_6_4, rzx_xz, rzx_zz1, rzx_zz2, rzx_zz3",
+  "call": false
+ },
+ {
+  "tool": "qiskit",
+  "pr": "16201",
+  "component": "UnrollForLoops",
+  "call": true,
+  "frozen_before": {
+   "equal": 500
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "equal": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 468,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "16215",
+  "component": "Commuting2qGateRouter",
+  "call": true,
+  "frozen_before": {
+   "phase": 500
+  },
+  "frozen_strict": {
+   "hits": 500,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "equal": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 468,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "16234",
+  "component": "QuantumCircuit.to_instruction",
+  "call": true,
+  "frozen_before": {
+   "equal": 500
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "equal": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 468,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "16323",
+  "component": "dagdependency_to_circuit",
+  "call": true,
+  "frozen_before": {
+   "phase": 500
+  },
+  "frozen_strict": {
+   "hits": 500,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "equal": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 468,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "17432",
+  "component": "TwoQubitWeylDecomposition.circuit",
+  "call": true,
+  "frozen_before": {
+   "phase": 61,
+   "refused": 375,
+   "equal": 64
+  },
+  "frozen_strict": {
+   "hits": 61,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "fuzz_before": {
+   "refused": 500
+  },
+  "fuzz_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "fuzz_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 125,
+   "not_run": 375
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 2,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "qiskit",
+  "pr": "17746",
+  "component": "Pauli.__setitem__",
+  "call": false
+ },
+ {
+  "tool": "qiskit",
+  "pr": "17274",
+  "component": "CUGate.base_gate",
+  "call": false
+ },
+ {
+  "tool": "Cirq",
+  "pr": "7118",
+  "component": "MatrixGate, decomposition",
+  "call": true,
+  "frozen_before": {
+   "phase": 250,
+   "refused": 250
+  },
+  "frozen_strict": {
+   "hits": 250,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  }
+ },
+ {
+  "tool": "Cirq",
+  "pr": "7482",
+  "component": "MatrixGate, decomposition",
+  "call": true,
+  "frozen_before": {
+   "equal": 250,
+   "refused": 250
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  }
+ },
+ {
+  "tool": "Cirq",
+  "pr": "7717",
+  "component": "QasmUGate, decomposition",
+  "call": false
+ },
+ {
+  "tool": "Cirq",
+  "pr": "8403",
+  "component": "TwoQubitGateTabulation.compile_two_qubit_gate",
+  "call": true,
+  "frozen_before": {
+   "different": 125,
+   "refused": 375
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 125,
+   "of": 500,
+   "errors": 0
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "7244",
+  "component": "QubitUnitary, decomposition for two qubits",
+  "call": true,
+  "frozen_before": {
+   "phase": 125,
+   "refused": 375
+  },
+  "frozen_strict": {
+   "hits": 125,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 125,
+   "first": 1,
+   "whole_tool": 125,
+   "first_whole": 1,
+   "of": 500,
+   "flagged_after": 0,
+   "not_run": 375
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 4,
+   "flagged_after": 0,
+   "not_run": 4
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "7270",
+  "component": "two_qubit_decomposition inside a queue",
+  "call": true,
+  "frozen_before": {
+   "phase": 125,
+   "refused": 375
+  },
+  "frozen_strict": {
+   "hits": 125,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 0,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 124,
+   "first": 1,
+   "whole_tool": 124,
+   "first_whole": 1,
+   "of": 500,
+   "flagged_after": 0,
+   "not_run": 375
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 4,
+   "flagged_after": 0,
+   "not_run": 4
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "7619",
+  "component": "single_qubit_fusion",
+  "call": true,
+  "frozen_before": {
+   "phase": 494,
+   "equal": 6
+  },
+  "frozen_strict": {
+   "hits": 201,
+   "first": 1,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 295,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 289,
+   "first": 1,
+   "whole_tool": 89,
+   "first_whole": 3,
+   "of": 500,
+   "flagged_after": 407,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 3,
+   "first": 2,
+   "whole_tool": 1,
+   "first_whole": 4,
+   "of": 4,
+   "flagged_after": 2,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "7671",
+  "component": "Prod.simplify",
+  "call": true,
+  "frozen_before": {
+   "equal": 499,
+   "phase": 1
+  },
+  "frozen_strict": {
+   "hits": 1,
+   "first": 455,
+   "of": 500
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 500
+  },
+  "frozen_rejected_after": {
+   "strict": 45,
+   "of": 500,
+   "errors": 0
+  },
+  "retro": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 500,
+   "flagged_after": 151,
+   "not_run": 0
+  },
+  "retro_own": {
+   "per_variant": 0,
+   "first": null,
+   "whole_tool": 0,
+   "first_whole": null,
+   "of": 4,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "7793",
+  "component": "rs_decomposition",
+  "call": true,
+  "frozen_before": {
+   "error": 97,
+   "different": 2,
+   "equal": 1
+  },
+  "frozen_strict": {
+   "hits": 0,
+   "first": null,
+   "of": 100
+  },
+  "frozen_up_to_phase": {
+   "hits": 0,
+   "first": null,
+   "of": 100
+  },
+  "frozen_rejected_after": {
+   "strict": 3,
+   "of": 100,
+   "errors": 97
+  },
+  "retro": {
+   "per_variant": 1,
+   "first": 10,
+   "whole_tool": 1,
+   "first_whole": 10,
+   "of": 100,
+   "flagged_after": 0,
+   "not_run": 98
+  },
+  "retro_own": {
+   "per_variant": 2,
+   "first": 2,
+   "whole_tool": 2,
+   "first_whole": 2,
+   "of": 4,
+   "flagged_after": 0,
+   "not_run": 0
+  }
+ },
+ {
+  "tool": "pennylane",
+  "pr": "9492",
+  "component": "BasisState, decomposition with traced input",
+  "call": false
+ },
+ {
+  "tool": "pennylane",
+  "pr": "10399",
+  "component": "QROM, decomposition with measurements",
+  "call": false
+ },
+ {
+  "tool": "pennylane",
+  "pr": "10725",
+  "component": "PartialUnaryStatePreparation, one index",
+  "call": false
+ }
+]

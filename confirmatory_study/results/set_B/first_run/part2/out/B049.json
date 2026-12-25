@@ -1,0 +1,63 @@
+{
+ "id": "B049",
+ "file": "crates/synthesis/src/discrete_basis/math.rs",
+ "built": true,
+ "t_build": 31.2,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 16.82s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_basis_gates_1_True",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_basis_gates_2_False"
+ ],
+ "strict_code": 1,
+ "strict_tail": "2 failed, 30 passed, 52 subtests passed in 17.23s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": 229,
+  "first_phase": 229,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 362,
+  "t": 1544.0,
+  "judge": "phase",
+  "call": 0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": 18,
+  "first_phase": 18,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 218,
+  "t": 1660.1,
+  "judge": "phase",
+  "call": 0
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 2.6
+ },
+ "t": 3273.9
+}

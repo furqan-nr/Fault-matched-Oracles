@@ -1,0 +1,32 @@
+{
+ "id": "B190",
+ "file": "crates/synthesis/src/ross_selinger.rs",
+ "built": true,
+ "t_build": 28.8,
+ "usual_new": [
+  "t_expect='105')",
+  "t_expect='62')",
+  "t_expect='81')",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerPlugin::test_plugin",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerPlugin::test_unitary_synthesis",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_01_0_001",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_02_0_0001",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_04_1e_06",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_05_1e_07",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_06_1e_08",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_07_1e_09",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_08_1e_10",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_09_1e_11",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_approximation_error_10_1e_12",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_1_IGate",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_2_XGate",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_3_YGate",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_4_ZGate",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_5_HGate",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_clifford_matrix_6_SGate"
+ ],
+ "usual_code": 1,
+ "usual_tail": "179 failed, 11 passed, 9 subtests passed in 9.57s",
+ "kept": false,
+ "t": 39.9
+}

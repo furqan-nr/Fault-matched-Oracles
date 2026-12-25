@@ -1,0 +1,20 @@
+{
+ "id": "B075",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "built": true,
+ "t_build": 10.0,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_08_test_one_qubit_clifford_U1X_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_10_test_one_qubit_clifford_PSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_12_test_one_qubit_clifford_ZSX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerDecomposer::test_one_qubit_clifford_all_basis_14_test_one_qubit_clifford_ZSXX_basis_simplify_True",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerSpecial::test_special_PSX_13"
+ ],
+ "usual_code": 1,
+ "usual_tail": "145 failed, 3217 passed, 788 subtests passed in 48.43s",
+ "kept": false,
+ "t": 59.9
+}

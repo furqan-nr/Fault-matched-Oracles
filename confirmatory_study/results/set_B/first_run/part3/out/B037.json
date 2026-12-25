@@ -1,0 +1,24 @@
+{
+ "id": "B037",
+ "file": "crates/synthesis/src/discrete_basis/basic_approximations.rs",
+ "built": true,
+ "t_build": 9.6,
+ "usual_new": [
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_approximation_on_qft",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_ppr",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_str_basis_gates",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_unitary_synthesis_1_default",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_unitary_synthesis_2_sk",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_y_gate",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_1",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_2",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_3",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_4",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_5",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "26 failed, 28 passed, 30 subtests passed in 16.17s",
+ "kept": false,
+ "t": 26.9
+}

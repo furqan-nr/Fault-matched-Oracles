@@ -1,0 +1,22 @@
+{
+ "id": "B469",
+ "file": "qiskit/transpiler/passes/synthesis/hls_plugins.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.1,
+ "usual_new": [
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_annotated_circuit_with_phase",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_control_basic_gates",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_control_custom_gates",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_multiple_controls",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_nested_controls"
+ ],
+ "usual_code": 1,
+ "usual_tail": "5 failed, 219 passed, 80 subtests passed in 11.10s",
+ "usual_why": [
+  "AssertionError: Opera[399 chars]     3.82051424e-01+5.95009840e-01j,",
+  "ValueError: min() iterable argument is empty"
+ ],
+ "kept": false,
+ "t": 13.4
+}

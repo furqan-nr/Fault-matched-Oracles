@@ -1,0 +1,14 @@
+{
+ "id": "B130",
+ "file": "crates/synthesis/src/evolution/mcts.rs",
+ "built": true,
+ "t_build": 22.5,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "114 passed, 41 subtests passed in 4.76s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "114 passed, 41 subtests passed in 4.48s",
+ "t": 33.3
+}

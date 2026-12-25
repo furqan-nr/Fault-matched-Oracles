@@ -1,0 +1,13 @@
+{
+ "id": "B384",
+ "file": "crates/transpiler/src/passes/optimize_clifford_t.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 11.4,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "18 passed in 17.92s",
+ "usual_why": [],
+ "kept": true,
+ "t": 30.5
+}

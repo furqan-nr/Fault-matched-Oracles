@@ -1,0 +1,13 @@
+{
+ "id": "B117",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 39.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "3222 passed, 928 subtests passed in 50.31s",
+ "usual_why": [],
+ "kept": true,
+ "t": 91.0
+}

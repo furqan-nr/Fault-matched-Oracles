@@ -1,0 +1,4 @@
+{"i": 0, "refused": "takes a two-qubit operator", "t": 0.0111}
+{"i": 1, "refused": "takes a two-qubit operator", "t": 0.0057}
+{"i": 2, "refused": "takes a two-qubit operator", "t": 0.0069}
+{"i": 3, "refused": "takes a two-qubit operator", "t": 0.0044}

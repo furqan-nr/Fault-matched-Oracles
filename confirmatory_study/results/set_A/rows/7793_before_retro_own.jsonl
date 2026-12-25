@@ -1,0 +1,4 @@
+{"i": 0, "flagged": [], "t": 0.169}
+{"i": 1, "flagged": ["control(compiler_pass(adjoint(func))", "control(adjoint(compiler_pass(func))", "adjoint(control(adjoint(compiler_pass(func))"], "t": 1.1589}
+{"i": 2, "flagged": ["control(compiler_pass(adjoint(func))", "control(adjoint(compiler_pass(func))", "adjoint(control(adjoint(compiler_pass(func))"], "t": 0.2624}
+{"i": 3, "flagged": [], "t": 0.0189}

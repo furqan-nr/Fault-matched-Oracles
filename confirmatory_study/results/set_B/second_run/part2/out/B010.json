@@ -1,0 +1,27 @@
+{
+ "id": "B010",
+ "file": "crates/synthesis/src/clifford/utils.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 27.4,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_6",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 16 passed, 23 subtests passed in 5.29s",
+ "usual_why": [
+  "AssertionError: Cliff[179 chars]rue,  True],",
+  "AssertionError: Cliff[135 chars]lse,  True],",
+  "AssertionError: Clifford(array([[ True, False, False],",
+  "AssertionError: Cliff[118 chars]e, False, False],",
+  "AssertionError: Cliff[49 chars]lse, False],"
+ ],
+ "kept": false,
+ "t": 33.8
+}

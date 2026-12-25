@@ -1,0 +1,1 @@
+{"usual": {"code": 0, "failed": [], "tail": "21 passed in 2.34s"}, "strict": {"code": 0, "failed": [], "tail": "22 passed in 2.25s"}, "t_tests": 6.111726760864258, "t_frozen": 2.7, "t_fuzz": 8.9, "t_retro": 15.4}

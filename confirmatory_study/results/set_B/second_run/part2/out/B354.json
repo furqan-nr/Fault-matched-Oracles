@@ -1,0 +1,13 @@
+{
+ "id": "B354",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 11.4,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "71 passed in 8.30s",
+ "usual_why": [],
+ "kept": true,
+ "t": 20.9
+}

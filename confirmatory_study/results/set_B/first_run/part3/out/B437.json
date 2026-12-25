@@ -1,0 +1,61 @@
+{
+ "id": "B437",
+ "file": "crates/transpiler/src/passes/split_2q_unitaries.rs",
+ "built": true,
+ "t_build": 10.5,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "16 passed in 1.94s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_split_2q_unitaries.py::TestSplit2QUnitaries::test_2q_swap",
+  "test/python/transpiler/test_split_2q_unitaries.py::TestSplit2QUnitaries::test_2q_swap_with_1_qubit_gates",
+  "test/python/transpiler/test_split_2q_unitaries.py::TestSplit2QUnitaries::test_2q_swap_with_large_circuit",
+  "test/python/transpiler/test_split_2q_unitaries.py::TestSplit2QUnitaries::test_2q_swap_with_non_unitary_swaps"
+ ],
+ "strict_code": 1,
+ "strict_tail": "4 failed, 12 passed in 2.05s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 2.5
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 8.6
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 15.7
+ },
+ "t": 42.8
+}

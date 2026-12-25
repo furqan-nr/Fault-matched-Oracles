@@ -1,0 +1,20 @@
+{
+ "id": "B472",
+ "file": "qiskit/transpiler/passes/synthesis/hls_plugins.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.1,
+ "usual_new": [
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_control_basic_gates",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_control_custom_gates",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_multiple_controls",
+  "test/python/transpiler/test_high_level_synthesis.py::TestHighLevelSynthesisModifiers::test_nested_controls"
+ ],
+ "usual_code": 1,
+ "usual_tail": "4 failed, 220 passed, 80 subtests passed in 10.77s",
+ "usual_why": [
+  "ValueError: min() iterable argument is empty"
+ ],
+ "kept": false,
+ "t": 13.0
+}

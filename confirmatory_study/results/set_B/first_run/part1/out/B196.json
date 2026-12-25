@@ -1,0 +1,60 @@
+{
+ "id": "B196",
+ "file": "crates/synthesis/src/ross_selinger.rs",
+ "built": true,
+ "t_build": 10.6,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "44 passed, 155 subtests passed in 12.25s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_gridsynth_unitary_correct",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_t_matrix",
+  "test/python/transpiler/test_ross_selinger.py::TestRossSelingerSynthesis::test_tdg_matrix"
+ ],
+ "strict_code": 1,
+ "strict_tail": "26 failed, 42 passed, 131 subtests passed in 12.64s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 255.2
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 553.6
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 708.9
+ },
+ "t": 1555.1
+}

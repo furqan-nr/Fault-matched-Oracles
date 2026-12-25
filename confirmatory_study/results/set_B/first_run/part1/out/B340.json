@@ -1,0 +1,67 @@
+{
+ "id": "B340",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 34.5,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "71 passed in 2.62s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_02_basis_gates___rz____sx____x___circuit_gate_tdg"
+ ],
+ "strict_code": 1,
+ "strict_tail": "1 failed, 72 passed, 24 subtests passed in 2.56s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": 8,
+  "first_phase": null,
+  "usual": 8,
+  "variant": null,
+  "whole": null,
+  "different": 8,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 58,
+  "t": 1.5,
+  "judge": "different",
+  "call": 0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 9.7
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": [
+   0,
+   0,
+   [
+    "adjoint(control(compiler_pass(func))))",
+    "compiler_pass(adjoint(func))"
+   ]
+  ],
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 22,
+  "t": 7.6
+ },
+ "t": 60.2
+}

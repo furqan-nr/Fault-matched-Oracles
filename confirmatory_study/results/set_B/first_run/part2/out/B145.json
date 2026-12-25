@@ -1,0 +1,14 @@
+{
+ "id": "B145",
+ "file": "crates/synthesis/src/linear_phase/cx_cz_depth_lnn.rs",
+ "built": true,
+ "t_build": 9.0,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "8 passed in 2.03s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "8 passed in 2.08s",
+ "t": 14.6
+}

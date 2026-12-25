@@ -1,0 +1,19 @@
+{
+ "id": "B332",
+ "file": "crates/synthesis/src/uc_gate.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 9.8,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "52 passed in 10.54s",
+ "usual_why": [],
+ "kept": true,
+ "strict_new": [
+  "test/python/circuit/test_uc.py::TestUCGate::test_global_phase_ucg",
+  "test/python/circuit/test_uc.py::TestUCGate::test_ucge"
+ ],
+ "strict_code": 1,
+ "strict_tail": "2 failed, 50 passed in 4.28s",
+ "t": 26.4
+}

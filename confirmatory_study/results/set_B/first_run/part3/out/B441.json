@@ -1,0 +1,32 @@
+{
+ "id": "B441",
+ "file": "crates/transpiler/src/passes/substitute_pi4_rotations.rs",
+ "built": true,
+ "t_build": 30.7,
+ "usual_new": [
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_001",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_002",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_003",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_004",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_005",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_006",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_007",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_008",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_009",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_010",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_011",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_012",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_013",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_014",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_015",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_016",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_017",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_018",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_019",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_controlled_rotation_gates_transpiled_020"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2007 failed, 2276 passed in 33.85s",
+ "kept": false,
+ "t": 66.1
+}

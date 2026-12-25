@@ -1,0 +1,13 @@
+{
+ "id": "B217",
+ "file": "crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs",
+ "built": true,
+ "t_build": 8.9,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',"
+ ],
+ "usual_code": 1,
+ "usual_tail": "40 failed, 3242 passed, 886 subtests passed in 40.37s",
+ "kept": false,
+ "t": 50.7
+}

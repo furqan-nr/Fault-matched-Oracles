@@ -1,0 +1,500 @@
+{"i": 0, "flagged": [], "t": 0.3295}
+{"i": 1, "refused": "takes a two-qubit operator", "t": 0.0744}
+{"i": 2, "refused": "takes a two-qubit operator", "t": 0.215}
+{"i": 3, "refused": "takes a two-qubit operator", "t": 0.3123}
+{"i": 4, "flagged": [], "t": 0.2541}
+{"i": 5, "refused": "takes a two-qubit operator", "t": 0.0965}
+{"i": 6, "refused": "takes a two-qubit operator", "t": 0.0969}
+{"i": 7, "refused": "takes a two-qubit operator", "t": 0.1453}
+{"i": 8, "flagged": [], "t": 0.3066}
+{"i": 9, "refused": "takes a two-qubit operator", "t": 0.1134}
+{"i": 10, "refused": "takes a two-qubit operator", "t": 0.2003}
+{"i": 11, "refused": "takes a two-qubit operator", "t": 0.2593}
+{"i": 12, "flagged": [], "t": 0.3814}
+{"i": 13, "refused": "takes a two-qubit operator", "t": 0.0555}
+{"i": 14, "refused": "takes a two-qubit operator", "t": 0.112}
+{"i": 15, "refused": "takes a two-qubit operator", "t": 0.1315}
+{"i": 16, "flagged": [], "t": 0.3998}
+{"i": 17, "refused": "takes a two-qubit operator", "t": 0.0806}
+{"i": 18, "refused": "takes a two-qubit operator", "t": 0.0958}
+{"i": 19, "refused": "takes a two-qubit operator", "t": 0.124}
+{"i": 20, "flagged": [], "t": 0.3718}
+{"i": 21, "refused": "takes a two-qubit operator", "t": 0.1301}
+{"i": 22, "refused": "takes a two-qubit operator", "t": 0.103}
+{"i": 23, "refused": "takes a two-qubit operator", "t": 0.1701}
+{"i": 24, "flagged": [], "t": 0.362}
+{"i": 25, "refused": "takes a two-qubit operator", "t": 0.1449}
+{"i": 26, "refused": "takes a two-qubit operator", "t": 0.1227}
+{"i": 27, "refused": "takes a two-qubit operator", "t": 0.1416}
+{"i": 28, "flagged": [], "t": 0.5039}
+{"i": 29, "refused": "takes a two-qubit operator", "t": 0.1107}
+{"i": 30, "refused": "takes a two-qubit operator", "t": 0.1218}
+{"i": 31, "refused": "takes a two-qubit operator", "t": 0.1065}
+{"i": 32, "flagged": [], "t": 0.4323}
+{"i": 33, "refused": "takes a two-qubit operator", "t": 0.1756}
+{"i": 34, "refused": "takes a two-qubit operator", "t": 0.1746}
+{"i": 35, "refused": "takes a two-qubit operator", "t": 0.2553}
+{"i": 36, "flagged": [], "t": 0.7395}
+{"i": 37, "refused": "takes a two-qubit operator", "t": 0.1183}
+{"i": 38, "refused": "takes a two-qubit operator", "t": 0.1749}
+{"i": 39, "refused": "takes a two-qubit operator", "t": 0.247}
+{"i": 40, "flagged": [], "t": 0.5266}
+{"i": 41, "refused": "takes a two-qubit operator", "t": 0.1342}
+{"i": 42, "refused": "takes a two-qubit operator", "t": 0.0914}
+{"i": 43, "refused": "takes a two-qubit operator", "t": 0.425}
+{"i": 44, "flagged": [], "t": 0.6074}
+{"i": 45, "refused": "takes a two-qubit operator", "t": 0.1017}
+{"i": 46, "refused": "takes a two-qubit operator", "t": 0.1123}
+{"i": 47, "refused": "takes a two-qubit operator", "t": 0.2023}
+{"i": 48, "flagged": [], "t": 0.3458}
+{"i": 49, "refused": "takes a two-qubit operator", "t": 0.1193}
+{"i": 50, "refused": "takes a two-qubit operator", "t": 0.1944}
+{"i": 51, "refused": "takes a two-qubit operator", "t": 0.1347}
+{"i": 52, "flagged": [], "t": 0.4706}
+{"i": 53, "refused": "takes a two-qubit operator", "t": 0.0715}
+{"i": 54, "refused": "takes a two-qubit operator", "t": 0.1054}
+{"i": 55, "refused": "takes a two-qubit operator", "t": 0.1419}
+{"i": 56, "flagged": [], "t": 0.3252}
+{"i": 57, "refused": "takes a two-qubit operator", "t": 0.1113}
+{"i": 58, "refused": "takes a two-qubit operator", "t": 0.1114}
+{"i": 59, "refused": "takes a two-qubit operator", "t": 0.1131}
+{"i": 60, "flagged": [], "t": 0.3605}
+{"i": 61, "refused": "takes a two-qubit operator", "t": 0.1008}
+{"i": 62, "refused": "takes a two-qubit operator", "t": 0.1178}
+{"i": 63, "refused": "takes a two-qubit operator", "t": 0.1363}
+{"i": 64, "flagged": [], "t": 0.4076}
+{"i": 65, "refused": "takes a two-qubit operator", "t": 0.1871}
+{"i": 66, "refused": "takes a two-qubit operator", "t": 0.1274}
+{"i": 67, "refused": "takes a two-qubit operator", "t": 0.1974}
+{"i": 68, "flagged": [], "t": 0.4285}
+{"i": 69, "refused": "takes a two-qubit operator", "t": 0.1616}
+{"i": 70, "refused": "takes a two-qubit operator", "t": 0.1298}
+{"i": 71, "refused": "takes a two-qubit operator", "t": 0.1604}
+{"i": 72, "flagged": [], "t": 0.2425}
+{"i": 73, "refused": "takes a two-qubit operator", "t": 0.1036}
+{"i": 74, "refused": "takes a two-qubit operator", "t": 0.1593}
+{"i": 75, "refused": "takes a two-qubit operator", "t": 0.1925}
+{"i": 76, "flagged": [], "t": 0.4797}
+{"i": 77, "refused": "takes a two-qubit operator", "t": 0.0775}
+{"i": 78, "refused": "takes a two-qubit operator", "t": 0.1293}
+{"i": 79, "refused": "takes a two-qubit operator", "t": 0.1422}
+{"i": 80, "flagged": [], "t": 0.3228}
+{"i": 81, "refused": "takes a two-qubit operator", "t": 0.0958}
+{"i": 82, "refused": "takes a two-qubit operator", "t": 0.1126}
+{"i": 83, "refused": "takes a two-qubit operator", "t": 0.13}
+{"i": 84, "flagged": [], "t": 0.6465}
+{"i": 85, "refused": "takes a two-qubit operator", "t": 0.0807}
+{"i": 86, "refused": "takes a two-qubit operator", "t": 0.1112}
+{"i": 87, "refused": "takes a two-qubit operator", "t": 0.1258}
+{"i": 88, "flagged": [], "t": 0.2839}
+{"i": 89, "refused": "takes a two-qubit operator", "t": 0.0417}
+{"i": 90, "refused": "takes a two-qubit operator", "t": 0.1294}
+{"i": 91, "refused": "takes a two-qubit operator", "t": 0.1881}
+{"i": 92, "flagged": [], "t": 0.2818}
+{"i": 93, "refused": "takes a two-qubit operator", "t": 0.0985}
+{"i": 94, "refused": "takes a two-qubit operator", "t": 0.0666}
+{"i": 95, "refused": "takes a two-qubit operator", "t": 0.099}
+{"i": 96, "flagged": [], "t": 0.2586}
+{"i": 97, "refused": "takes a two-qubit operator", "t": 0.0846}
+{"i": 98, "refused": "takes a two-qubit operator", "t": 0.1522}
+{"i": 99, "refused": "takes a two-qubit operator", "t": 0.1126}
+{"i": 100, "flagged": [], "t": 0.3937}
+{"i": 101, "refused": "takes a two-qubit operator", "t": 0.1359}
+{"i": 102, "refused": "takes a two-qubit operator", "t": 0.1896}
+{"i": 103, "refused": "takes a two-qubit operator", "t": 0.1663}
+{"i": 104, "flagged": [], "t": 0.4712}
+{"i": 105, "refused": "takes a two-qubit operator", "t": 0.0895}
+{"i": 106, "refused": "takes a two-qubit operator", "t": 0.105}
+{"i": 107, "refused": "takes a two-qubit operator", "t": 0.1095}
+{"i": 108, "flagged": [], "t": 0.2031}
+{"i": 109, "refused": "takes a two-qubit operator", "t": 0.1113}
+{"i": 110, "refused": "takes a two-qubit operator", "t": 0.0799}
+{"i": 111, "refused": "takes a two-qubit operator", "t": 0.1542}
+{"i": 112, "flagged": [], "t": 0.2736}
+{"i": 113, "refused": "takes a two-qubit operator", "t": 0.0903}
+{"i": 114, "refused": "takes a two-qubit operator", "t": 0.1116}
+{"i": 115, "refused": "takes a two-qubit operator", "t": 0.0926}
+{"i": 116, "flagged": [], "t": 0.4979}
+{"i": 117, "refused": "takes a two-qubit operator", "t": 0.0871}
+{"i": 118, "refused": "takes a two-qubit operator", "t": 0.1282}
+{"i": 119, "refused": "takes a two-qubit operator", "t": 0.0647}
+{"i": 120, "flagged": [], "t": 0.2743}
+{"i": 121, "refused": "takes a two-qubit operator", "t": 0.0773}
+{"i": 122, "refused": "takes a two-qubit operator", "t": 0.1336}
+{"i": 123, "refused": "takes a two-qubit operator", "t": 0.1033}
+{"i": 124, "flagged": [], "t": 0.3916}
+{"i": 125, "refused": "takes a two-qubit operator", "t": 0.0959}
+{"i": 126, "refused": "takes a two-qubit operator", "t": 0.1356}
+{"i": 127, "refused": "takes a two-qubit operator", "t": 0.1392}
+{"i": 128, "flagged": [], "t": 0.4296}
+{"i": 129, "refused": "takes a two-qubit operator", "t": 0.0848}
+{"i": 130, "refused": "takes a two-qubit operator", "t": 0.0775}
+{"i": 131, "refused": "takes a two-qubit operator", "t": 0.2045}
+{"i": 132, "flagged": [], "t": 0.3466}
+{"i": 133, "refused": "takes a two-qubit operator", "t": 0.0901}
+{"i": 134, "refused": "takes a two-qubit operator", "t": 0.1646}
+{"i": 135, "refused": "takes a two-qubit operator", "t": 0.0854}
+{"i": 136, "flagged": [], "t": 0.368}
+{"i": 137, "refused": "takes a two-qubit operator", "t": 0.204}
+{"i": 138, "refused": "takes a two-qubit operator", "t": 0.102}
+{"i": 139, "refused": "takes a two-qubit operator", "t": 0.1199}
+{"i": 140, "flagged": [], "t": 0.4944}
+{"i": 141, "refused": "takes a two-qubit operator", "t": 0.0745}
+{"i": 142, "refused": "takes a two-qubit operator", "t": 0.0953}
+{"i": 143, "refused": "takes a two-qubit operator", "t": 0.1319}
+{"i": 144, "flagged": [], "t": 0.4112}
+{"i": 145, "refused": "takes a two-qubit operator", "t": 0.0818}
+{"i": 146, "refused": "takes a two-qubit operator", "t": 0.1294}
+{"i": 147, "refused": "takes a two-qubit operator", "t": 0.1258}
+{"i": 148, "flagged": [], "t": 0.2071}
+{"i": 149, "refused": "takes a two-qubit operator", "t": 0.1224}
+{"i": 150, "refused": "takes a two-qubit operator", "t": 0.0886}
+{"i": 151, "refused": "takes a two-qubit operator", "t": 0.1601}
+{"i": 152, "flagged": [], "t": 0.3848}
+{"i": 153, "refused": "takes a two-qubit operator", "t": 0.0831}
+{"i": 154, "refused": "takes a two-qubit operator", "t": 0.1319}
+{"i": 155, "refused": "takes a two-qubit operator", "t": 0.179}
+{"i": 156, "flagged": [], "t": 0.2737}
+{"i": 157, "refused": "takes a two-qubit operator", "t": 0.0798}
+{"i": 158, "refused": "takes a two-qubit operator", "t": 0.0975}
+{"i": 159, "refused": "takes a two-qubit operator", "t": 0.1716}
+{"i": 160, "flagged": [], "t": 0.344}
+{"i": 161, "refused": "takes a two-qubit operator", "t": 0.0449}
+{"i": 162, "refused": "takes a two-qubit operator", "t": 0.0819}
+{"i": 163, "refused": "takes a two-qubit operator", "t": 0.1842}
+{"i": 164, "flagged": [], "t": 0.3325}
+{"i": 165, "refused": "takes a two-qubit operator", "t": 0.0841}
+{"i": 166, "refused": "takes a two-qubit operator", "t": 0.0996}
+{"i": 167, "refused": "takes a two-qubit operator", "t": 0.1035}
+{"i": 168, "flagged": [], "t": 0.2451}
+{"i": 169, "refused": "takes a two-qubit operator", "t": 0.0645}
+{"i": 170, "refused": "takes a two-qubit operator", "t": 0.1292}
+{"i": 171, "refused": "takes a two-qubit operator", "t": 0.0579}
+{"i": 172, "flagged": [], "t": 0.3252}
+{"i": 173, "refused": "takes a two-qubit operator", "t": 0.085}
+{"i": 174, "refused": "takes a two-qubit operator", "t": 0.0587}
+{"i": 175, "refused": "takes a two-qubit operator", "t": 0.1175}
+{"i": 176, "flagged": [], "t": 0.266}
+{"i": 177, "refused": "takes a two-qubit operator", "t": 0.0943}
+{"i": 178, "refused": "takes a two-qubit operator", "t": 0.1207}
+{"i": 179, "refused": "takes a two-qubit operator", "t": 0.1282}
+{"i": 180, "flagged": [], "t": 0.2618}
+{"i": 181, "refused": "takes a two-qubit operator", "t": 0.0881}
+{"i": 182, "refused": "takes a two-qubit operator", "t": 0.1257}
+{"i": 183, "refused": "takes a two-qubit operator", "t": 0.3187}
+{"i": 184, "flagged": [], "t": 0.4868}
+{"i": 185, "refused": "takes a two-qubit operator", "t": 0.0778}
+{"i": 186, "refused": "takes a two-qubit operator", "t": 0.1604}
+{"i": 187, "refused": "takes a two-qubit operator", "t": 0.1301}
+{"i": 188, "flagged": [], "t": 0.4195}
+{"i": 189, "refused": "takes a two-qubit operator", "t": 0.0961}
+{"i": 190, "refused": "takes a two-qubit operator", "t": 0.0731}
+{"i": 191, "refused": "takes a two-qubit operator", "t": 0.1085}
+{"i": 192, "flagged": [], "t": 0.2576}
+{"i": 193, "refused": "takes a two-qubit operator", "t": 0.1133}
+{"i": 194, "refused": "takes a two-qubit operator", "t": 0.0895}
+{"i": 195, "refused": "takes a two-qubit operator", "t": 0.1421}
+{"i": 196, "flagged": [], "t": 0.3305}
+{"i": 197, "refused": "takes a two-qubit operator", "t": 0.0962}
+{"i": 198, "refused": "takes a two-qubit operator", "t": 0.1478}
+{"i": 199, "refused": "takes a two-qubit operator", "t": 0.1545}
+{"i": 200, "flagged": [], "t": 0.2404}
+{"i": 201, "refused": "takes a two-qubit operator", "t": 0.0522}
+{"i": 202, "refused": "takes a two-qubit operator", "t": 0.1063}
+{"i": 203, "refused": "takes a two-qubit operator", "t": 0.1615}
+{"i": 204, "flagged": [], "t": 0.2391}
+{"i": 205, "refused": "takes a two-qubit operator", "t": 0.0897}
+{"i": 206, "refused": "takes a two-qubit operator", "t": 0.1038}
+{"i": 207, "refused": "takes a two-qubit operator", "t": 0.2097}
+{"i": 208, "flagged": [], "t": 0.4678}
+{"i": 209, "refused": "takes a two-qubit operator", "t": 0.0745}
+{"i": 210, "refused": "takes a two-qubit operator", "t": 0.0797}
+{"i": 211, "refused": "takes a two-qubit operator", "t": 0.121}
+{"i": 212, "flagged": [], "t": 0.4277}
+{"i": 213, "refused": "takes a two-qubit operator", "t": 0.0803}
+{"i": 214, "refused": "takes a two-qubit operator", "t": 0.1125}
+{"i": 215, "refused": "takes a two-qubit operator", "t": 0.1203}
+{"i": 216, "flagged": [], "t": 0.2765}
+{"i": 217, "refused": "takes a two-qubit operator", "t": 0.0743}
+{"i": 218, "refused": "takes a two-qubit operator", "t": 0.0667}
+{"i": 219, "refused": "takes a two-qubit operator", "t": 0.1412}
+{"i": 220, "flagged": [], "t": 0.4826}
+{"i": 221, "refused": "takes a two-qubit operator", "t": 0.1317}
+{"i": 222, "refused": "takes a two-qubit operator", "t": 0.1132}
+{"i": 223, "refused": "takes a two-qubit operator", "t": 0.0831}
+{"i": 224, "flagged": [], "t": 0.2862}
+{"i": 225, "refused": "takes a two-qubit operator", "t": 0.0808}
+{"i": 226, "refused": "takes a two-qubit operator", "t": 0.0872}
+{"i": 227, "refused": "takes a two-qubit operator", "t": 0.3815}
+{"i": 228, "flagged": [], "t": 0.312}
+{"i": 229, "refused": "takes a two-qubit operator", "t": 0.1228}
+{"i": 230, "refused": "takes a two-qubit operator", "t": 0.1109}
+{"i": 231, "refused": "takes a two-qubit operator", "t": 0.1159}
+{"i": 232, "flagged": [], "t": 0.2688}
+{"i": 233, "refused": "takes a two-qubit operator", "t": 0.1185}
+{"i": 234, "refused": "takes a two-qubit operator", "t": 0.1268}
+{"i": 235, "refused": "takes a two-qubit operator", "t": 0.1173}
+{"i": 236, "flagged": [], "t": 0.3669}
+{"i": 237, "refused": "takes a two-qubit operator", "t": 0.0793}
+{"i": 238, "refused": "takes a two-qubit operator", "t": 0.1093}
+{"i": 239, "refused": "takes a two-qubit operator", "t": 0.0481}
+{"i": 240, "flagged": [], "t": 0.3266}
+{"i": 241, "refused": "takes a two-qubit operator", "t": 0.0957}
+{"i": 242, "refused": "takes a two-qubit operator", "t": 0.1383}
+{"i": 243, "refused": "takes a two-qubit operator", "t": 0.1208}
+{"i": 244, "flagged": [], "t": 0.3796}
+{"i": 245, "refused": "takes a two-qubit operator", "t": 0.0771}
+{"i": 246, "refused": "takes a two-qubit operator", "t": 0.1222}
+{"i": 247, "refused": "takes a two-qubit operator", "t": 0.1752}
+{"i": 248, "flagged": [], "t": 0.268}
+{"i": 249, "refused": "takes a two-qubit operator", "t": 0.088}
+{"i": 250, "refused": "takes a two-qubit operator", "t": 0.0953}
+{"i": 251, "refused": "takes a two-qubit operator", "t": 0.1015}
+{"i": 252, "flagged": [], "t": 0.3376}
+{"i": 253, "refused": "takes a two-qubit operator", "t": 0.0812}
+{"i": 254, "refused": "takes a two-qubit operator", "t": 0.0997}
+{"i": 255, "refused": "takes a two-qubit operator", "t": 0.0989}
+{"i": 256, "flagged": [], "t": 0.3623}
+{"i": 257, "refused": "takes a two-qubit operator", "t": 0.0781}
+{"i": 258, "refused": "takes a two-qubit operator", "t": 0.1017}
+{"i": 259, "refused": "takes a two-qubit operator", "t": 0.1574}
+{"i": 260, "flagged": [], "t": 0.4007}
+{"i": 261, "refused": "takes a two-qubit operator", "t": 0.0775}
+{"i": 262, "refused": "takes a two-qubit operator", "t": 0.1004}
+{"i": 263, "refused": "takes a two-qubit operator", "t": 0.1482}
+{"i": 264, "flagged": [], "t": 0.2509}
+{"i": 265, "refused": "takes a two-qubit operator", "t": 0.0548}
+{"i": 266, "refused": "takes a two-qubit operator", "t": 0.0861}
+{"i": 267, "refused": "takes a two-qubit operator", "t": 0.2202}
+{"i": 268, "flagged": [], "t": 0.2832}
+{"i": 269, "refused": "takes a two-qubit operator", "t": 0.1432}
+{"i": 270, "refused": "takes a two-qubit operator", "t": 0.1031}
+{"i": 271, "refused": "takes a two-qubit operator", "t": 0.0945}
+{"i": 272, "flagged": [], "t": 0.3334}
+{"i": 273, "refused": "takes a two-qubit operator", "t": 0.0824}
+{"i": 274, "refused": "takes a two-qubit operator", "t": 0.2821}
+{"i": 275, "refused": "takes a two-qubit operator", "t": 0.1815}
+{"i": 276, "flagged": [], "t": 0.3039}
+{"i": 277, "refused": "takes a two-qubit operator", "t": 0.0963}
+{"i": 278, "refused": "takes a two-qubit operator", "t": 0.1134}
+{"i": 279, "refused": "takes a two-qubit operator", "t": 0.1836}
+{"i": 280, "flagged": [], "t": 0.3427}
+{"i": 281, "refused": "takes a two-qubit operator", "t": 0.0766}
+{"i": 282, "refused": "takes a two-qubit operator", "t": 0.1437}
+{"i": 283, "refused": "takes a two-qubit operator", "t": 0.1115}
+{"i": 284, "flagged": [], "t": 0.23}
+{"i": 285, "refused": "takes a two-qubit operator", "t": 0.0488}
+{"i": 286, "refused": "takes a two-qubit operator", "t": 0.1118}
+{"i": 287, "refused": "takes a two-qubit operator", "t": 0.1343}
+{"i": 288, "flagged": [], "t": 0.4185}
+{"i": 289, "refused": "takes a two-qubit operator", "t": 0.0922}
+{"i": 290, "refused": "takes a two-qubit operator", "t": 0.1434}
+{"i": 291, "refused": "takes a two-qubit operator", "t": 0.1525}
+{"i": 292, "flagged": [], "t": 0.36}
+{"i": 293, "refused": "takes a two-qubit operator", "t": 0.0565}
+{"i": 294, "refused": "takes a two-qubit operator", "t": 0.0858}
+{"i": 295, "refused": "takes a two-qubit operator", "t": 0.181}
+{"i": 296, "flagged": [], "t": 0.2848}
+{"i": 297, "refused": "takes a two-qubit operator", "t": 0.0835}
+{"i": 298, "refused": "takes a two-qubit operator", "t": 0.0742}
+{"i": 299, "refused": "takes a two-qubit operator", "t": 0.1356}
+{"i": 300, "flagged": [], "t": 0.2768}
+{"i": 301, "refused": "takes a two-qubit operator", "t": 0.0918}
+{"i": 302, "refused": "takes a two-qubit operator", "t": 0.1326}
+{"i": 303, "refused": "takes a two-qubit operator", "t": 0.1088}
+{"i": 304, "flagged": [], "t": 0.2977}
+{"i": 305, "refused": "takes a two-qubit operator", "t": 0.1095}
+{"i": 306, "refused": "takes a two-qubit operator", "t": 0.1302}
+{"i": 307, "refused": "takes a two-qubit operator", "t": 0.1087}
+{"i": 308, "flagged": [], "t": 0.2926}
+{"i": 309, "refused": "takes a two-qubit operator", "t": 0.1055}
+{"i": 310, "refused": "takes a two-qubit operator", "t": 0.1271}
+{"i": 311, "refused": "takes a two-qubit operator", "t": 0.1136}
+{"i": 312, "flagged": [], "t": 0.3924}
+{"i": 313, "refused": "takes a two-qubit operator", "t": 0.1041}
+{"i": 314, "refused": "takes a two-qubit operator", "t": 0.0637}
+{"i": 315, "refused": "takes a two-qubit operator", "t": 0.1669}
+{"i": 316, "flagged": [], "t": 0.2339}
+{"i": 317, "refused": "takes a two-qubit operator", "t": 0.0804}
+{"i": 318, "refused": "takes a two-qubit operator", "t": 0.1575}
+{"i": 319, "refused": "takes a two-qubit operator", "t": 0.116}
+{"i": 320, "flagged": [], "t": 0.2306}
+{"i": 321, "refused": "takes a two-qubit operator", "t": 0.09}
+{"i": 322, "refused": "takes a two-qubit operator", "t": 0.0775}
+{"i": 323, "refused": "takes a two-qubit operator", "t": 0.1615}
+{"i": 324, "flagged": [], "t": 0.3106}
+{"i": 325, "refused": "takes a two-qubit operator", "t": 0.1425}
+{"i": 326, "refused": "takes a two-qubit operator", "t": 0.1031}
+{"i": 327, "refused": "takes a two-qubit operator", "t": 0.1601}
+{"i": 328, "flagged": [], "t": 0.2366}
+{"i": 329, "refused": "takes a two-qubit operator", "t": 0.0689}
+{"i": 330, "refused": "takes a two-qubit operator", "t": 0.1422}
+{"i": 331, "refused": "takes a two-qubit operator", "t": 0.2713}
+{"i": 332, "flagged": [], "t": 0.2975}
+{"i": 333, "refused": "takes a two-qubit operator", "t": 0.0939}
+{"i": 334, "refused": "takes a two-qubit operator", "t": 0.1569}
+{"i": 335, "refused": "takes a two-qubit operator", "t": 0.1306}
+{"i": 336, "flagged": [], "t": 0.2261}
+{"i": 337, "refused": "takes a two-qubit operator", "t": 0.0887}
+{"i": 338, "refused": "takes a two-qubit operator", "t": 0.1772}
+{"i": 339, "refused": "takes a two-qubit operator", "t": 0.1483}
+{"i": 340, "flagged": [], "t": 0.5235}
+{"i": 341, "refused": "takes a two-qubit operator", "t": 0.0835}
+{"i": 342, "refused": "takes a two-qubit operator", "t": 0.0773}
+{"i": 343, "refused": "takes a two-qubit operator", "t": 0.168}
+{"i": 344, "flagged": [], "t": 0.2505}
+{"i": 345, "refused": "takes a two-qubit operator", "t": 0.0795}
+{"i": 346, "refused": "takes a two-qubit operator", "t": 0.1331}
+{"i": 347, "refused": "takes a two-qubit operator", "t": 0.1477}
+{"i": 348, "flagged": [], "t": 0.339}
+{"i": 349, "refused": "takes a two-qubit operator", "t": 0.0724}
+{"i": 350, "refused": "takes a two-qubit operator", "t": 0.1018}
+{"i": 351, "refused": "takes a two-qubit operator", "t": 0.0667}
+{"i": 352, "flagged": [], "t": 0.2184}
+{"i": 353, "refused": "takes a two-qubit operator", "t": 0.0722}
+{"i": 354, "refused": "takes a two-qubit operator", "t": 0.1948}
+{"i": 355, "refused": "takes a two-qubit operator", "t": 0.1472}
+{"i": 356, "flagged": [], "t": 0.3668}
+{"i": 357, "refused": "takes a two-qubit operator", "t": 0.0534}
+{"i": 358, "refused": "takes a two-qubit operator", "t": 0.1282}
+{"i": 359, "refused": "takes a two-qubit operator", "t": 0.1097}
+{"i": 360, "flagged": [], "t": 0.2399}
+{"i": 361, "refused": "takes a two-qubit operator", "t": 0.0555}
+{"i": 362, "refused": "takes a two-qubit operator", "t": 0.176}
+{"i": 363, "refused": "takes a two-qubit operator", "t": 0.1038}
+{"i": 364, "flagged": [], "t": 0.3276}
+{"i": 365, "refused": "takes a two-qubit operator", "t": 0.0799}
+{"i": 366, "refused": "takes a two-qubit operator", "t": 0.1128}
+{"i": 367, "refused": "takes a two-qubit operator", "t": 0.1131}
+{"i": 368, "flagged": [], "t": 0.3906}
+{"i": 369, "refused": "takes a two-qubit operator", "t": 0.1424}
+{"i": 370, "refused": "takes a two-qubit operator", "t": 0.095}
+{"i": 371, "refused": "takes a two-qubit operator", "t": 0.2848}
+{"i": 372, "flagged": [], "t": 0.326}
+{"i": 373, "refused": "takes a two-qubit operator", "t": 0.0654}
+{"i": 374, "refused": "takes a two-qubit operator", "t": 0.1254}
+{"i": 375, "refused": "takes a two-qubit operator", "t": 0.1139}
+{"i": 376, "flagged": [], "t": 0.2824}
+{"i": 377, "refused": "takes a two-qubit operator", "t": 0.1179}
+{"i": 378, "refused": "takes a two-qubit operator", "t": 0.1493}
+{"i": 379, "refused": "takes a two-qubit operator", "t": 0.0969}
+{"i": 380, "flagged": [], "t": 0.2812}
+{"i": 381, "refused": "takes a two-qubit operator", "t": 0.081}
+{"i": 382, "refused": "takes a two-qubit operator", "t": 0.1004}
+{"i": 383, "refused": "takes a two-qubit operator", "t": 0.1196}
+{"i": 384, "flagged": [], "t": 0.3734}
+{"i": 385, "refused": "takes a two-qubit operator", "t": 0.0787}
+{"i": 386, "refused": "takes a two-qubit operator", "t": 0.1344}
+{"i": 387, "refused": "takes a two-qubit operator", "t": 0.2088}
+{"i": 388, "flagged": [], "t": 0.3742}
+{"i": 389, "refused": "takes a two-qubit operator", "t": 0.1229}
+{"i": 390, "refused": "takes a two-qubit operator", "t": 0.1347}
+{"i": 391, "refused": "takes a two-qubit operator", "t": 0.1254}
+{"i": 392, "flagged": [], "t": 0.3242}
+{"i": 393, "refused": "takes a two-qubit operator", "t": 0.098}
+{"i": 394, "refused": "takes a two-qubit operator", "t": 0.1264}
+{"i": 395, "refused": "takes a two-qubit operator", "t": 0.1627}
+{"i": 396, "flagged": [], "t": 0.2578}
+{"i": 397, "refused": "takes a two-qubit operator", "t": 0.0766}
+{"i": 398, "refused": "takes a two-qubit operator", "t": 0.0902}
+{"i": 399, "refused": "takes a two-qubit operator", "t": 0.0765}
+{"i": 400, "flagged": [], "t": 0.2884}
+{"i": 401, "refused": "takes a two-qubit operator", "t": 0.0922}
+{"i": 402, "refused": "takes a two-qubit operator", "t": 0.1521}
+{"i": 403, "refused": "takes a two-qubit operator", "t": 0.1495}
+{"i": 404, "flagged": [], "t": 0.2317}
+{"i": 405, "refused": "takes a two-qubit operator", "t": 0.0916}
+{"i": 406, "refused": "takes a two-qubit operator", "t": 0.0812}
+{"i": 407, "refused": "takes a two-qubit operator", "t": 0.1292}
+{"i": 408, "flagged": [], "t": 0.3452}
+{"i": 409, "refused": "takes a two-qubit operator", "t": 0.107}
+{"i": 410, "refused": "takes a two-qubit operator", "t": 0.1138}
+{"i": 411, "refused": "takes a two-qubit operator", "t": 0.0883}
+{"i": 412, "flagged": [], "t": 0.6053}
+{"i": 413, "refused": "takes a two-qubit operator", "t": 0.0639}
+{"i": 414, "refused": "takes a two-qubit operator", "t": 0.0878}
+{"i": 415, "refused": "takes a two-qubit operator", "t": 0.1555}
+{"i": 416, "flagged": [], "t": 0.3714}
+{"i": 417, "refused": "takes a two-qubit operator", "t": 0.081}
+{"i": 418, "refused": "takes a two-qubit operator", "t": 0.1195}
+{"i": 419, "refused": "takes a two-qubit operator", "t": 0.2065}
+{"i": 420, "flagged": [], "t": 0.328}
+{"i": 421, "refused": "takes a two-qubit operator", "t": 0.0865}
+{"i": 422, "refused": "takes a two-qubit operator", "t": 0.1052}
+{"i": 423, "refused": "takes a two-qubit operator", "t": 0.0799}
+{"i": 424, "flagged": [], "t": 0.3228}
+{"i": 425, "refused": "takes a two-qubit operator", "t": 0.0568}
+{"i": 426, "refused": "takes a two-qubit operator", "t": 0.1128}
+{"i": 427, "refused": "takes a two-qubit operator", "t": 0.1121}
+{"i": 428, "flagged": [], "t": 0.3795}
+{"i": 429, "refused": "takes a two-qubit operator", "t": 0.0751}
+{"i": 430, "refused": "takes a two-qubit operator", "t": 0.1522}
+{"i": 431, "refused": "takes a two-qubit operator", "t": 0.1056}
+{"i": 432, "flagged": [], "t": 0.2219}
+{"i": 433, "refused": "takes a two-qubit operator", "t": 0.0793}
+{"i": 434, "refused": "takes a two-qubit operator", "t": 0.0936}
+{"i": 435, "refused": "takes a two-qubit operator", "t": 0.122}
+{"i": 436, "flagged": [], "t": 0.4016}
+{"i": 437, "refused": "takes a two-qubit operator", "t": 0.0665}
+{"i": 438, "refused": "takes a two-qubit operator", "t": 0.0962}
+{"i": 439, "refused": "takes a two-qubit operator", "t": 0.107}
+{"i": 440, "flagged": [], "t": 0.2522}
+{"i": 441, "refused": "takes a two-qubit operator", "t": 0.1316}
+{"i": 442, "refused": "takes a two-qubit operator", "t": 0.1191}
+{"i": 443, "refused": "takes a two-qubit operator", "t": 0.1781}
+{"i": 444, "flagged": [], "t": 0.2338}
+{"i": 445, "refused": "takes a two-qubit operator", "t": 0.0797}
+{"i": 446, "refused": "takes a two-qubit operator", "t": 0.1434}
+{"i": 447, "refused": "takes a two-qubit operator", "t": 0.1341}
+{"i": 448, "flagged": [], "t": 0.411}
+{"i": 449, "refused": "takes a two-qubit operator", "t": 0.0771}
+{"i": 450, "refused": "takes a two-qubit operator", "t": 0.1165}
+{"i": 451, "refused": "takes a two-qubit operator", "t": 0.2053}
+{"i": 452, "flagged": [], "t": 0.5336}
+{"i": 453, "refused": "takes a two-qubit operator", "t": 0.0654}
+{"i": 454, "refused": "takes a two-qubit operator", "t": 0.0836}
+{"i": 455, "refused": "takes a two-qubit operator", "t": 0.1507}
+{"i": 456, "flagged": [], "t": 0.3068}
+{"i": 457, "refused": "takes a two-qubit operator", "t": 0.075}
+{"i": 458, "refused": "takes a two-qubit operator", "t": 0.0813}
+{"i": 459, "refused": "takes a two-qubit operator", "t": 0.1959}
+{"i": 460, "flagged": [], "t": 0.3063}
+{"i": 461, "refused": "takes a two-qubit operator", "t": 0.1267}
+{"i": 462, "refused": "takes a two-qubit operator", "t": 0.1141}
+{"i": 463, "refused": "takes a two-qubit operator", "t": 0.1464}
+{"i": 464, "flagged": [], "t": 0.224}
+{"i": 465, "refused": "takes a two-qubit operator", "t": 0.1068}
+{"i": 466, "refused": "takes a two-qubit operator", "t": 0.0941}
+{"i": 467, "refused": "takes a two-qubit operator", "t": 0.1351}
+{"i": 468, "flagged": [], "t": 0.2953}
+{"i": 469, "refused": "takes a two-qubit operator", "t": 0.0799}
+{"i": 470, "refused": "takes a two-qubit operator", "t": 0.1043}
+{"i": 471, "refused": "takes a two-qubit operator", "t": 0.127}
+{"i": 472, "flagged": [], "t": 0.2317}
+{"i": 473, "refused": "takes a two-qubit operator", "t": 0.1299}
+{"i": 474, "refused": "takes a two-qubit operator", "t": 0.14}
+{"i": 475, "refused": "takes a two-qubit operator", "t": 0.1207}
+{"i": 476, "flagged": [], "t": 0.4548}
+{"i": 477, "refused": "takes a two-qubit operator", "t": 0.0473}
+{"i": 478, "refused": "takes a two-qubit operator", "t": 0.1505}
+{"i": 479, "refused": "takes a two-qubit operator", "t": 0.1212}
+{"i": 480, "flagged": [], "t": 0.3122}
+{"i": 481, "refused": "takes a two-qubit operator", "t": 0.0622}
+{"i": 482, "refused": "takes a two-qubit operator", "t": 0.094}
+{"i": 483, "refused": "takes a two-qubit operator", "t": 0.1488}
+{"i": 484, "flagged": [], "t": 0.3272}
+{"i": 485, "refused": "takes a two-qubit operator", "t": 0.0817}
+{"i": 486, "refused": "takes a two-qubit operator", "t": 0.1102}
+{"i": 487, "refused": "takes a two-qubit operator", "t": 0.1615}
+{"i": 488, "flagged": [], "t": 0.3126}
+{"i": 489, "refused": "takes a two-qubit operator", "t": 0.0712}
+{"i": 490, "refused": "takes a two-qubit operator", "t": 0.0906}
+{"i": 491, "refused": "takes a two-qubit operator", "t": 0.1382}
+{"i": 492, "flagged": [], "t": 0.3101}
+{"i": 493, "refused": "takes a two-qubit operator", "t": 0.0337}
+{"i": 494, "refused": "takes a two-qubit operator", "t": 0.1627}
+{"i": 495, "refused": "takes a two-qubit operator", "t": 0.082}
+{"i": 496, "flagged": [], "t": 0.3203}
+{"i": 497, "refused": "takes a two-qubit operator", "t": 0.0584}
+{"i": 498, "refused": "takes a two-qubit operator", "t": 0.2052}
+{"i": 499, "refused": "takes a two-qubit operator", "t": 0.1544}

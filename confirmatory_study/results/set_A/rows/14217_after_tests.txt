@@ -1,0 +1,4 @@
+FAILED test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_load_from_file
+FAILED test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_plugin
+FAILED test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_str_basis_gates
+3 failed, 35 passed, 8 subtests passed in 84.00s (0:01:24)

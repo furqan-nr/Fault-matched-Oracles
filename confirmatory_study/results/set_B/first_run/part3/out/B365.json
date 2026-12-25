@@ -1,0 +1,14 @@
+{
+ "id": "B365",
+ "file": "crates/transpiler/src/passes/convert_to_pauli_rotations.rs",
+ "built": true,
+ "t_build": 38.1,
+ "usual_new": [
+  "test/python/transpiler/test_convert_to_pauli_rotations.py::TestConvertToPauliRotations::test_control_flow",
+  "test/python/transpiler/test_convert_to_pauli_rotations.py::TestConvertToPauliRotations::test_nested_control_flow"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 14 passed in 2.69s",
+ "kept": false,
+ "t": 41.9
+}

@@ -1,0 +1,13 @@
+{
+ "id": "B482",
+ "file": "qiskit/transpiler/passes/utils/unroll_forloops.py",
+ "only_tests": true,
+ "built": true,
+ "t_build": 1.0,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "8 passed in 7.35s",
+ "usual_why": [],
+ "kept": true,
+ "t": 9.5
+}

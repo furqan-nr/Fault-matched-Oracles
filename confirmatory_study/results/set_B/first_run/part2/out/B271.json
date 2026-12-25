@@ -1,0 +1,14 @@
+{
+ "id": "B271",
+ "file": "crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs",
+ "built": true,
+ "t_build": 9.1,
+ "usual_new": [
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_flip_swap",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_swap"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 3125 passed, 926 subtests passed in 35.48s",
+ "kept": false,
+ "t": 45.9
+}

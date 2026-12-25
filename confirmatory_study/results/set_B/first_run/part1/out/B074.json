@@ -1,0 +1,16 @@
+{
+ "id": "B074",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "built": true,
+ "t_build": 9.9,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "test/python/synthesis/test_synthesis.py::TestOneQubitEulerSpecial::test_special_PSX_13"
+ ],
+ "usual_code": 1,
+ "usual_tail": "141 failed, 3221 passed, 788 subtests passed in 47.77s",
+ "kept": false,
+ "t": 59.2
+}

@@ -1,0 +1,24 @@
+{
+ "id": "B245",
+ "file": "crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs",
+ "built": true,
+ "t_build": 18.6,
+ "usual_new": [
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_09",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_10",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_11",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_12",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_13",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_14",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_15",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_16",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_17",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_18",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_19",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_opt_a1a2_20"
+ ],
+ "usual_code": 1,
+ "usual_tail": "12 failed, 3230 passed, 926 subtests passed in 39.94s",
+ "kept": false,
+ "t": 59.9
+}

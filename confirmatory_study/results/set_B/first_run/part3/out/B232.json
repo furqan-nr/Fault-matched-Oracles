@@ -1,0 +1,32 @@
+{
+ "id": "B232",
+ "file": "crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs",
+ "built": true,
+ "t_build": 8.9,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "kak_gate=\"Instruction(name='rxx',",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_09",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_10",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_11",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_12",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_13",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_14",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_15",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_diagonal_16",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_mc_1qubit_opt_02",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_mc_1qubit_opt_03",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_mc_1qubit_opt_06",
+  "test/python/synthesis/test_qsd_synthesis.py::TestQuantumShannonDecomposer::test_mc_1qubit_opt_10",
+  "test/python/synthesis/test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_0_cx_boundary_2",
+  "test/python/synthesis/test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_3_0_cx_boundary_2",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_01_seed_0",
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitDecompose::test_approx_supercontrolled_decompose_random_02_seed_1"
+ ],
+ "usual_code": 1,
+ "usual_tail": "957 failed, 3165 passed, 46 subtests passed in 62.96s (0:01:02)",
+ "kept": false,
+ "t": 73.3
+}

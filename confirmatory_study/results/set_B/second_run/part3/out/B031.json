@@ -1,0 +1,31 @@
+{
+ "id": "B031",
+ "file": "crates/synthesis/src/diagonal.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 9.1,
+ "usual_new": [
+  ",",
+  "0,",
+  "1,",
+  "2.157912970817955,",
+  "2.8791149681169856,",
+  "4.606857828442933,",
+  "5.770235661875555,",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_3__0__0__1__1_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_4__0__1__0_5__1_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_5",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_6",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_7"
+ ],
+ "usual_code": 1,
+ "usual_tail": "12 failed, 7 passed, 3 subtests passed in 11.57s",
+ "usual_why": [
+  "pyo3_runtime.PanicException: index out of bounds: the len is 8 but the index is 8",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 4 but the index is 4",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 32 but the index is 32",
+  "pyo3_runtime.PanicException: index out of bounds: the len is 16 but the index is 16"
+ ],
+ "kept": false,
+ "t": 21.8
+}

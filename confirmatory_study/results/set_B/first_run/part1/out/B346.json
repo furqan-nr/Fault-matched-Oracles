@@ -1,0 +1,19 @@
+{
+ "id": "B346",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 36.0,
+ "usual_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_02",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_global_phase_03",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_target_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_06_basis_gates___rz____sx____x___circuit_gate_z",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_12_basis_gates___u1____sx___circuit_gate_z",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_18_basis_gates___p____sx___circuit_gate_z"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 64 passed in 2.75s",
+ "kept": false,
+ "t": 40.0
+}

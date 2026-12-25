@@ -1,0 +1,100 @@
+{"i": 0, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 58.4342}
+{"i": 1, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 59.5538}
+{"i": 2, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 47.8439}
+{"i": 3, "error": "time limit", "t": 59.9998}
+{"i": 4, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 57.3872}
+{"i": 5, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 53.9467}
+{"i": 6, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 43.0947}
+{"i": 7, "error": "time limit", "t": 60.0005}
+{"i": 8, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 48.7963}
+{"i": 9, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 54.1943}
+{"i": 10, "error": "time limit", "t": 59.9994}
+{"i": 11, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 51.8714}
+{"i": 12, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 49.7096}
+{"i": 13, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 54.1547}
+{"i": 14, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 53.6162}
+{"i": 15, "error": "time limit", "t": 59.9992}
+{"i": 16, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 55.9412}
+{"i": 17, "error": "time limit", "t": 60.0001}
+{"i": 18, "error": "time limit", "t": 59.9995}
+{"i": 19, "error": "time limit", "t": 59.9986}
+{"i": 20, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 53.4196}
+{"i": 21, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 48.6594}
+{"i": 22, "flagged": ["compiler_pass(adjoint(func))", "adjoint(control(compiler_pass(func))))"], "t": 46.3703}
+{"i": 23, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 46.6019}
+{"i": 24, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 42.6879}
+{"i": 25, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 49.7426}
+{"i": 26, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 58.8533}
+{"i": 27, "flagged": ["compiler_pass(adjoint(func))", "adjoint(control(compiler_pass(func))))"], "t": 46.8767}
+{"i": 28, "error": "time limit", "t": 59.9994}
+{"i": 29, "error": "time limit", "t": 60.0002}
+{"i": 30, "error": "time limit", "t": 59.9997}
+{"i": 31, "error": "time limit", "t": 60.0039}
+{"i": 32, "error": "time limit", "t": 59.9926}
+{"i": 33, "error": "time limit", "t": 59.999}
+{"i": 34, "error": "time limit", "t": 59.9998}
+{"i": 35, "error": "time limit", "t": 59.9994}
+{"i": 36, "error": "time limit", "t": 59.9992}
+{"i": 37, "error": "time limit", "t": 59.9993}
+{"i": 38, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 41.9819}
+{"i": 39, "error": "time limit", "t": 59.9994}
+{"i": 40, "error": "time limit", "t": 59.9996}
+{"i": 41, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 58.0574}
+{"i": 42, "error": "time limit", "t": 60.0006}
+{"i": 43, "error": "time limit", "t": 59.9986}
+{"i": 44, "error": "time limit", "t": 60.0004}
+{"i": 45, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 57.8529}
+{"i": 46, "error": "time limit", "t": 60.0005}
+{"i": 47, "error": "time limit", "t": 60.0006}
+{"i": 48, "error": "time limit", "t": 60.0}
+{"i": 49, "error": "time limit", "t": 59.9993}
+{"i": 50, "error": "time limit", "t": 59.9993}
+{"i": 51, "error": "time limit", "t": 59.9999}
+{"i": 52, "error": "time limit", "t": 59.9993}
+{"i": 53, "error": "time limit", "t": 59.999}
+{"i": 54, "error": "time limit", "t": 60.0009}
+{"i": 55, "error": "time limit", "t": 59.9993}
+{"i": 56, "error": "time limit", "t": 59.9993}
+{"i": 57, "error": "time limit", "t": 59.9998}
+{"i": 58, "error": "time limit", "t": 60.0003}
+{"i": 59, "error": "time limit", "t": 59.9993}
+{"i": 60, "error": "time limit", "t": 59.9997}
+{"i": 61, "error": "time limit", "t": 59.999}
+{"i": 62, "error": "time limit", "t": 60.0003}
+{"i": 63, "error": "time limit", "t": 59.9985}
+{"i": 64, "error": "time limit", "t": 59.9994}
+{"i": 65, "error": "time limit", "t": 60.0003}
+{"i": 66, "error": "time limit", "t": 59.9994}
+{"i": 67, "error": "time limit", "t": 60.0003}
+{"i": 68, "error": "time limit", "t": 59.9987}
+{"i": 69, "error": "time limit", "t": 60.0001}
+{"i": 70, "error": "time limit", "t": 59.9989}
+{"i": 71, "error": "time limit", "t": 60.0004}
+{"i": 72, "flagged": ["adjoint(control(compiler_pass(func))))"], "t": 52.5572}
+{"i": 73, "error": "time limit", "t": 60.0004}
+{"i": 74, "error": "time limit", "t": 59.999}
+{"i": 75, "error": "time limit", "t": 60.0007}
+{"i": 76, "error": "time limit", "t": 59.9992}
+{"i": 77, "error": "time limit", "t": 59.9993}
+{"i": 78, "error": "time limit", "t": 60.0003}
+{"i": 79, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 55.6324}
+{"i": 80, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "control(compiler_pass(adjoint(func)))", "control(adjoint(compiler_pass(func))))", "adjoint(control(compiler_pass(func))))"], "t": 55.1929}
+{"i": 81, "error": "time limit", "t": 60.0002}
+{"i": 82, "flagged": ["compiler_pass(adjoint(func))", "adjoint(compiler_pass(func))", "adjoint(control(compiler_pass(func))))"], "t": 51.8444}
+{"i": 83, "error": "time limit", "t": 60.0006}
+{"i": 84, "error": "time limit", "t": 59.9999}
+{"i": 85, "error": "time limit", "t": 59.9992}
+{"i": 86, "error": "time limit", "t": 59.9996}
+{"i": 87, "error": "time limit", "t": 59.9992}
+{"i": 88, "error": "time limit", "t": 59.9989}
+{"i": 89, "error": "time limit", "t": 60.0008}
+{"i": 90, "error": "time limit", "t": 60.0001}
+{"i": 91, "error": "time limit", "t": 59.9993}
+{"i": 92, "error": "time limit", "t": 59.9996}
+{"i": 93, "error": "time limit", "t": 60.0001}
+{"i": 94, "error": "time limit", "t": 59.9991}
+{"i": 95, "error": "time limit", "t": 59.9992}
+{"i": 96, "error": "time limit", "t": 60.0002}
+{"i": 97, "error": "time limit", "t": 59.9999}
+{"i": 98, "error": "time limit", "t": 59.9999}
+{"i": 99, "error": "time limit", "t": 59.9999}

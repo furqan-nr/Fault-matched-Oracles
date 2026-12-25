@@ -1,0 +1,62 @@
+{
+ "id": "B481",
+ "file": "qiskit/transpiler/passes/utils/unroll_forloops.py",
+ "built": true,
+ "t_build": 3.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "8 passed in 2.03s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_unroll_forloops.py::TestUnrollForLoops::test_nested_forloop",
+  "test/python/transpiler/test_unroll_forloops.py::TestUnrollForLoops::test_parameterless_range",
+  "test/python/transpiler/test_unroll_forloops.py::TestUnrollForLoops::test_preserves_body_global_phase",
+  "test/python/transpiler/test_unroll_forloops.py::TestUnrollForLoops::test_preserves_builder_body_global_phase",
+  "test/python/transpiler/test_unroll_forloops.py::TestUnrollForLoops::test_range"
+ ],
+ "strict_code": 1,
+ "strict_tail": "5 failed, 3 passed in 2.06s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 2.7
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 9.1
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 16.4
+ },
+ "t": 37.3
+}

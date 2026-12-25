@@ -1,0 +1,20 @@
+{
+ "id": "B361",
+ "file": "crates/transpiler/src/passes/consolidate_blocks.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 27.4,
+ "usual_new": [
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_descent_into_control_flow",
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed",
+  "test/python/transpiler/test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed_up_to_phase"
+ ],
+ "usual_code": 1,
+ "usual_tail": "3 failed, 52 passed, 12 subtests passed in 7.78s",
+ "usual_why": [
+  "AssertionError: The two circuits are not equal.",
+  "IndexError: index out of range"
+ ],
+ "kept": false,
+ "t": 36.3
+}

@@ -1,0 +1,16 @@
+{
+ "id": "B448",
+ "file": "qiskit/transpiler/passes/optimization/optimize_1q_gates.py",
+ "built": true,
+ "t_build": 1.0,
+ "usual_new": [
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_phase_gate",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u1",
+  "test/python/transpiler/test_optimize_1q_gates.py::TestOptimize1qGatesBasis::test_optimize_u_basis_u2_cx"
+ ],
+ "usual_code": 1,
+ "usual_tail": "4 failed, 28 passed in 2.16s",
+ "kept": false,
+ "t": 4.2
+}

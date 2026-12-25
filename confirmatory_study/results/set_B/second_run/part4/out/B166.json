@@ -1,0 +1,21 @@
+{
+ "id": "B166",
+ "file": "crates/synthesis/src/matrix/sim.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 24.6,
+ "usual_new": [],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 90 passed, 104 subtests passed in 7.20s",
+ "usual_why": [
+  "AssertionError: Operator([[-0.17605821+0.0861352j ,  0.28467277-0.3054695[1952 chars], 2)) != Operator([[-0.17348368+0.08463571j,  0.28820681-0.3082719[1952 cha",
+  "AssertionError: Operator([[-0.17605821+0.0861352j ,  0.30044559+0.382525[1953 chars], 2)) != Operator([[-0.18985831+0.09364402j,  0.28138822+0.396754[1953 chars",
+  "AssertionError: Operator([[-0.17605821+0.0861352j ,  0.30044559+0.382525[1953 chars], 2)) != Operator([[-0.18997205+0.09370232j,  0.28123038+0.396865[1953 chars",
+  "AssertionError: Operator([[-0.08589558+0.04945017j,  0.42307648-0.20191[1954 chars], 2)) != Operator([[-0.22148309+0.09140223j,  0.22896893-0.10980[1954 chars],",
+  "AssertionError: Operator([[-0.08589558+0.04945017j,  0.30745898+0.30702[1954 chars], 2)) != Operator([[-0.23162226+0.0920272j ,  0.09829407+0.40226[1954 chars],",
+  "AssertionError: Operator([[-0.08589558+0.04945017j,  0.42307648-0.20191[1954 chars], 2)) != Operator([[-0.25449822+0.09225932j,  0.17968504-0.10139[1954 chars],",
+  "AssertionError: Operator([[-0.08589558+0.04945017j,  0.30745898+0.30702[1954 chars], 2)) != Operator([[-0.24577264+0.092363j  ,  0.07716405+0.40582[1954 chars],"
+ ],
+ "kept": true,
+ "t": 32.7
+}

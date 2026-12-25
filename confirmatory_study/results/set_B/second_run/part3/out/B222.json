@@ -1,0 +1,13 @@
+{
+ "id": "B222",
+ "file": "crates/synthesis/src/two_qubit_decompose/basis_decomposer.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 9.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "3242 passed, 926 subtests passed in 45.36s",
+ "usual_why": [],
+ "kept": true,
+ "t": 55.8
+}

@@ -1,0 +1,19 @@
+{
+ "id": "B174",
+ "file": "crates/synthesis/src/multi_controlled/mcx.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 22.3,
+ "usual_new": [
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_1_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_2_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "2 failed, 1221 passed in 58.91s",
+ "usual_why": [
+  "AssertionError: 64 != 48",
+  "AssertionError: 72 != 64"
+ ],
+ "kept": false,
+ "t": 82.4
+}

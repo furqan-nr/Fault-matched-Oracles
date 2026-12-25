@@ -1,0 +1,17 @@
+{
+ "id": "B464",
+ "file": "qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py",
+ "only_tests": false,
+ "built": true,
+ "t_build": 1.0,
+ "usual_new": [
+  "test/python/transpiler/test_dynamical_decoupling.py::TestPadDynamicalDecoupling::test_insert_midmeas_hahn_asap"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 14 passed in 7.50s",
+ "usual_why": [
+  "ZeroDivisionError: float modulo by zero"
+ ],
+ "kept": false,
+ "t": 9.6
+}

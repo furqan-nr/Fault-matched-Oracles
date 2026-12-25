@@ -1,0 +1,20 @@
+{
+ "id": "B001",
+ "file": "crates/synthesis/src/clifford/bm_synthesis.rs",
+ "built": true,
+ "t_build": 28.5,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_decompose_1q",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_ag_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_4"
+ ],
+ "usual_code": 1,
+ "usual_tail": "18 failed, 16 passed, 12 subtests passed in 2.47s",
+ "kept": false,
+ "t": 32.1
+}

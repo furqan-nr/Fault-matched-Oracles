@@ -1,12 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the software (metadata below) and the accompanying paper (see preferred-citation)."
 title: "Fault-matched oracles for output-invisible quantum transpiler faults (reproducibility package)"
-version: "1.8.0"
-date-released: "2026-12-24"
+version: "1.9.0"
+date-released: "2026-12-25"
 license: MIT
 type: software
 repository-code: "https://github.com/furqan-nr/Fault-matched-Oracles"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25587099"
+    description: "Archived software/data release v1.8.0 (fault lists and calls of the confirmatory study), Zenodo."
   - type: doi
     value: "10.5281/zenodo.25577340"
     description: "Archived software/data release v1.7.0 (registration of the confirmatory study), Zenodo."
@@ -51,6 +54,7 @@ abstract: >-
   version on 23 Qiskit releases, which corrects some statements above (see ERRATUM_v1.2.1.md).
   Release 1.7.0 adds the registration of a confirmatory study (folder confirmatory_study), without results.
   Release 1.8.0 adds its fault lists, builds and calls, also without results.
+  Release 1.9.0 adds its results. The registered claim is not confirmed.
 authors:
   - family-names: Nasir
     given-names: Furqan

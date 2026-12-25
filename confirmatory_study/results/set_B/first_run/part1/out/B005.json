@@ -1,0 +1,14 @@
+{
+ "id": "B005",
+ "file": "crates/synthesis/src/clifford/bm_synthesis.rs",
+ "built": true,
+ "t_build": 20.9,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "23 passed, 23 subtests passed in 2.42s",
+ "kept": true,
+ "strict_new": [],
+ "strict_code": 0,
+ "strict_tail": "23 passed, 23 subtests passed in 2.49s",
+ "t": 27.5
+}

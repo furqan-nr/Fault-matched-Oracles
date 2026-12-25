@@ -1,0 +1,17 @@
+{
+ "id": "B263",
+ "file": "crates/synthesis/src/two_qubit_decompose/weyl_decomposition.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 22.2,
+ "usual_new": [
+  "test/python/synthesis/test_synthesis.py::TestTwoQubitWeylDecompositionSpecialization::test_weyl_specialize_mirror_ctrl"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1 failed, 3126 passed, 926 subtests passed in 39.98s",
+ "usual_why": [
+  "AssertionError: {'rz': 6, 'ry': 4, 'rxx': 1, 'ryy': 1, 'rzz': 1} != {'rz': 6, 'ry': 4, 'rzz': 1, 'swap': 1}"
+ ],
+ "kept": false,
+ "t": 63.7
+}

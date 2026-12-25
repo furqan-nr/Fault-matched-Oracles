@@ -1,0 +1,32 @@
+{
+ "id": "B438",
+ "file": "crates/transpiler/src/passes/substitute_pi4_rotations.rs",
+ "built": true,
+ "t_build": 34.0,
+ "usual_new": [
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_explicit_general_circuit",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_random_clifford_t_rotation_circuit",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0001",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0002",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0003",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0004",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0005",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0006",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0007",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0008",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0009",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0010",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0011",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0012",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0013",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0014",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0015",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0016",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0017",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0018"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1382 failed, 2901 passed in 27.84s",
+ "kept": false,
+ "t": 63.4
+}

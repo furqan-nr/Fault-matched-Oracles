@@ -1,0 +1,31 @@
+{
+ "id": "B004",
+ "file": "crates/synthesis/src/clifford/bm_synthesis.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 25.8,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_decompose_1q",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_ag_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_bm_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_4"
+ ],
+ "usual_code": 1,
+ "usual_tail": "18 failed, 16 passed, 12 subtests passed in 5.09s",
+ "usual_why": [
+  "AssertionError: Clifford(array([[ True, False,  True],",
+  "AssertionError: Clifford(array([[ True, False, False],",
+  "AssertionError: Clifford(array([[ True,  True, False],",
+  "AssertionError: Clifford(array([[ True,  True,  True],",
+  "AssertionError: Clifford(array([[False,  True, False],",
+  "AssertionError: Clifford(array([[False,  True,  True],",
+  "AssertionError: Cliff[118 chars]e, False,  True],",
+  "AssertionError: Cliff[49 chars]lse, False],"
+ ],
+ "kept": false,
+ "t": 32.0
+}

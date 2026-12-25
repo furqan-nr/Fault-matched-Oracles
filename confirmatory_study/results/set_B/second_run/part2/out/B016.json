@@ -1,0 +1,26 @@
+{
+ "id": "B016",
+ "file": "crates/synthesis/src/clifford/utils.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 10.0,
+ "usual_new": [
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_full_6",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_2",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_3",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_4",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_5",
+  "test/python/synthesis/test_clifford_sythesis.py::TestCliffordSynthesis::test_synth_greedy_6"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 16 passed, 23 subtests passed in 5.69s",
+ "usual_why": [
+  "pyo3_runtime.PanicException: ndarray: index out of bounds",
+  "AssertionError: Clifford(array([[ True, False, False],",
+  "AssertionError: Cliff[118 chars]e, False, False],",
+  "AssertionError: Cliff[49 chars]lse,  True],"
+ ],
+ "kept": false,
+ "t": 16.9
+}

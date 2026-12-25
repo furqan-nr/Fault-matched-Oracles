@@ -1,0 +1,76 @@
+{
+ "id": "B038",
+ "file": "crates/synthesis/src/discrete_basis/basic_approximations.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 25.4,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 21.18s",
+ "usual_why": [],
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaev::test_ppr",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_1",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_2",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_3",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_4",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_5",
+  "test/python/transpiler/test_solovay_kitaev.py::TestSolovayKitaevDecomposition::test_approximation_6"
+ ],
+ "strict_code": 1,
+ "strict_tail": "21 failed, 32 passed, 31 subtests passed in 16.38s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": 52,
+  "first_phase": 52,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 394,
+  "t": 1540.7,
+  "judge": "phase",
+  "call": 0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 8,
+  "first_error": [
+   197,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 500,
+  "t": 2678.3
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 1,
+  "first_error": [
+   11,
+   0,
+   "error: time limit"
+  ],
+  "inputs_run": 100,
+  "t": 62.6
+ },
+ "t": 4346.2
+}

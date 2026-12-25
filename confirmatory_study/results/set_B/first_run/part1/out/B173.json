@@ -1,0 +1,29 @@
+{
+ "id": "B173",
+ "file": "crates/synthesis/src/multi_controlled/mcx.rs",
+ "built": true,
+ "t_build": 9.6,
+ "usual_new": [
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_n_dirty_i15_6_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCorrectness::test_mcx_n_dirty_i15_7_6",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_1_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_3_7",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_4_10",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_1_clean_b95_counts_5_15",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_n_dirty_i15_counts_1_5",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_n_dirty_i15_counts_2_10",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_n_dirty_i15_counts_3_15",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_1_25",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_2_30",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_3_35",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_4_40",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_5_45",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_6_50",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_7_55",
+  "test/python/synthesis/test_multi_controlled_synthesis.py::TestMCSynthesisCounts::test_mcx_noaux_hp24_cx_count_8_60"
+ ],
+ "usual_code": 1,
+ "usual_tail": "17 failed, 1206 passed in 52.20s",
+ "kept": false,
+ "t": 63.0
+}

@@ -1,0 +1,42 @@
+{
+ "id": "B438",
+ "file": "crates/transpiler/src/passes/substitute_pi4_rotations.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 38.8,
+ "usual_new": [
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_explicit_general_circuit",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_random_clifford_t_rotation_circuit",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0001",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0002",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0003",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0004",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0005",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0006",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0007",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0008",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0009",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0010",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0011",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0012",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0013",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0014",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0015",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0016",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0017",
+  "test/python/transpiler/test_substitute_pi4_rotations.py::TestSubstitutePi4Rotations::test_rotation_gates_transpiled_0018"
+ ],
+ "usual_code": 1,
+ "usual_tail": "1382 failed, 2901 passed in 34.91s",
+ "usual_why": [
+  "AssertionError: The two circuits are not equal.",
+  "AssertionError: {'z', 'cy', 'iswap', 'x', 'cz', 'cx', 'ecr', 'tdg', 'dcx', 'p', 'y', 'id', 'rx', 'sx', 'swap', 'ry', 'rz', 's', 'h', 't', 'sdg', 'sxdg'} not les",
+  "AssertionError: {'rx'} not less than or equal to {'y', 'id', 'x', 'iswap', 's', 'z', 'h', 'cz', 'sdg', 't', 'cx', 'ecr', 'tdg', 'cy', 'swap', 'sx', 'dcx', 'sxdg",
+  "AssertionError: {'u1'} not less than or equal to {'y', 'id', 'x', 'iswap', 's', 'z', 'h', 'cz', 'sdg', 't', 'cx', 'ecr', 'tdg', 'cy', 'swap', 'sx', 'dcx', 'sxdg",
+  "AssertionError: {'ry'} not less than or equal to {'y', 'id', 'x', 'iswap', 's', 'z', 'h', 'cz', 'sdg', 't', 'cx', 'ecr', 'tdg', 'cy', 'swap', 'sx', 'dcx', 'sxdg",
+  "AssertionError: {'rz'} not less than or equal to {'y', 'id', 'x', 'iswap', 's', 'z', 'h', 'cz', 'sdg', 't', 'cx', 'ecr', 'tdg', 'cy', 'swap', 'sx', 'dcx', 'sxdg",
+  "AssertionError: {'p'} not less than or equal to {'y', 'id', 'x', 'iswap', 's', 'z', 'h', 'cz', 'sdg', 't', 'cx', 'ecr', 'tdg', 'cy', 'swap', 'sx', 'dcx', 'sxdg'"
+ ],
+ "kept": false,
+ "t": 75.3
+}

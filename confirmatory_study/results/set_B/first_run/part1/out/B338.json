@@ -1,0 +1,24 @@
+{
+ "id": "B338",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "built": true,
+ "t_build": 34.6,
+ "usual_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_02",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_commutative_circuit2",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_commutative_circuit3",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_fixed_rotation_accumulation",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_p_u1_2pi_accumulation_1",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_p_u1_2pi_accumulation_2",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_p_u1_2pi_accumulation_3",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_target_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_01_basis_gates___rz____sx____x___circuit_gate_t",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_07_basis_gates___u1____sx___circuit_gate_t",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_13_basis_gates___p____sx___circuit_gate_t"
+ ],
+ "usual_code": 1,
+ "usual_tail": "12 failed, 59 passed in 2.92s",
+ "kept": false,
+ "t": 38.7
+}

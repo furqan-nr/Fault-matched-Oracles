@@ -1,0 +1,24 @@
+{
+ "id": "B030",
+ "file": "crates/synthesis/src/diagonal.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 8.9,
+ "usual_new": [
+  "0,",
+  "0.6371455026245515,",
+  "3.455691608667969,",
+  "3.5357770366037564,",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_3__0__0__1__1_",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_5",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_6",
+  "test/python/circuit/library/test_diagonal.py::TestDiagonalGate::test_diag_gate_7"
+ ],
+ "usual_code": 1,
+ "usual_tail": "8 failed, 8 passed, 6 subtests passed in 11.18s",
+ "usual_why": [
+  "AssertionError: False is not true"
+ ],
+ "kept": false,
+ "t": 21.2
+}

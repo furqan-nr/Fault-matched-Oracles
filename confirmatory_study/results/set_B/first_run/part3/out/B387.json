@@ -1,0 +1,62 @@
+{
+ "id": "B387",
+ "file": "crates/transpiler/src/passes/optimize_clifford_t.rs",
+ "built": true,
+ "t_build": 10.4,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "18 passed in 12.70s",
+ "kept": true,
+ "strict_new": [
+  "test/python/transpiler/test_optimize_clifford_t.py::TestOptimizeCliffordT::test_combines_t_gates",
+  "test/python/transpiler/test_optimize_clifford_t.py::TestOptimizeCliffordT::test_non_clifford_t_gate_in_the_middle",
+  "test/python/transpiler/test_optimize_clifford_t.py::TestOptimizeCliffordT::test_non_clifford_t_gates"
+ ],
+ "strict_code": 1,
+ "strict_tail": "3 failed, 15 passed in 12.76s",
+ "frozen": {
+  "n": 500,
+  "crash": null,
+  "strict": 19,
+  "first_phase": 19,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 83,
+  "t": 1.7,
+  "judge": "phase",
+  "call": 0
+ },
+ "fuzz": {
+  "n": 500,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 500,
+  "t": 11.0
+ },
+ "retro": {
+  "n": 100,
+  "crash": null,
+  "strict": null,
+  "first_phase": null,
+  "usual": null,
+  "variant": null,
+  "whole": null,
+  "different": 0,
+  "errors": 0,
+  "first_error": null,
+  "inputs_run": 100,
+  "t": 18.2
+ },
+ "t": 68.3
+}

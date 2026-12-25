@@ -1,0 +1,23 @@
+{
+ "id": "B346",
+ "file": "crates/transpiler/src/passes/commutation_cancellation.rs",
+ "only_tests": false,
+ "built": true,
+ "t_build": 33.5,
+ "usual_new": [
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_02",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_global_phase_03",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_target_basis_01",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_06_basis_gates___rz____sx____x___circuit_gate_z",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_12_basis_gates___u1____sx___circuit_gate_z",
+  "test/python/transpiler/test_commutative_cancellation.py::TestCommutativeCancellation::test_zgate_accumulation_18_basis_gates___p____sx___circuit_gate_z"
+ ],
+ "usual_code": 1,
+ "usual_tail": "7 failed, 64 passed in 8.08s",
+ "usual_why": [
+  "RuntimeError: Angle for operation z is not defined"
+ ],
+ "kept": false,
+ "t": 42.7
+}

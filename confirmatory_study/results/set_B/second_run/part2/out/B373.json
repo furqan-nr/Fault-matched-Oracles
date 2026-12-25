@@ -1,0 +1,13 @@
+{
+ "id": "B373",
+ "file": "crates/transpiler/src/passes/litinski_transformation.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 33.1,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "171 passed in 12.92s",
+ "usual_why": [],
+ "kept": true,
+ "t": 47.4
+}

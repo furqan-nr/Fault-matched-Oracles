@@ -1,0 +1,1 @@
+{"usual": {"code": 1, "failed": ["test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_standard_gate_commutations"], "tail": "1 failed, 181 passed, 421 subtests passed in 3.51s"}, "strict": {"code": 0, "failed": [], "tail": "184 passed, 421 subtests passed in 37.79s"}, "t_tests": 43.00193524360657, "t_frozen": 3.1, "t_fuzz": 10.3, "t_retro": 16.0}

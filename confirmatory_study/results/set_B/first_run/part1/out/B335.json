@@ -1,0 +1,32 @@
+{
+ "id": "B335",
+ "file": "crates/transpiler/src/commutation_checker.rs",
+ "built": true,
+ "t_build": 11.1,
+ "usual_new": [
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_2q_pauli_rot_with_non_cached",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_annotated_operations_commute_with_unannotated",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_caching_positive_results",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_caching_store_and_lookup_with_non_overlapping_qubits",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_complex_gates",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_custom_gate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_custom_gate_caching",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_equal_annotated_operations_commute",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_pauli_based_with_matrix_1_evolution",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_pauli_based_with_matrix_2_pauli",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_pauli_based_with_matrix_3_rotation",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_01_RXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_02_RYGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_03_RZGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_04_PhaseGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_05_RXXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_06_RYYGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_07_RZZGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_08_RZXGate",
+  "test/python/circuit/test_commutation_checker.py::TestCommutationChecker::test_rotations_pi_multiples_09_CRXGate"
+ ],
+ "usual_code": 1,
+ "usual_tail": "92 failed, 165 passed, 346 subtests passed in 5.02s",
+ "kept": false,
+ "t": 17.3
+}

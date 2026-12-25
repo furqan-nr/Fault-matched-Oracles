@@ -1,0 +1,26 @@
+{
+ "id": "B007",
+ "file": "crates/synthesis/src/clifford/random_clifford.rs",
+ "built": true,
+ "t_build": 19.3,
+ "usual_new": [
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordGates::test_from_circuit_with_multiple_cliffords",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordGates::test_from_linear_function_compose",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordGates::test_from_permutation_compose",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_matrix_round_trip_2",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_matrix_round_trip_3",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_matrix_round_trip_4",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_operator_round_trip_2",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_operator_round_trip_3",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_from_operator_round_trip_4",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_instruction_name_2",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_instruction_name_3",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_instruction_name_4",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_instruction_name_5",
+  "test/python/quantum_info/operators/symplectic/test_clifford.py::TestCliffordOperators::test_visualize_does_not_throw_error"
+ ],
+ "usual_code": 1,
+ "usual_tail": "14 failed, 240 passed, 52 subtests passed in 7.34s",
+ "kept": false,
+ "t": 27.8
+}

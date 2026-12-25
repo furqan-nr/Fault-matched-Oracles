@@ -1,0 +1,32 @@
+{
+ "id": "B104",
+ "file": "crates/synthesis/src/euler_one_qubit_decomposer.rs",
+ "built": true,
+ "t_build": 10.2,
+ "usual_new": [
+  "kak_gate=\"Instruction(name='cx',",
+  "kak_gate=\"Instruction(name='cz',",
+  "kak_gate=\"Instruction(name='iswap',",
+  "kak_gate=\"Instruction(name='rxx',",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_01",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_02",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_03",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_04",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_05",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_06",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_07",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_08",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_09",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_10",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_11",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_12",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_13",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_14",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_15",
+  "test/python/synthesis/test_synthesis.py::TestEulerAngles1Q::test_euler_angles_1q_clifford_16"
+ ],
+ "usual_code": 1,
+ "usual_tail": "864 failed, 2638 passed, 648 subtests passed in 66.47s (0:01:06)",
+ "kept": false,
+ "t": 78.3
+}

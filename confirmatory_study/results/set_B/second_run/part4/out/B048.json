@@ -1,0 +1,13 @@
+{
+ "id": "B048",
+ "file": "crates/synthesis/src/discrete_basis/math.rs",
+ "only_tests": true,
+ "built": true,
+ "t_build": 20.3,
+ "usual_new": [],
+ "usual_code": 0,
+ "usual_tail": "32 passed, 52 subtests passed in 19.11s",
+ "usual_why": [],
+ "kept": true,
+ "t": 40.4
+}
