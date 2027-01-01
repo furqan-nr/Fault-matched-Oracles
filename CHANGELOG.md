@@ -1,4 +1,16 @@
-# Release 1.9.0 (2026-12-25)
+# Unreleased
+
+Added
+- `fourth_revision_study/`: fuzzer, upstream tests of the time, five input sets, wrong circuits at large width, seven real
+  tket fixes, second judge. `fifth_revision_study/`: two analyses of these rows. Each folder has a `check_results.py`.
+- `confirmatory_study/results/set_B/python_rerun/`: the 38 Python mutants on a clean build. All results are the same
+  (`NOTES_B_after.md`).
+
+Changed
+- `third_revision_study/check_results.py` and `test_suite/analyse4.py`: they run on Windows too, and the counts of the
+  mutants are checked against the rows. No row or result changed.
+
+# Release 1.9.0 (2026-12-25, DOI 10.5281/zenodo.25625970)
 
 Added
 - `confirmatory_study/results/`: all rows, scripts and results of the confirmatory study. The registered claim is not

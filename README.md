@@ -7,7 +7,7 @@ verification and evaluation script, the already-executed evidence each reported 
 and the environment/build protocol needed to rebuild any of it from source.
 
 - **Repository:** https://github.com/furqan-nr/Fault-matched-Oracles
-- **Archive (DOI):** [10.5281/zenodo.25587099](https://doi.org/10.5281/zenodo.25587099) (release v1.8.0). Release v1.7.0: [10.5281/zenodo.25577340](https://doi.org/10.5281/zenodo.25577340). Release v1.6.0: [10.5281/zenodo.25531961](https://doi.org/10.5281/zenodo.25531961). Release v1.4.0: [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
+- **Archive (DOI):** [10.5281/zenodo.25625970](https://doi.org/10.5281/zenodo.25625970) (release v1.9.0). Release v1.8.0: [10.5281/zenodo.25587099](https://doi.org/10.5281/zenodo.25587099). Release v1.7.0: [10.5281/zenodo.25577340](https://doi.org/10.5281/zenodo.25577340). Release v1.6.0: [10.5281/zenodo.25531961](https://doi.org/10.5281/zenodo.25531961). Release v1.4.0: [10.5281/zenodo.25476714](https://doi.org/10.5281/zenodo.25476714). Release v1.3.0: [10.5281/zenodo.25418668](https://doi.org/10.5281/zenodo.25418668). Release v1.2.1: [10.5281/zenodo.23279100](https://doi.org/10.5281/zenodo.23279100). The earlier release v1.1.1 is archived as [10.5281/zenodo.23245090](https://doi.org/10.5281/zenodo.23245090).
 - **License:** MIT (see `LICENSE`)
 
 This is a **companion, independent artifact** to the empirical prevalence study behind it
@@ -80,6 +80,11 @@ contract checker is an identity in Qiskit 2.x. See `ERRATUM_v1.2.1.md`.
   replication-rate figure cited for the transfer result). This is a curated subset, not the full
   mining corpus — the companion prevalence study's own repository is the authoritative source for
   the mining/coding evidence itself.
+
+## Added after release 1.9.0
+
+- `fourth_revision_study/` and `fifth_revision_study/` - the studies on the fuzzer, the upstream tests of the time, the five
+  input sets and wrong circuits at large width, and two later analyses of their rows. Start with the README of each folder.
 
 ## Release 1.9.0 additions
 

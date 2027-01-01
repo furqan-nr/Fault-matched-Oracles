@@ -1,0 +1,219 @@
+{
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_2_alternating_cnots": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_all_gates": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_01": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_02": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_03": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_global_phase_01": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_global_phase_02": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_basis_global_phase_03": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_cancellation_not_crossing_between_blocks": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_cancellation_not_crossing_block_boundary": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_cnot_cascade": [
+"passed",
+10,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_cnot_cascade1": [
+"passed",
+11,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_commutative_circuit1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_commutative_circuit2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_commutative_circuit3": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_consecutive_cnots": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_consecutive_cnots2": [
+"failed",
+3,
+0,
+[],
+"The two circuits are not equal."
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_control_bit_of_cnot": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_control_bit_of_cnot1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_control_bit_of_cnot2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_control_bit_of_cnot3": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_control_bit_of_cnot4": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_determinism": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_nested_control_flow": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_no_intransitive_cancellation": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_overloaded_standard_gate_name": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_simple_if_else": [
+"failed",
+1,
+0,
+[],
+"The two circuits are not equal."
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_target_basis_01": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_target_bit_of_cnot": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_target_bit_of_cnot1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_commutative_cancellation.py::TestCommutativeCancellation::test_target_bit_of_cnot2": [
+"passed",
+1,
+0,
+[],
+""
+]
+}

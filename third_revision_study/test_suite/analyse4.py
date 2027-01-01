@@ -2,7 +2,7 @@
 import os as _os; ROOT=_os.environ.get("FMO_ROOT") or _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),"../.."))  # repository root
 import json,glob,collections,statistics as st,csv
 D={}
-for f in glob.glob("res4/*.json"): k,a,q,_=f.split("/")[-1].split("."); D[k,a,q]={i.split("/")[-1]:v for i,v in json.load(open(f)).items()}
+for f in glob.glob("res4/*.json"): k,a,q,_=_os.path.basename(f).split("."); D[k,a,q]={i.split("/")[-1]:v for i,v in json.load(open(f)).items()}
 prim={r["k"]:r for r in json.load(open(ROOT+"/second_revision_study/suite/summary_primary.json"))}
 K=[k for k in prim]; miss=[(k,a,q) for k in K for a,q in(("A","none"),("A","phase"),("A","gate"),("B","none"),("B","phase"),("C","none"),("C","phase"),("D","none"),("D","phase")) if (k,a,q) not in D]; print("missing runs",miss)
 G=lambda k,a,q:D.get((k,a,q),{})

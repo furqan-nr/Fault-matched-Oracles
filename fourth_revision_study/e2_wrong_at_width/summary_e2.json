@@ -1,0 +1,394 @@
+{
+"none|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"none|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"none|16": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"none|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"none|32": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"none|64": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"none|96": {
+"cases": 30,
+"right": 28,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 2
+},
+"phase 0.3|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.3|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.3|16": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.3|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.3|32": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.3|64": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"phase 0.3|96": {
+"cases": 30,
+"right": 28,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 2
+},
+"phase 0.001|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.001|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.001|16": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.001|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.001|32": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"phase 0.001|64": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"phase 0.001|96": {
+"cases": 30,
+"right": 28,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 2
+},
+"rz 0.01|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz 0.01|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz 0.01|16": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"rz 0.01|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz 0.01|32": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"rz 0.01|64": {
+"cases": 30,
+"right": 27,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 3
+},
+"rz 0.01|96": {
+"cases": 30,
+"right": 26,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 4
+},
+"rz pi|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz pi|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz pi|16": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz pi|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"rz pi|32": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"rz pi|64": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"rz pi|96": {
+"cases": 30,
+"right": 26,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 4
+},
+"cx deleted|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"cx deleted|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"cx deleted|16": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"cx deleted|20": {
+"cases": 30,
+"right": 27,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 3
+},
+"cx deleted|32": {
+"cases": 30,
+"right": 26,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 4
+},
+"cx deleted|64": {
+"cases": 30,
+"right": 25,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 5
+},
+"cx deleted|96": {
+"cases": 30,
+"right": 24,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 6
+},
+"swap|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"swap|12": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"swap|16": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"swap|20": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"swap|32": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"swap|64": {
+"cases": 30,
+"right": 29,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 1
+},
+"swap|96": {
+"cases": 30,
+"right": 28,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 2
+},
+"one state|8": {
+"cases": 30,
+"right": 30,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 0
+},
+"one state|12": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+},
+"one state|16": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+},
+"one state|20": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+},
+"one state|32": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+},
+"one state|64": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+},
+"one state|96": {
+"cases": 30,
+"right": 0,
+"wrongly_accepted": 0,
+"other_label": 0,
+"no_verdict": 30
+}
+}

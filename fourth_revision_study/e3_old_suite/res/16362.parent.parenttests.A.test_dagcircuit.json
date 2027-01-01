@@ -1,0 +1,1290 @@
+{
+"test_dagcircuit.py::TestDagRegisters::test_add_qreg_creg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_add_qubits_invalid_clbits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_add_qubits_invalid_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_add_reg_bad_type": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_add_reg_duplicate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_add_reg_duplicate_name": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_adding_individual_bit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_dag_get_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_deepcopy_bit_locations_with_no_reg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_deepcopy_bit_locations_with_reg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_find_bit_missing": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_find_bit_with_classical_registers_and_standalone": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_find_bit_with_registers": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_find_bit_with_registers_and_standalone": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_pickle_bit_locations_with_no_reg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_pickle_bit_locations_with_reg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_raise_if_bits_already_present": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagRegisters::test_raise_if_bits_already_present_from_register": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_copy_empty_like": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_copy_empty_like_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_copy_empty_like_vars_captures": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_copy_empty_like_vars_drop": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_busy_clbit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_busy_creg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_clbit_with_control_flow": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_cregs_shared_bits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_idle_clbit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_idle_creg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_multi_reg_referenced_clbit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_referenced_clbit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_unknown_clbit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagWireRemoval::test_remove_unknown_creg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_back": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_determinism_1_front": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_determinism_2_back": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_duplicate_wires_1_front": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_duplicate_wires_2_back": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_expr_condition": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_expr_target": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_apply_operation_front": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagApplyOperation::test_edges": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_apply_operation_reject_invalid_qarg_carg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_classical_predecessors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_classical_successors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_collect_1q_runs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_collect_1q_runs_with_cx_in_middle": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_collect_1q_runs_with_parameterized_gate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_collect_runs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_nodes_on_wire": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_dag_nodes_on_wire_multiple_successors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_front_layer": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_get_gates_nodes": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_get_named_nodes": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_get_op_nodes_all": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_get_op_nodes_particular": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_is_predecessor": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_is_successor": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_node_representations": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_quantum_predecessors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_quantum_successors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_remove_non_op_node": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_remove_op_node": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_remove_op_node_longer": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_topological_nodes": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_topological_nodes_reversals": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_topological_op_nodes": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_topological_op_nodes_reversals": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagNodeSelection::test_two_q_gates": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagLayers::test_layers_basic": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagLayers::test_layers_maintains_order": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_depth": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_factors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_num_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_operations": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_size": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_circuit_width": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_default_metadata_value": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_separable_circuits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitProperties::test_separable_circuits_w_measurements": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitControlFlowProperties::test_circuit_depth": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitControlFlowProperties::test_circuit_num_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitControlFlowProperties::test_circuit_operations": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitControlFlowProperties::test_circuit_size": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitControlFlowProperties::test_circuit_width": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestCircuitSpecialCases::test_circuit_depth_with_repetition": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_boxop_neq": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_dag_eq": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_dag_neq_same_topology": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_dag_neq_topology": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_deepcopy_stretches": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_deepcopy_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_forbid_adding_conflicting_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_forbid_adding_nonstandalone_var": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_forbid_mixing_captures_inputs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_node_params_equal_unequal": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_pickle_stretches": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_pickle_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_present_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_semantic_expr": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_unitary_gate_eq": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_unitary_gate_variants_eq": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_wires_added_for_control_flow_captures": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_wires_added_for_simple_classical_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_wires_added_for_var_control_flow_condition": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagEquivalence::test_wires_added_for_var_control_flow_target": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_contract_var_use_to_nothing": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_raise_if_var_mismatch": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_circuit_one_back": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_circuit_one_front": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_circuit_one_middle": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_dag_if_else_expr": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_dag_if_else_expr_var": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_dag_switch_expr": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstitute::test_substitute_dag_vars": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_reject_replace_if_else_op_with_other_resources_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_reject_replace_if_else_op_with_other_resources_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_reject_replace_switch_with_other_resources_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_reject_replace_switch_with_other_resources_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_if_else_op_with_another_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_if_else_op_with_another_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_store_standalone_var_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_store_standalone_var_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_switch_case_standalone_var_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_switch_case_standalone_var_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_switch_with_another_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_replace_switch_with_another_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_substituting_io_node_raises_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_substituting_io_node_raises_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_substituting_node_preserves_parents_children_1_True": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_substituting_node_preserves_parents_children_2_False": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagSubstituteNode::test_substituting_node_with_wrong_width_node_raises": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_contract_stores": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_cycle_check": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_empty": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_invalid_replacement_size": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_replace_control_flow_block": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestReplaceBlock::test_single_node_block": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_depth": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_depth1": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_depth2": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_depth3": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_depth_empty": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_factors": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_idle_wires": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_num_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_operations": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_size": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagProperties::test_dag_width": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_1q_swap_fully_connected": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_2q_swap_fully_connected": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_2q_swap_non_connected_raises": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_2q_swap_partially_connected": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_2q_swap_partially_connected_pre_spectators": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_2q_swap_partially_connected_prepost_spectators": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestSwapNodes::test_4q_swap_partially_connected": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_barriers": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_empty_circuit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_invalid_qubit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_measure": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_more_barriers": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_no_neighbor": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_causal_cone_regular_circuit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDagCausalCone::test_reconvergent_paths": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDAGMakePhysical::test_0q_with_classical": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDAGMakePhysical::test_after_substitution": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDAGMakePhysical::test_basic": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestDAGMakePhysical::test_empty": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_deterministic_circuit": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_matching_stretches": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_clbits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_cregs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_global_phase": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_node_order": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_qregs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_qubits": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_stretch_names": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_stretch_orders": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_stretch_uuids": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_vars_names": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_vars_storage": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_vars_types": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_vars_uuid": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_mismatch_with_node_removal": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_dagcircuit.py::TestStructurallyEqual::test_name_does_not_matter": [
+"passed",
+0,
+0,
+[],
+""
+]
+}

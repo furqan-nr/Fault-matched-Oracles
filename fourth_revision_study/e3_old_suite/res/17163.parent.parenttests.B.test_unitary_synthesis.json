@@ -1,0 +1,730 @@
+{
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_coupling_map_transpile_1_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_coupling_map_transpile_2_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_coupling_map_transpile_3_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_default_does_not_fail_on_no_syntheses": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_empty_basis_gates": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_if_simple": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_nested_control_flow": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_1___u3____cx__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_2___u1____u2____u3____cx__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_3___ry____rz____rxx__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_4___rx____rz____rzz__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_5___rx____rz____iswap__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_6___u3____rx____rz____cz____iswap__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_no_panic_on_parametervector_phase_7___rx____rz____cz____rzz__": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_one_qubit_clifford_t_synthesis": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_qv_natural": [
+"passed",
+22,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_synth_gates_to_basis_1___unitary__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_synth_gates_to_basis_2___rz__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_natural_direction_true_gate_length_raises": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_pulse_optimal_none_no_raise": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_pulse_optimal_none_optimal": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_pulse_optimal_true_raises": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_not_pulse_optimal": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_1___u3____cx__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_2___u1____u2____u3____cx__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_3___ry____rz____rxx__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_4___rx____rz____rzz__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_5___rx____rz____iswap__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_6___u3____rx____rz____cz____iswap__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_basis_7___rx____rz____cz____rzz__": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_directional_cx_from_coupling_map_1_True": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_directional_cx_from_coupling_map_2_False": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisBasisGates::test_two_qubit_synthesis_to_directional_cx_from_coupling_map_3_None": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_3q_measure_all": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_3q_series": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_3q_with_measure": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_approximate_synthesis": [
+"passed",
+7,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_approximation_controlled": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_controlled_basis_1_opt_level_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_controlled_basis_2_opt_level_1": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_controlled_basis_3_opt_level_2": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_controlled_basis_4_opt_level_3": [
+"passed",
+8,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_1_opt_level_0_bidirectional_True": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_2_opt_level_0_bidirectional_False": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_3_opt_level_1_bidirectional_True": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_4_opt_level_1_bidirectional_False": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_5_opt_level_2_bidirectional_True": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_6_opt_level_2_bidirectional_False": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_7_opt_level_3_bidirectional_True": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_map_transpile_with_backendv2_8_opt_level_3_bidirectional_False": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_1_opt_level_0_bidirectional_True": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_2_opt_level_0_bidirectional_False": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_3_opt_level_1_bidirectional_True": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_4_opt_level_1_bidirectional_False": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_5_opt_level_2_bidirectional_True": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_6_opt_level_2_bidirectional_False": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_7_opt_level_3_bidirectional_True": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_coupling_unequal_duration_with_backendv2_8_opt_level_3_bidirectional_False": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_custom_parameterized_gate_in_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_custom_parameterized_gate_in_target_skips": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_determinism": [
+"passed",
+20,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_determinism_parallelism": [
+"passed",
+10,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_fractional_cx_with_backendv2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_iswap_no_cx_synthesis_succeeds": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_mapping_control_flow": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_non_overlapping_kak_gates_with_backendv2_1_opt_level_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_non_overlapping_kak_gates_with_backendv2_2_opt_level_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_non_overlapping_kak_gates_with_backendv2_3_opt_level_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_non_overlapping_kak_gates_with_backendv2_4_opt_level_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_backend_1___rx____ry____rxx__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_backend_2___rx____rz____rzz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_backend_3___rx____rz____rzz____cz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_01": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_02": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_03": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_04": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_05": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_06": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_07": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_08": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_09": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_10": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_11": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_parameterized_basis_gate_in_target_12": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_problematic_unitary": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_qsd_1_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_qsd_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_qsd_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_reverse_direction_1_opt_level_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_reverse_direction_2_opt_level_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_reverse_direction_3_opt_level_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_reverse_direction_4_opt_level_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_single_qubit_identity_with_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_single_qubit_with_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_target_with_global_gates": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_natural_direction_true_duration_fallback_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_multiple_registers_target_1_True": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_multiple_registers_target_2_False": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_target_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_target_2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_target_3": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_two_qubit_synthesis_to_directional_cx_target_4": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_unitary_synthesis_custom_gate_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_unitary_synthesis.py::TestUnitarySynthesisTarget::test_unitary_synthesis_with_ideal_and_variable_width_ops": [
+"passed",
+1,
+0,
+[],
+""
+]
+}

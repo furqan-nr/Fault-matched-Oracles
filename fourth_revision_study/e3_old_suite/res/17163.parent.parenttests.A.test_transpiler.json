@@ -1,0 +1,2718 @@
+{
+"test_transpiler.py::TestTranspile::test_already_mapped_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_already_mapped_via_layout": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_approximation_degree": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_approximation_degree_invalid": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_2_1": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_input_preserved_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_input_preserved_2_1": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_input_preserved_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_barrier_not_output_input_preserved_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_basis_subset": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_reduces_1q_gate_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_reduces_1q_gate_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_reduces_1q_gate_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_runs_for_non_cx_bases_1___cx____u3__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_runs_for_non_cx_bases_2___cz____u3__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_runs_for_non_cx_bases_3___cz____rx____rz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_runs_for_non_cx_bases_4___rxx____rx____ry__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_block_collection_runs_for_non_cx_bases_5___iswap____rx____rz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_failed_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_failed_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_failed_3_2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ccx_routing_method_none_failed_4_3": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_check_circuit_width": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_1__0__1_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_2__0__16_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_3__1__1_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_4__1__16_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_5__2__1_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_6__2__16_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_7__3__1_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_8__3__16_": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_duration_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_duration_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_duration_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_duration_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_stretch_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_stretch_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_stretch_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_circuit_with_delay_expr_stretch_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_custom_dt_preserves_properties": [
+"passed",
+7,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_cx_can_target_ms_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_cx_can_target_ms_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_cx_can_target_ms_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_cx_can_target_ms_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_converts_expr_to_dt": [
+"passed",
+7,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_converts_expr_to_dt_with_rounding": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_converts_to_dt": [
+"passed",
+7,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_converts_to_seconds": [
+"passed",
+10,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_expr_evaluation_dt": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_expr_evaluation_dt_without_target_dt": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_delay_expr_evaluation_seconds": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_do_not_run_elide_permutations_no_routing": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_do_not_run_gatedirection_with_symmetric_cm": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_empty_transpilation": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_final_measurement_barrier_for_devices": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_hadamard_to_rot_gates": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_init_resets_kept_preset_passmanagers_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_init_resets_kept_preset_passmanagers_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_init_resets_kept_preset_passmanagers_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_init_resets_kept_preset_passmanagers_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_loose_qubits_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_loose_qubits_2_1": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_loose_qubits_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_loose_qubits_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_overlapping_qubits_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_overlapping_qubits_2_1": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_overlapping_qubits_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initial_layout_with_overlapping_qubits_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initialize_FakeMelbourne": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initialize_reset_is_not_removed_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initialize_reset_is_not_removed_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initialize_reset_is_not_removed_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_initialize_reset_is_not_removed_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_mapping_multi_qreg": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_measure_doesnt_unroll_ms_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_measure_doesnt_unroll_ms_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_measure_doesnt_unroll_ms_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_measure_doesnt_unroll_ms_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_move_measurements": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_can_target_ms_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_can_target_ms_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_can_target_ms_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_can_target_ms_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_unrolls_to_cx_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_unrolls_to_cx_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_unrolls_to_cx_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_ms_unrolls_to_cx_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_cancelling_around_box_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_cancelling_around_box_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_cancelling_around_box_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_cancelling_around_box_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_box_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_box_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_box_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_box_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_routed_box_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_routed_box_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_routed_box_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_contraction_of_wires_in_routed_box_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_infinite_loop_1_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_infinite_loop_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_no_infinite_loop_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_non_standard_basis": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_num_processes_kwarg_concurrent_default_1_0": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_num_processes_kwarg_concurrent_default_2_1": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_num_processes_kwarg_concurrent_default_3_2": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_num_processes_kwarg_concurrent_default_4_3": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_optimize_decomposition_around_control_flow_1_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_optimize_decomposition_around_control_flow_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_optimize_decomposition_around_control_flow_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_optimize_ecr_basis": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_optimize_to_nothing": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_parameter_expression_circuit_for_device": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_parameter_expression_circuit_for_simulator": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_parameterized_circuit_for_device": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_parameterized_circuit_for_simulator": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_parse_seed_transpiler_from_env_var": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_pass_manager_empty": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_pass_manager_none": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_01": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_02": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_03": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_04": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_05": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_06": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_07": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_08": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_09": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_10": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_11": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_12": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_13": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_14": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_15": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_paulis_to_constrained_1q_basis_16": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_rejects_mixed_units_delay_expr_without_target_dt": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_rejects_mixed_units_delay_without_target_dt": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_rejects_negative_delay_expr": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_reuse_on_differing_circuits_1_0": [
+"passed",
+18,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_reuse_on_differing_circuits_2_1": [
+"passed",
+18,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_reuse_on_differing_circuits_3_2": [
+"passed",
+18,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_reuse_on_differing_circuits_4_3": [
+"passed",
+18,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_backend_v2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_dt_constraints": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_instruction_constraints": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_instruction_constraints_backend": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_1__0___alap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_2__0___asap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_3__1___alap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_4__1___asap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_5__2___alap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_6__2___asap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_7__3___alap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_scheduling_with_delay_stretch_fails_8__3___asap__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_single_qubit_circuit_deterministic_output_1_0": [
+"passed",
+20,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_single_qubit_circuit_deterministic_output_2_1": [
+"passed",
+20,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_single_qubit_circuit_deterministic_output_3_2": [
+"passed",
+20,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_single_qubit_circuit_deterministic_output_4_3": [
+"passed",
+20,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_4": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_5": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_6": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_7": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_stretch_integration_with_alignment_8": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_gates_outside_basis_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_gates_outside_basis_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_gates_outside_basis_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_gates_outside_basis_4_3": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_single_qubit_gates_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_single_qubit_gates_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_single_qubit_gates_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_synthesis_translation_method_with_single_qubit_gates_4_3": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_as_positional_backend_arg_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_as_positional_backend_arg_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_as_positional_backend_arg_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_as_positional_backend_arg_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_as_positional_backend_arg_conflicts_with_target_kwarg": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_ideal_gates_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_ideal_gates_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_ideal_gates_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_target_ideal_gates_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translate_ecr_basis_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translate_ecr_basis_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translate_ecr_basis_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translate_ecr_basis_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_01": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_02": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_03": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_04": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_05": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_06": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_07": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_08": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_09": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_10": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_11": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_translation_method_synthesis_12": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_3": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_4": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_with_backend_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_with_backend_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_with_backend_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_annotated_ops_with_backend_4": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_basis_gates_no_backend_no_coupling_map": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_bell": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_bell_discrete_basis": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_circuits_diff_registers": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_control_flow_no_backend_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_control_flow_no_backend_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_control_flow_no_backend_3_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_control_flow_no_backend_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_identity_circuit_no_target_1_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_identity_circuit_no_target_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_identity_circuit_no_target_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_non_adjacent_layout": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_one": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_optional_registers_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_optional_registers_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_optional_registers_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_optional_registers_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_preserves_circuit_metadata_1_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_preserves_circuit_metadata_2_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_preserves_circuit_metadata_3_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_preserves_circuit_metadata_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_qft_grid": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_singleton": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_two": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_with_custom_control_flow_target_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_with_custom_control_flow_target_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_with_custom_control_flow_target_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpile_with_custom_control_flow_target_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_transpiler_layout_from_intlist": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspile::test_wrong_initial_layout": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_annotations_survive_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_annotations_survive_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_annotations_survive_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_annotations_survive_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_final_layout_combined_correctly_1_sabre": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_final_layout_combined_correctly_2_lookahead": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_final_layout_combined_correctly_3_basic": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_expr_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_expr_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_expr_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_control_flow_expr_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_standalone_var_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_standalone_var_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_standalone_var_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qasm3_output_standalone_var_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_expr_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_expr_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_expr_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_control_flow_expr_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_standalone_var_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_standalone_var_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_standalone_var_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_qpy_roundtrip_standalone_var_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_transpile_final_layout_updated_with_post_layout": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_transpile_target_no_measurement_error_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_transpile_target_no_measurement_error_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_transpile_target_no_measurement_error_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestPostTranspileIntegration::test_transpile_target_no_measurement_error_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestLogTranspile::test_transpile_log_time": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileCustomPM::test_custom_multiple_circuits": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_angle_bounds_respected_1_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_angle_bounds_respected_2_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_angle_bounds_respected_3_2": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_angle_bounds_respected_4_3": [
+"passed",
+8,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_basis_gates_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_basis_gates_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_basis_gates_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_basis_gates_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_coupling_map_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_coupling_map_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_coupling_map_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_backendv2_and_coupling_map_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_dispatch_1_0": [
+"passed",
+30,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_dispatch_2_1": [
+"passed",
+30,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_dispatch_3_2": [
+"passed",
+30,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_dispatch_4_3": [
+"passed",
+30,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_multiprocessing_1_0": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_multiprocessing_2_1": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_multiprocessing_3_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_multiprocessing_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_num_processes_kwarg_1_0": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_num_processes_kwarg_2_1": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_num_processes_kwarg_3_2": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_num_processes_kwarg_4_3": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_with_target_1_0": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_with_target_2_1": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_with_target_3_2": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_parallel_with_target_4_3": [
+"passed",
+6,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileParallel::test_transpile_with_multiple_coupling_maps": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_barrier_no_leak_disjoint_connectivity_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_barrier_no_leak_disjoint_connectivity_2_1": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_barrier_no_leak_disjoint_connectivity_3_2": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_barrier_no_leak_disjoint_connectivity_4_3": [
+"passed",
+4,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_dense_layout_1_sabre": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_dense_layout_2_basic": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_basic_connected_circuit_dense_layout_3_lookahead": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_chained_data_dependency_1_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_chained_data_dependency_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_chained_data_dependency_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_disjoint_control_flow": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_disjoint_control_flow_shared_classical": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_reverse_index_1_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_reverse_index_2_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_shared_classical_between_components_condition_large_to_small_reverse_index_3_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_six_component_circuit_1_2": [
+"skipped",
+0,
+0,
+[],
+"Skipping slow tests"
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_six_component_circuit_2_3": [
+"skipped",
+0,
+0,
+[],
+"Skipping slow tests"
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_six_component_circuit_dense_layout_1_sabre": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_six_component_circuit_dense_layout_2_basic": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_six_component_circuit_level_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_does_not_affect_backend_coupling_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_does_not_affect_backend_coupling_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_does_not_affect_backend_coupling_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_does_not_affect_backend_coupling_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_4": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_5": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_6": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_7": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_delays_with_scheduling_8": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_2_1": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_3_2": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_4_3": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_disconnected_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_disconnected_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_disconnected_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_circuit_too_large_disconnected_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_with_routing_1_0": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_with_routing_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_with_routing_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_transpile_target_with_qubits_without_ops_with_routing_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_1_0": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_2_1": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_3_2": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_4_3": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_dense_layout_1_sabre": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_dense_layout_2_basic": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_invalid_layout_1_sabre": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_invalid_layout_2_basic": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_transpiler.py::TestTranspileMultiChipTarget::test_triple_circuit_invalid_layout_3_lookahead": [
+"passed",
+1,
+0,
+[],
+""
+]
+}

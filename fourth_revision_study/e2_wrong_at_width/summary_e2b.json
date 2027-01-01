@@ -1,0 +1,374 @@
+{
+"none|1e-08|8": {
+"accept": 30
+},
+"none|1e-08|12": {
+"accept": 30
+},
+"none|1e-08|16": {
+"accept": 30
+},
+"none|1e-08|20": {
+"accept": 30
+},
+"none|1e-08|32": {
+"accept": 30
+},
+"none|1e-08|64": {
+"accept": 29,
+"no_information": 1
+},
+"none|1e-08|96": {
+"accept": 28,
+"no_information": 1,
+"stopped": 1
+},
+"none|1e-12|8": {
+"accept": 30
+},
+"none|1e-12|12": {
+"accept": 30
+},
+"none|1e-12|16": {
+"accept": 30
+},
+"none|1e-12|20": {
+"accept": 30
+},
+"none|1e-12|32": {
+"accept": 30
+},
+"none|1e-12|64": {
+"accept": 29,
+"no_information": 1
+},
+"none|1e-12|96": {
+"accept": 28,
+"no_information": 1,
+"stopped": 1
+},
+"none|0|8": {
+"accept": 4,
+"phase": 26
+},
+"none|0|12": {
+"accept": 2,
+"phase": 28
+},
+"none|0|16": {
+"accept": 4,
+"phase": 26
+},
+"none|0|20": {
+"accept": 2,
+"phase": 28
+},
+"none|0|32": {
+"accept": 5,
+"phase": 24,
+"semantic_or_layout": 1
+},
+"none|0|64": {
+"accept": 4,
+"phase": 25,
+"no_information": 1
+},
+"none|0|96": {
+"accept": 3,
+"phase": 25,
+"no_information": 1,
+"stopped": 1
+},
+"phase 0.3|1e-08|8": {
+"phase": 30
+},
+"phase 0.3|1e-08|12": {
+"phase": 30
+},
+"phase 0.3|1e-08|16": {
+"phase": 30
+},
+"phase 0.3|1e-08|20": {
+"phase": 30
+},
+"phase 0.3|1e-08|32": {
+"phase": 30
+},
+"phase 0.3|1e-08|64": {
+"phase": 29,
+"no_information": 1
+},
+"phase 0.3|1e-08|96": {
+"phase": 28,
+"no_information": 1,
+"stopped": 1
+},
+"phase 0.3|1e-12|8": {
+"phase": 30
+},
+"phase 0.3|1e-12|12": {
+"phase": 30
+},
+"phase 0.3|1e-12|16": {
+"phase": 30
+},
+"phase 0.3|1e-12|20": {
+"phase": 30
+},
+"phase 0.3|1e-12|32": {
+"phase": 30
+},
+"phase 0.3|1e-12|64": {
+"phase": 29,
+"no_information": 1
+},
+"phase 0.3|1e-12|96": {
+"phase": 28,
+"no_information": 2
+},
+"phase 0.3|0|8": {
+"semantic_or_layout": 28,
+"phase": 2
+},
+"phase 0.3|0|12": {
+"semantic_or_layout": 26,
+"phase": 4
+},
+"phase 0.3|0|16": {
+"semantic_or_layout": 28,
+"phase": 2
+},
+"phase 0.3|0|20": {
+"semantic_or_layout": 28,
+"phase": 2
+},
+"phase 0.3|0|32": {
+"semantic_or_layout": 28,
+"phase": 2
+},
+"phase 0.3|0|64": {
+"semantic_or_layout": 27,
+"phase": 2,
+"no_information": 1
+},
+"phase 0.3|0|96": {
+"semantic_or_layout": 25,
+"no_information": 3,
+"phase": 2
+},
+"rz 0.01|1e-08|8": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-08|12": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-08|16": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|1e-08|20": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-08|32": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|1e-08|64": {
+"semantic_or_layout": 27,
+"no_information": 3
+},
+"rz 0.01|1e-08|96": {
+"semantic_or_layout": 25,
+"no_information": 5
+},
+"rz 0.01|1e-12|8": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-12|12": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-12|16": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|1e-12|20": {
+"semantic_or_layout": 30
+},
+"rz 0.01|1e-12|32": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|1e-12|64": {
+"semantic_or_layout": 27,
+"no_information": 3
+},
+"rz 0.01|1e-12|96": {
+"semantic_or_layout": 26,
+"no_information": 4
+},
+"rz 0.01|0|8": {
+"semantic_or_layout": 30
+},
+"rz 0.01|0|12": {
+"semantic_or_layout": 30
+},
+"rz 0.01|0|16": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|0|20": {
+"semantic_or_layout": 30
+},
+"rz 0.01|0|32": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"rz 0.01|0|64": {
+"semantic_or_layout": 27,
+"no_information": 3
+},
+"rz 0.01|0|96": {
+"semantic_or_layout": 26,
+"no_information": 4
+},
+"one state pi|1e-08|8": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-08|12": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-08|16": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-08|20": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-08|32": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-08|64": {
+"accept": 29,
+"no_information": 1
+},
+"one state pi|1e-08|96": {
+"accept": 28,
+"stopped": 1,
+"no_information": 1
+},
+"one state pi|1e-12|8": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-12|12": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-12|16": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-12|20": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-12|32": {
+"semantic_or_layout": 30
+},
+"one state pi|1e-12|64": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"one state pi|1e-12|96": {
+"accept": 28,
+"no_information": 2
+},
+"one state pi|0|8": {
+"semantic_or_layout": 30
+},
+"one state pi|0|12": {
+"semantic_or_layout": 30
+},
+"one state pi|0|16": {
+"semantic_or_layout": 30
+},
+"one state pi|0|20": {
+"semantic_or_layout": 30
+},
+"one state pi|0|32": {
+"semantic_or_layout": 30
+},
+"one state pi|0|64": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"one state pi|0|96": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"one state 0.01|1e-08|8": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-08|12": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-08|16": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-08|20": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-08|32": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-08|64": {
+"accept": 29,
+"no_information": 1
+},
+"one state 0.01|1e-08|96": {
+"accept": 28,
+"no_information": 2
+},
+"one state 0.01|1e-12|8": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-12|12": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-12|16": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-12|20": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-12|32": {
+"semantic_or_layout": 30
+},
+"one state 0.01|1e-12|64": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"one state 0.01|1e-12|96": {
+"accept": 28,
+"no_information": 2
+},
+"one state 0.01|0|8": {
+"semantic_or_layout": 30
+},
+"one state 0.01|0|12": {
+"semantic_or_layout": 30
+},
+"one state 0.01|0|16": {
+"semantic_or_layout": 30
+},
+"one state 0.01|0|20": {
+"semantic_or_layout": 30
+},
+"one state 0.01|0|32": {
+"semantic_or_layout": 30
+},
+"one state 0.01|0|64": {
+"semantic_or_layout": 29,
+"no_information": 1
+},
+"one state 0.01|0|96": {
+"semantic_or_layout": 28,
+"stopped": 1,
+"no_information": 1
+}
+}

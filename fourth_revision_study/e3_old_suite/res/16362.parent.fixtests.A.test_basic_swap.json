@@ -1,0 +1,97 @@
+{
+"test_basic_swap.py::TestBasicSwap::test_a_single_swap": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_a_single_swap_bigger_cm": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_a_single_swap_with_target": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_fake_run": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_far_swap": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_far_swap_with_gate_the_back": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_far_swap_with_gate_the_front": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_far_swap_with_gate_the_middle": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_keep_layout": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_preserves_global_phase": [
+"failed",
+1,
+1,
+[
+1.5
+],
+"2.0 != 0.5"
+],
+"test_basic_swap.py::TestBasicSwap::test_preserves_global_phase_when_swaps_inserted": [
+"failed",
+1,
+1,
+[
+0.5
+],
+"1.0 != 0.5"
+],
+"test_basic_swap.py::TestBasicSwap::test_trivial_case": [
+"passed",
+1,
+0,
+[],
+""
+],
+"test_basic_swap.py::TestBasicSwap::test_trivial_in_same_layer": [
+"passed",
+1,
+0,
+[],
+""
+]
+}

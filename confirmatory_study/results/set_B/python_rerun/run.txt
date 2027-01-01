@@ -1,0 +1,46 @@
+reference qiskit/transpiler/passes/basis/decompose.py {'t_tests': 4.35986590385437, 't_frozen': 2.4, 't_fuzz': 5.8, 't_retro': 10.2} 22 passed in 2.55s
+reference qiskit/transpiler/passes/optimization/optimize_1q_gates.py {'t_tests': 4.262636184692383, 't_frozen': 3.7, 't_fuzz': 7.1, 't_retro': 10.7} 32 passed in 2.53s
+reference qiskit/transpiler/passes/optimization/optimize_annotated.py {'t_tests': 4.569538831710815, 't_frozen': 2.7, 't_fuzz': 7.1, 't_retro': 11.5} 14 passed, 4 subtests passed in 2.68s
+reference qiskit/transpiler/passes/routing/commuting_2q_gate_routing/commuting_2q_gate_router.py {'t_tests': 7.640336990356445, 't_frozen': 1.5, 't_fuzz': 5.7, 't_retro': 10.3} 21 passed in 5.77s
+reference qiskit/transpiler/passes/scheduling/padding/dynamical_decoupling.py {'t_tests': 4.271693229675293, 't_frozen': 7.2, 't_fuzz': 14.4, 't_retro': 6.7} 15 passed in 2.60s
+reference qiskit/transpiler/passes/synthesis/hls_plugins.py {'t_tests': 10.78742241859436, 't_frozen': 3.2, 't_fuzz': 6.6, 't_retro': 9.2} 224 passed, 80 subtests passed in 6.69s
+reference qiskit/transpiler/passes/utils/unroll_forloops.py {'t_tests': 4.346341609954834, 't_frozen': 1.6, 't_fuzz': 6.6, 't_retro': 10.1} 8 passed in 2.58s
+B445 decompose.py built kept strict 1 2.0 17.7
+B446 optimize_1q_gates.py built kept strict 8 0.5 17.5
+B447 optimize_1q_gates.py built kept strict 8 0.5 17.8
+B448 optimize_1q_gates.py built   0.6 3.9
+B449 optimize_1q_gates.py built   0.7 5.4
+B450 optimize_annotated.py built kept strict None 0.8 30.6
+B451 optimize_annotated.py built kept strict None 0.6 29.5
+B452 optimize_annotated.py built kept strict None 0.6 26.5
+B453 optimize_annotated.py built kept strict None 0.5 29.8
+B454 commuting_2q_gate_router.py built kept strict 0 0.6 17.9
+B455 commuting_2q_gate_router.py built kept strict 0 0.6 17.8
+B456 commuting_2q_gate_router.py built kept strict None 0.6 24.0
+B457 commuting_2q_gate_router.py built kept strict None 0.6 24.1
+B458 dynamical_decoupling.py built   0.6 4.2
+B459 dynamical_decoupling.py built   0.5 4.0
+B460 dynamical_decoupling.py built   0.5 4.1
+B461 dynamical_decoupling.py built   0.5 3.8
+B462 dynamical_decoupling.py built   0.6 3.8
+B463 dynamical_decoupling.py built   0.6 4.1
+B464 dynamical_decoupling.py built   0.5 3.7
+B465 dynamical_decoupling.py built kept strict 1 0.5 7.3
+B466 dynamical_decoupling.py built kept strict 1 0.5 7.5
+B467 dynamical_decoupling.py built   0.5 3.9
+B468 dynamical_decoupling.py built kept strict None 0.5 26.3
+B469 hls_plugins.py built   0.6 6.7
+B470 hls_plugins.py built   0.6 6.5
+B471 hls_plugins.py built kept strict None 0.6 30.1
+B472 hls_plugins.py built   0.6 6.1
+B473 hls_plugins.py built   0.6 5.8
+B474 hls_plugins.py built   0.6 6.2
+B475 hls_plugins.py built   0.6 6.4
+B476 hls_plugins.py built   0.6 6.1
+B477 hls_plugins.py built kept strict None 0.6 29.7
+B478 hls_plugins.py built kept strict None 0.6 30.0
+B479 hls_plugins.py built kept strict None 0.6 29.5
+B480 hls_plugins.py built kept strict None 0.6 28.8
+B481 unroll_forloops.py built kept strict None 0.5 22.1
+B482 unroll_forloops.py built kept strict None 0.5 22.8
+done 38 of 38

@@ -1,0 +1,369 @@
+{
+ "E-7": {
+  "R0|20": {
+   "batches": 25,
+   "all_faults": 0,
+   "faults_per_batch": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "R0|50": {
+   "batches": 10,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    2,
+    1,
+    1
+   ]
+  },
+  "R0|100": {
+   "batches": 5,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  "R0|250": {
+   "batches": 2,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3,
+    3
+   ]
+  },
+  "R0|500": {
+   "batches": 1,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3
+   ]
+  },
+  "R1|20": {
+   "batches": 25,
+   "all_faults": 0,
+   "faults_per_batch": [
+    2,
+    3,
+    3,
+    3,
+    1,
+    2,
+    1,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    1,
+    1,
+    3,
+    4,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  "R1|50": {
+   "batches": 10,
+   "all_faults": 1,
+   "faults_per_batch": [
+    3,
+    3,
+    2,
+    4,
+    3,
+    5,
+    3,
+    4,
+    2,
+    2
+   ]
+  },
+  "R1|100": {
+   "batches": 5,
+   "all_faults": 2,
+   "faults_per_batch": [
+    3,
+    5,
+    5,
+    4,
+    3
+   ]
+  },
+  "R1|250": {
+   "batches": 2,
+   "all_faults": 2,
+   "faults_per_batch": [
+    5,
+    5
+   ]
+  },
+  "R1|500": {
+   "batches": 1,
+   "all_faults": 1,
+   "faults_per_batch": [
+    5
+   ]
+  },
+  "R2|20": {
+   "batches": 25,
+   "all_faults": 1,
+   "faults_per_batch": [
+    2,
+    5,
+    3,
+    3,
+    2,
+    2,
+    1,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    1,
+    1,
+    4,
+    4,
+    2,
+    2,
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  "R2|50": {
+   "batches": 10,
+   "all_faults": 3,
+   "faults_per_batch": [
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3,
+    5,
+    2,
+    3
+   ]
+  },
+  "R2|100": {
+   "batches": 5,
+   "all_faults": 4,
+   "faults_per_batch": [
+    5,
+    5,
+    5,
+    5,
+    3
+   ]
+  },
+  "R2|250": {
+   "batches": 2,
+   "all_faults": 2,
+   "faults_per_batch": [
+    5,
+    5
+   ]
+  },
+  "R2|500": {
+   "batches": 1,
+   "all_faults": 1,
+   "faults_per_batch": [
+    5
+   ]
+  },
+  "F0|20": {
+   "batches": 25,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ]
+  },
+  "F0|50": {
+   "batches": 10,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "F0|100": {
+   "batches": 5,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "F0|250": {
+   "batches": 2,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1,
+    1
+   ]
+  },
+  "F0|500": {
+   "batches": 1,
+   "all_faults": 0,
+   "faults_per_batch": [
+    1
+   ]
+  },
+  "F1|20": {
+   "batches": 25,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    3
+   ]
+  },
+  "F1|50": {
+   "batches": 10,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "F1|100": {
+   "batches": 5,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "F1|250": {
+   "batches": 2,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3,
+    3
+   ]
+  },
+  "F1|500": {
+   "batches": 1,
+   "all_faults": 0,
+   "faults_per_batch": [
+    3
+   ]
+  }
+ }
+}

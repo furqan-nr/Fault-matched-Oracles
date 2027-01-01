@@ -1,0 +1,5 @@
+all passes: passes 44 tests 1445 phase 1026 (71.0%, 56.4 to 83.0) gate 1180 (81.7%, 70.5 to 90.1) gap 10.7 points (4.1 to 21.1); share of draws with gap<=0 0.0000
+without Optimize1qGatesDecomposition: passes 43 tests 1358 phase 1004 (73.9%, 60.3 to 84.8) gate 1094 (80.6%, 68.9 to 89.5) gap 6.6 points (3.4 to 11.0); share of draws with gap<=0 0.0000
+leave one pass out: gap from 6.6 (Optimize1qGatesDecomposition) to 12.7 (TwoQubitPeepholeOptimization)
+Optimize1qGatesDecomposition ('Optimize1qGatesDecomposition', 87, 22, 86) share of the gap 42%
+passes with a positive, zero, negative gap 21 19 4

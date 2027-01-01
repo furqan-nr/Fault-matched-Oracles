@@ -1,0 +1,12 @@
+6b87a21fae3bdb8f5215b2a469333e8e92004f93b13381eec1603f671e319aec  ./e1_fuzzer/PROTOCOL_E1.md
+d2cb759d373bdd64ecd1d9727919a8bdad488ac2c01daf51d32bb72492397c05  ./e2_wrong_at_width/PROTOCOL_E2.md
+0a26632c503bf9105c329ce24bd2748b9305290b50210a2a544abd85d708065a  ./e3_old_suite/PROTOCOL_E3.md
+12dbce41282913055c7fb7c09f61650b98005931d25d2172687d5c584ffb8eb2  ./e4_tket_real_faults/PROTOCOL_E4.md
+cbcda6911388d6012bc42ee428f6731e357ca701e37f7a08f0720261b3fdde33  ./e5_audit/PROTOCOL_E5.md
+3c0409f1e385a6957589592ed452ffaba44c0581bd9fc47ca46a315d4e344135  ./statistics/PROTOCOL_statistics.md
+# hashed 2026-12-23T09:14:48Z, before any run of E-1 to E-5
+7874d9778fb07f0adb51a44a72a887d166b8f4a269380b14e663ffdf265b2955  ./e2_wrong_at_width/PROTOCOL_E2b.md
+# E2b hashed 2026-12-23T11:06:16Z, before its run
+0514fd8ece490716a5216bfd80f1797eb6616e26b295577d718b46b2d94a2858  ./e7_inputs_and_check/PROTOCOL_E7.md
+d1258f938ae43318247c40d7ed0b7572bb48da2628eaf81edac966d7887f35ae  ./e7_inputs_and_check/circuits.json
+# hashed 2026-12-23T13:35:39Z, before any run on a source build

@@ -1,0 +1,209 @@
+{"fam": "toffoli", "n": 16, "s": 4, "tag": "one state", "gates": 2166, "A": "no_information", "tA": 20.285, "B": "no_information", "tB": 20.343}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "none", "gates": 84, "A": "accept", "tA": 0.099}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "phase 0.3", "gates": 84, "A": "phase", "tA": 0.104}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "phase 0.001", "gates": 84, "A": "phase", "tA": 0.041}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "rz 0.01", "gates": 85, "A": "semantic_or_layout", "tA": 0.041}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "rz pi", "gates": 85, "A": "semantic_or_layout", "tA": 0.039}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "cx deleted", "gates": 83, "A": "semantic_or_layout", "tA": 0.038}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "swap", "gates": 87, "A": "semantic_or_layout", "tA": 0.04}
+{"fam": "clifft", "n": 16, "s": 4, "tag": "one state", "gates": 1840, "A": "no_information", "tA": 20.296, "B": "no_information", "tB": 20.368}
+{"fam": "ising", "n": 16, "s": 4, "tag": "none", "gates": 198, "A": "accept", "tA": 0.112}
+{"fam": "ising", "n": 16, "s": 4, "tag": "phase 0.3", "gates": 198, "A": "phase", "tA": 0.105}
+{"fam": "ising", "n": 16, "s": 4, "tag": "phase 0.001", "gates": 198, "A": "phase", "tA": 0.104}
+{"fam": "ising", "n": 16, "s": 4, "tag": "rz 0.01", "gates": 199, "A": "semantic_or_layout", "tA": 0.106}
+{"fam": "ising", "n": 16, "s": 4, "tag": "rz pi", "gates": 199, "A": "semantic_or_layout", "tA": 0.101}
+{"fam": "ising", "n": 16, "s": 4, "tag": "cx deleted", "gates": 197, "A": "semantic_or_layout", "tA": 0.097}
+{"fam": "ising", "n": 16, "s": 4, "tag": "swap", "gates": 201, "A": "semantic_or_layout", "tA": 0.105}
+{"fam": "ising", "n": 16, "s": 4, "tag": "one state", "gates": 1958, "A": "no_information", "tA": 21.986, "B": "no_information", "tB": 20.376}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "none", "gates": 22, "A": "accept", "tA": 0.05}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 22, "A": "phase", "tA": 0.038}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 22, "A": "phase", "tA": 0.047}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 23, "A": "semantic_or_layout", "tA": 0.049}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "rz pi", "gates": 23, "A": "semantic_or_layout", "tA": 0.045}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "cx deleted", "gates": 21, "A": "semantic_or_layout", "tA": 0.046}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "swap", "gates": 25, "A": "semantic_or_layout", "tA": 0.056}
+{"fam": "ghz", "n": 20, "s": 4, "tag": "one state", "gates": 2858, "A": "no_information", "tA": 20.943, "B": "no_information", "tB": 20.239}
+{"fam": "qft", "n": 20, "s": 4, "tag": "none", "gates": 1807, "A": "accept", "tA": 1.23}
+{"fam": "qft", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 1807, "A": "phase", "tA": 1.157}
+{"fam": "qft", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 1807, "A": "phase", "tA": 1.203}
+{"fam": "qft", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 1808, "A": "semantic_or_layout", "tA": 0.922}
+{"fam": "qft", "n": 20, "s": 4, "tag": "rz pi", "gates": 1808, "A": "semantic_or_layout", "tA": 0.984}
+{"fam": "qft", "n": 20, "s": 4, "tag": "cx deleted", "gates": 1806, "A": "semantic_or_layout", "tA": 1.207}
+{"fam": "qft", "n": 20, "s": 4, "tag": "swap", "gates": 1810, "A": "semantic_or_layout", "tA": 0.957}
+{"fam": "qft", "n": 20, "s": 4, "tag": "one state", "gates": 4645, "A": "no_information", "tA": 20.998, "B": "no_information", "tB": 20.254}
+{"fam": "layered", "n": 20, "s": 4, "tag": "none", "gates": 300, "A": "accept", "tA": 0.056}
+{"fam": "layered", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 300, "A": "phase", "tA": 0.049}
+{"fam": "layered", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 300, "A": "phase", "tA": 0.071}
+{"fam": "layered", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 301, "A": "semantic_or_layout", "tA": 0.061}
+{"fam": "layered", "n": 20, "s": 4, "tag": "rz pi", "gates": 301, "A": "semantic_or_layout", "tA": 0.066}
+{"fam": "layered", "n": 20, "s": 4, "tag": "cx deleted", "gates": 299, "A": "semantic_or_layout", "tA": 0.064}
+{"fam": "layered", "n": 20, "s": 4, "tag": "swap", "gates": 303, "A": "semantic_or_layout", "tA": 0.064}
+{"fam": "layered", "n": 20, "s": 4, "tag": "one state", "gates": 3126, "A": "no_information", "tA": 20.229, "B": "no_information", "tB": 26.285}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "none", "gates": 537, "A": "accept", "tA": 0.139}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 537, "A": "phase", "tA": 0.08}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 537, "A": "phase", "tA": 0.059}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 538, "A": "semantic_or_layout", "tA": 0.064}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "rz pi", "gates": 538, "A": "semantic_or_layout", "tA": 0.065}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "cx deleted", "gates": 536, "A": "semantic_or_layout", "tA": 0.095}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "swap", "gates": 540, "A": "semantic_or_layout", "tA": 0.062}
+{"fam": "toffoli", "n": 20, "s": 4, "tag": "one state", "gates": 3371, "A": "no_information", "tA": 24.772, "B": "no_information", "tB": 20.385}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "none", "gates": 105, "A": "accept", "tA": 0.043}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 105, "A": "phase", "tA": 0.04}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 105, "A": "phase", "tA": 0.034}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 106, "A": "semantic_or_layout", "tA": 0.038}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "rz pi", "gates": 106, "A": "semantic_or_layout", "tA": 0.042}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "cx deleted", "gates": 104, "A": "semantic_or_layout", "tA": 0.023}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "swap", "gates": 108, "A": "semantic_or_layout", "tA": 0.025}
+{"fam": "clifft", "n": 20, "s": 4, "tag": "one state", "gates": 2933, "A": "no_information", "tA": 21.236, "B": "no_information", "tB": 20.27}
+{"fam": "ising", "n": 20, "s": 4, "tag": "none", "gates": 240, "A": "accept", "tA": 0.06}
+{"fam": "ising", "n": 20, "s": 4, "tag": "phase 0.3", "gates": 240, "A": "phase", "tA": 0.131}
+{"fam": "ising", "n": 20, "s": 4, "tag": "phase 0.001", "gates": 240, "A": "phase", "tA": 0.132}
+{"fam": "ising", "n": 20, "s": 4, "tag": "rz 0.01", "gates": 241, "A": "semantic_or_layout", "tA": 0.157}
+{"fam": "ising", "n": 20, "s": 4, "tag": "rz pi", "gates": 241, "A": "semantic_or_layout", "tA": 0.123}
+{"fam": "ising", "n": 20, "s": 4, "tag": "cx deleted", "gates": 239, "A": "semantic_or_layout", "tA": 0.162}
+{"fam": "ising", "n": 20, "s": 4, "tag": "swap", "gates": 243, "A": "semantic_or_layout", "tA": 0.055}
+{"fam": "ising", "n": 20, "s": 4, "tag": "one state", "gates": 3070, "A": "no_information", "tA": 21.224, "B": "no_information", "tB": 21.663}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "none", "gates": 34, "A": "accept", "tA": 0.055}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 34, "A": "phase", "tA": 0.046}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 34, "A": "phase", "tA": 0.043}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 35, "A": "semantic_or_layout", "tA": 0.049}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "rz pi", "gates": 35, "A": "semantic_or_layout", "tA": 0.046}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "cx deleted", "gates": 33, "A": "semantic_or_layout", "tA": 0.049}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "swap", "gates": 37, "A": "semantic_or_layout", "tA": 0.043}
+{"fam": "ghz", "n": 32, "s": 4, "tag": "one state", "gates": 7622, "A": "no_information", "tA": 21.286, "B": "no_information", "tB": 20.479}
+{"fam": "qft", "n": 32, "s": 4, "tag": "none", "gates": 3361, "A": "accept", "tA": 1.525}
+{"fam": "qft", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 3361, "A": "phase", "tA": 1.749}
+{"fam": "qft", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 3361, "A": "phase", "tA": 1.804}
+{"fam": "qft", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 3362, "A": "no_information", "tA": 21.81, "B": "no_information", "tB": 20.3}
+{"fam": "qft", "n": 32, "s": 4, "tag": "rz pi", "gates": 3362, "A": "no_information", "tA": 20.593, "B": "no_information", "tB": 20.227}
+{"fam": "qft", "n": 32, "s": 4, "tag": "cx deleted", "gates": 3360, "A": "stopped", "tA": 40.058, "B": "no_information", "tB": 20.253}
+{"fam": "qft", "n": 32, "s": 4, "tag": "swap", "gates": 3364, "A": "semantic_or_layout", "tA": 1.459}
+{"fam": "qft", "n": 32, "s": 4, "tag": "one state", "gates": 10961, "A": "no_information", "tA": 22.087, "B": "no_information", "tB": 20.476}
+{"fam": "layered", "n": 32, "s": 4, "tag": "none", "gates": 487, "A": "accept", "tA": 0.05}
+{"fam": "layered", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 487, "A": "phase", "tA": 0.053}
+{"fam": "layered", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 487, "A": "phase", "tA": 0.046}
+{"fam": "layered", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 488, "A": "semantic_or_layout", "tA": 0.045}
+{"fam": "layered", "n": 32, "s": 4, "tag": "rz pi", "gates": 488, "A": "semantic_or_layout", "tA": 0.052}
+{"fam": "layered", "n": 32, "s": 4, "tag": "cx deleted", "gates": 486, "A": "semantic_or_layout", "tA": 0.056}
+{"fam": "layered", "n": 32, "s": 4, "tag": "swap", "gates": 490, "A": "semantic_or_layout", "tA": 0.052}
+{"fam": "layered", "n": 32, "s": 4, "tag": "one state", "gates": 8079, "A": "no_information", "tA": 24.762, "B": "no_information", "tB": 32.521}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "none", "gates": 897, "A": "accept", "tA": 0.126}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 897, "A": "phase", "tA": 0.108}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 897, "A": "phase", "tA": 0.088}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 898, "A": "semantic_or_layout", "tA": 0.142}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "rz pi", "gates": 898, "A": "semantic_or_layout", "tA": 0.245}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "cx deleted", "gates": 896, "A": "semantic_or_layout", "tA": 0.21}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "swap", "gates": 900, "A": "semantic_or_layout", "tA": 0.229}
+{"fam": "toffoli", "n": 32, "s": 4, "tag": "one state", "gates": 8497, "A": "no_information", "tA": 22.615, "B": "no_information", "tB": 21.101}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "none", "gates": 212, "A": "accept", "tA": 0.046}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 212, "A": "phase", "tA": 0.03}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 212, "A": "phase", "tA": 0.029}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 213, "A": "semantic_or_layout", "tA": 0.029}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "rz pi", "gates": 213, "A": "semantic_or_layout", "tA": 0.031}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "cx deleted", "gates": 211, "A": "semantic_or_layout", "tA": 0.032}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "swap", "gates": 215, "A": "semantic_or_layout", "tA": 0.028}
+{"fam": "clifft", "n": 32, "s": 4, "tag": "one state", "gates": 7800, "A": "no_information", "tA": 22.009, "B": "no_information", "tB": 20.822}
+{"fam": "ising", "n": 32, "s": 4, "tag": "none", "gates": 424, "A": "accept", "tA": 0.116}
+{"fam": "ising", "n": 32, "s": 4, "tag": "phase 0.3", "gates": 424, "A": "phase", "tA": 0.146}
+{"fam": "ising", "n": 32, "s": 4, "tag": "phase 0.001", "gates": 424, "A": "phase", "tA": 0.173}
+{"fam": "ising", "n": 32, "s": 4, "tag": "rz 0.01", "gates": 425, "A": "semantic_or_layout", "tA": 0.266}
+{"fam": "ising", "n": 32, "s": 4, "tag": "rz pi", "gates": 425, "A": "semantic_or_layout", "tA": 0.295}
+{"fam": "ising", "n": 32, "s": 4, "tag": "cx deleted", "gates": 423, "A": "semantic_or_layout", "tA": 0.201}
+{"fam": "ising", "n": 32, "s": 4, "tag": "swap", "gates": 427, "A": "semantic_or_layout", "tA": 0.219}
+{"fam": "ising", "n": 32, "s": 4, "tag": "one state", "gates": 8024, "A": "no_information", "tA": 20.981, "B": "no_information", "tB": 21.051}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "none", "gates": 66, "A": "accept", "tA": 0.061}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 66, "A": "phase", "tA": 0.058}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 66, "A": "phase", "tA": 0.054}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 67, "A": "semantic_or_layout", "tA": 0.06}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "rz pi", "gates": 67, "A": "semantic_or_layout", "tA": 0.051}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "cx deleted", "gates": 65, "A": "semantic_or_layout", "tA": 0.049}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "swap", "gates": 69, "A": "semantic_or_layout", "tA": 0.064}
+{"fam": "ghz", "n": 64, "s": 4, "tag": "one state", "gates": 15394, "A": "stopped", "tA": 40.065, "B": "no_information", "tB": 22.76}
+{"fam": "qft", "n": 64, "s": 4, "tag": "none", "gates": 8144, "A": "accept", "tA": 7.233}
+{"fam": "qft", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 8144, "A": "phase", "tA": 7.027}
+{"fam": "qft", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 8144, "A": "phase", "tA": 6.284}
+{"fam": "qft", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 8145, "A": "semantic_or_layout", "tA": 5.399}
+{"fam": "qft", "n": 64, "s": 4, "tag": "rz pi", "gates": 8145, "A": "semantic_or_layout", "tA": 5.254}
+{"fam": "qft", "n": 64, "s": 4, "tag": "cx deleted", "gates": 8143, "A": "no_information", "tA": 24.694, "B": "no_information", "tB": 20.521}
+{"fam": "qft", "n": 64, "s": 4, "tag": "swap", "gates": 8147, "A": "semantic_or_layout", "tA": 8.16}
+{"fam": "qft", "n": 64, "s": 4, "tag": "one state", "gates": 23478, "A": "no_information", "tA": 24.728, "B": "no_information", "tB": 21.438}
+{"fam": "layered", "n": 64, "s": 4, "tag": "none", "gates": 981, "A": "accept", "tA": 0.107}
+{"fam": "layered", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 981, "A": "phase", "tA": 0.109}
+{"fam": "layered", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 981, "A": "phase", "tA": 0.113}
+{"fam": "layered", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 982, "A": "semantic_or_layout", "tA": 0.138}
+{"fam": "layered", "n": 64, "s": 4, "tag": "rz pi", "gates": 982, "A": "semantic_or_layout", "tA": 0.114}
+{"fam": "layered", "n": 64, "s": 4, "tag": "cx deleted", "gates": 980, "A": "semantic_or_layout", "tA": 0.132}
+{"fam": "layered", "n": 64, "s": 4, "tag": "swap", "gates": 984, "A": "semantic_or_layout", "tA": 0.111}
+{"fam": "layered", "n": 64, "s": 4, "tag": "one state", "gates": 16327, "A": "stopped", "tA": 40.051, "B": "no_information", "tB": 27.176}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "none", "gates": 1857, "A": "accept", "tA": 0.451}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 1857, "A": "phase", "tA": 0.314}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 1857, "A": "phase", "tA": 0.228}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 1858, "A": "semantic_or_layout", "tA": 0.3}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "rz pi", "gates": 1858, "A": "semantic_or_layout", "tA": 0.245}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "cx deleted", "gates": 1856, "A": "semantic_or_layout", "tA": 1.846}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "swap", "gates": 1860, "A": "semantic_or_layout", "tA": 0.474}
+{"fam": "toffoli", "n": 64, "s": 4, "tag": "one state", "gates": 17191, "A": "no_information", "tA": 21.031, "B": "no_information", "tB": 21.833}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "none", "gates": 474, "A": "accept", "tA": 0.173}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 474, "A": "phase", "tA": 0.143}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 474, "A": "phase", "tA": 0.091}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 475, "A": "semantic_or_layout", "tA": 0.091}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "rz pi", "gates": 475, "A": "semantic_or_layout", "tA": 0.091}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "cx deleted", "gates": 473, "A": "semantic_or_layout", "tA": 0.086}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "swap", "gates": 477, "A": "semantic_or_layout", "tA": 0.085}
+{"fam": "clifft", "n": 64, "s": 4, "tag": "one state", "gates": 15798, "A": "no_information", "tA": 25.807, "B": "no_information", "tB": 22.878}
+{"fam": "ising", "n": 64, "s": 4, "tag": "none", "gates": 845, "A": "accept", "tA": 0.327}
+{"fam": "ising", "n": 64, "s": 4, "tag": "phase 0.3", "gates": 845, "A": "phase", "tA": 0.418}
+{"fam": "ising", "n": 64, "s": 4, "tag": "phase 0.001", "gates": 845, "A": "phase", "tA": 0.349}
+{"fam": "ising", "n": 64, "s": 4, "tag": "rz 0.01", "gates": 846, "A": "semantic_or_layout", "tA": 0.304}
+{"fam": "ising", "n": 64, "s": 4, "tag": "rz pi", "gates": 846, "A": "semantic_or_layout", "tA": 0.315}
+{"fam": "ising", "n": 64, "s": 4, "tag": "cx deleted", "gates": 844, "A": "semantic_or_layout", "tA": 0.566}
+{"fam": "ising", "n": 64, "s": 4, "tag": "swap", "gates": 848, "A": "semantic_or_layout", "tA": 0.35}
+{"fam": "ising", "n": 64, "s": 4, "tag": "one state", "gates": 16189, "A": "stopped", "tA": 40.058, "B": "stopped", "tB": 40.056}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "none", "gates": 98, "A": "accept", "tA": 0.088}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 98, "A": "phase", "tA": 0.067}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 98, "A": "phase", "tA": 0.067}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 99, "A": "semantic_or_layout", "tA": 0.057}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "rz pi", "gates": 99, "A": "semantic_or_layout", "tA": 0.068}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "cx deleted", "gates": 97, "A": "semantic_or_layout", "tA": 0.07}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "swap", "gates": 101, "A": "semantic_or_layout", "tA": 0.07}
+{"fam": "ghz", "n": 96, "s": 4, "tag": "one state", "gates": 23116, "A": "no_information", "tA": 25.175, "B": "no_information", "tB": 22.542}
+{"fam": "qft", "n": 96, "s": 4, "tag": "none", "gates": 12163, "A": "accept", "tA": 16.02}
+{"fam": "qft", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 12163, "A": "phase", "tA": 18.494}
+{"fam": "qft", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 12163, "A": "phase", "tA": 16.147}
+{"fam": "qft", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 12164, "A": "semantic_or_layout", "tA": 16.175}
+{"fam": "qft", "n": 96, "s": 4, "tag": "rz pi", "gates": 12164, "A": "no_information", "tA": 22.058, "B": "no_information", "tB": 21.712}
+{"fam": "qft", "n": 96, "s": 4, "tag": "cx deleted", "gates": 12162, "A": "no_information", "tA": 20.92, "B": "no_information", "tB": 21.317}
+{"fam": "qft", "n": 96, "s": 4, "tag": "swap", "gates": 12166, "A": "semantic_or_layout", "tA": 14.518}
+{"fam": "qft", "n": 96, "s": 4, "tag": "one state", "gates": 35155, "A": "no_information", "tA": 22.43, "B": "no_information", "tB": 22.228}
+{"fam": "layered", "n": 96, "s": 4, "tag": "none", "gates": 1477, "A": "accept", "tA": 0.181}
+{"fam": "layered", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 1477, "A": "phase", "tA": 0.191}
+{"fam": "layered", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 1477, "A": "phase", "tA": 0.134}
+{"fam": "layered", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 1478, "A": "semantic_or_layout", "tA": 0.162}
+{"fam": "layered", "n": 96, "s": 4, "tag": "rz pi", "gates": 1478, "A": "semantic_or_layout", "tA": 0.145}
+{"fam": "layered", "n": 96, "s": 4, "tag": "cx deleted", "gates": 1476, "A": "semantic_or_layout", "tA": 0.142}
+{"fam": "layered", "n": 96, "s": 4, "tag": "swap", "gates": 1480, "A": "semantic_or_layout", "tA": 0.13}
+{"fam": "layered", "n": 96, "s": 4, "tag": "one state", "gates": 24469, "A": "stopped", "tA": 40.058, "B": "no_information", "tB": 31.33}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "none", "gates": 2817, "A": "accept", "tA": 0.747}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 2817, "A": "phase", "tA": 0.661}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 2817, "A": "phase", "tA": 0.806}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 2818, "A": "semantic_or_layout", "tA": 0.601}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "rz pi", "gates": 2818, "A": "semantic_or_layout", "tA": 0.559}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "cx deleted", "gates": 2816, "A": "semantic_or_layout", "tA": 1.303}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "swap", "gates": 2820, "A": "semantic_or_layout", "tA": 0.76}
+{"fam": "toffoli", "n": 96, "s": 4, "tag": "one state", "gates": 25815, "A": "stopped", "tA": 40.059, "B": "no_information", "tB": 22.576}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "none", "gates": 650, "A": "accept", "tA": 0.094}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 650, "A": "phase", "tA": 0.103}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 650, "A": "phase", "tA": 0.101}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 651, "A": "semantic_or_layout", "tA": 0.107}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "rz pi", "gates": 651, "A": "semantic_or_layout", "tA": 0.104}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "cx deleted", "gates": 649, "A": "semantic_or_layout", "tA": 0.099}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "swap", "gates": 653, "A": "semantic_or_layout", "tA": 0.092}
+{"fam": "clifft", "n": 96, "s": 4, "tag": "one state", "gates": 23656, "A": "stopped", "tA": 40.062, "B": "no_information", "tB": 22.312}
+{"fam": "ising", "n": 96, "s": 4, "tag": "none", "gates": 1209, "A": "accept", "tA": 2.932}
+{"fam": "ising", "n": 96, "s": 4, "tag": "phase 0.3", "gates": 1209, "A": "phase", "tA": 2.704}
+{"fam": "ising", "n": 96, "s": 4, "tag": "phase 0.001", "gates": 1209, "A": "phase", "tA": 2.987}
+{"fam": "ising", "n": 96, "s": 4, "tag": "rz 0.01", "gates": 1210, "A": "semantic_or_layout", "tA": 3.31}
+{"fam": "ising", "n": 96, "s": 4, "tag": "rz pi", "gates": 1210, "A": "semantic_or_layout", "tA": 2.754}
+{"fam": "ising", "n": 96, "s": 4, "tag": "cx deleted", "gates": 1208, "A": "semantic_or_layout", "tA": 3.375}
+{"fam": "ising", "n": 96, "s": 4, "tag": "swap", "gates": 1212, "A": "semantic_or_layout", "tA": 2.528}
+{"fam": "ising", "n": 96, "s": 4, "tag": "one state", "gates": 24221, "A": "stopped", "tA": 40.053, "B": "stopped", "tB": 40.067}

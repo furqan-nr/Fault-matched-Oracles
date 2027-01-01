@@ -1,0 +1,23 @@
+{
+"test_circuit_to_dagdependency.py::TestCircuitToDagCanonical::test_circuit_and_dag_canonical": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_circuit_to_dagdependency.py::TestCircuitToDagCanonical::test_circuit_and_dag_canonical2": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_circuit_to_dagdependency.py::TestCircuitToDagCanonical::test_metadata": [
+"passed",
+0,
+0,
+[],
+""
+]
+}

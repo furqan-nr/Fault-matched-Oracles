@@ -1,0 +1,345 @@
+{
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_3q_blocks": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_approximation_degree": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_block_spanning_two_regs": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_block_spanning_two_regs_different_index": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_collect_and_synthesize_rzz_1___rzz____rx____rz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_collect_and_synthesize_rzz_2___rzz____rx____rz____cz__": [
+"passed",
+2,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_collection_inside_control_flow": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_consolidate_blocks_big": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_consolidate_small_block": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_custom_no_target": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_descent_into_control_flow": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_determinism_with_multiple_two_qubits_gates_in_basis": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_force_consolidate_incomplete_basis": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_1q_unitary_is_removed": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_1q_unitary_is_removed_up_to_phase": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_identity_unitary_is_removed_up_to_phase": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_invalid_python_data_does_not_panic": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_inverted_order": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_no_kak_gates_in_preset_pm_1_2": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_no_kak_gates_in_preset_pm_2_3": [
+"passed",
+3,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_no_kak_in_basis": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_node_added_after_block": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_node_added_before_block": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_node_middle_of_blocks": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_non_cx_basis_gate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_non_cx_target": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_not_crossing_between_control_flow_block_and_parent": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_not_crossing_between_control_flow_ops": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_overlapping_block_and_run": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_pass_reuse": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_rzz_collection_1_CXGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_rzz_collection_2_CZGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_rzz_collection_3_ECRGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_basis": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_basis_with_target_1_CXGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_basis_with_target_2_CZGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_basis_with_target_3_ECRGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_local_basis_with_target_1_CXGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_local_basis_with_target_2_CZGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_local_basis_with_target_3_ECRGate": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_target_with_matching_basis_gates_1_cx": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_target_with_matching_basis_gates_2_ecr": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_single_gate_block_outside_target_with_matching_basis_gates_3_cz": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_toffoli_is_not_removed": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_topological_order_preserved": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestConsolidateBlocks::test_wire_order": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestCollect1qRuns::test_filter": [
+"passed",
+0,
+0,
+[],
+""
+],
+"test_consolidate_blocks.py::TestCollect2qBlocks::test_filter": [
+"passed",
+0,
+0,
+[],
+""
+]
+}

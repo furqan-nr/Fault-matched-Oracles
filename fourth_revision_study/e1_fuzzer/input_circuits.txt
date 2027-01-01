@@ -1,0 +1,8 @@
+2.0.0 585 blocks/31900 overlap of Qiskit's matrix with the independent one: 0.382683
+2.0.0 675 blocks/36400 overlap of Qiskit's matrix with the independent one: 0.92388
+2.0.0 777 annot/41700 overlap of Qiskit's matrix with the independent one: 1.0
+2.0.0 1203 blocks/61600 overlap of Qiskit's matrix with the independent one: 0.92388
+2.6.3 585 blocks/31900 overlap of Qiskit's matrix with the independent one: 1.0
+2.6.3 675 blocks/36400 overlap of Qiskit's matrix with the independent one: 1.0
+2.6.3 777 annot/41700 overlap of Qiskit's matrix with the independent one: 1.0
+2.6.3 1203 blocks/61600 overlap of Qiskit's matrix with the independent one: 1.0

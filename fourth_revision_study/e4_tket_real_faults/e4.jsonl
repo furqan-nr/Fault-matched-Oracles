@@ -1,0 +1,14 @@
+{"fault": "2072", "pytket": "2.10.3", "output": "reject", "strict": "reject", "probe": "reject", "overlap": 0.25, "permutation": ["{q[0]: q[2], q[1]: q[0], q[2]: q[1]}", "{q[0]: q[0], q[1]: q[1], q[2]: q[2]}"]}
+{"fault": "2072", "pytket": "2.11.0", "output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0, "permutation": ["{q[0]: q[2], q[1]: q[0], q[2]: q[1]}", "{q[0]: q[2], q[1]: q[0], q[2]: q[1]}"]}
+{"fault": "1632", "pytket": "1.34.0", "output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0, "groups": [["g", "h"], []]}
+{"fault": "1632", "pytket": "1.35.0", "output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0, "groups": [["g", "h"], ["g", "h"]]}
+{"fault": "1441", "pytket": "1.28.0", "output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0, "classical_bits": [10, 0]}
+{"fault": "1441", "pytket": "1.29.0", "output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0, "classical_bits": [10, 10]}
+{"fault": "945", "pytket": "1.20.1", "compose": "error: RuntimeError: Circuit does not contain unit with id: q[0]", "add_and_decompose": "error: RuntimeError: Function only allowed for simple circuits (single register)"}
+{"fault": "945", "pytket": "1.21.0", "compose": {"output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0}, "add_and_decompose": {"output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0}}
+{"fault": "861", "pytket": "1.15.0", "expression_after_flattening": "(a[2] & b[3])", "expected": "(c[2] & c[8])", "output": "not applicable: no quantum gate", "strict": "not applicable", "probe": "not applicable"}
+{"fault": "861", "pytket": "1.16.0", "expression_after_flattening": "(c[2] & c[8])", "expected": "(c[2] & c[8])", "output": "not applicable: no quantum gate", "strict": "not applicable", "probe": "not applicable"}
+{"fault": "285", "pytket": "0.19.2", "mapping_manager_in_wheel": "error: ModuleNotFoundError: No module named 'pytket.mapping'"}
+{"fault": "285", "pytket": "1.0.0", "mapping_manager_in_wheel": true}
+{"fault": "146", "pytket": "0.17.0", "box_from_circuit_in_python": "error: TypeError: __init__(): incompatible constructor argum", "aas_routing": {"output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0}}
+{"fault": "146", "pytket": "0.18.0", "box_from_circuit_in_python": "error: TypeError: __init__(): incompatible constructor argum", "aas_routing": {"output": "accept", "strict": "accept", "probe": "accept", "overlap": 1.0}}

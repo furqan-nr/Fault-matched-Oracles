@@ -1,0 +1,142 @@
+{
+ "17163": {
+  "old_tests": 3630,
+  "call_component": 1501,
+  "reach": 0,
+  "phase_deviation_also_after_fix": [],
+  "reach_passed_orig": 0,
+  "old_failing_orig": [],
+  "strict_exposes": 0,
+  "strict_exposes_tests": [],
+  "strict_exposes_reached": 0,
+  "clean_failures": 0,
+  "clean_tests": [],
+  "new_tests": 34,
+  "new_fail_orig": [
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_10",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_11",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_12",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_13",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_14",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_15",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_16",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_17",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_near_2_3_cx_boundary_18",
+   "test_synthesis.py::TestPulseOptimalDecompose::test_zsx_with_sign_problem"
+  ],
+  "changed_fail_orig": [],
+  "new_fail_strict": 10,
+  "fix_old_fail_orig": [],
+  "reached_tests": [],
+  "phases": []
+ },
+ "14956": {
+  "old_tests": 401,
+  "call_component": 244,
+  "reach": 1,
+  "phase_deviation_also_after_fix": [],
+  "reach_passed_orig": 1,
+  "old_failing_orig": [],
+  "strict_exposes": 0,
+  "strict_exposes_tests": [],
+  "strict_exposes_reached": 0,
+  "clean_failures": 0,
+  "clean_tests": [],
+  "new_tests": 3,
+  "new_fail_orig": [
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_2pi_multiples",
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_4pi_multiples"
+  ],
+  "changed_fail_orig": [
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_consecutive_cnots2",
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_simple_if_else"
+  ],
+  "new_fail_strict": 2,
+  "fix_old_fail_orig": [
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_consecutive_cnots2",
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_simple_if_else"
+  ],
+  "reached_tests": [
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_consecutive_cnots2"
+  ],
+  "phases": [
+   3.1416
+  ]
+ },
+ "16402": {
+  "old_tests": 445,
+  "call_component": 280,
+  "reach": 0,
+  "phase_deviation_also_after_fix": [],
+  "reach_passed_orig": 0,
+  "old_failing_orig": [],
+  "strict_exposes": 0,
+  "strict_exposes_tests": [],
+  "strict_exposes_reached": 0,
+  "clean_failures": 0,
+  "clean_tests": [],
+  "new_tests": 3,
+  "new_fail_orig": [
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_p_u1_2pi_accumulation_2",
+   "test_commutative_cancellation.py::TestCommutativeCancellation::test_p_u1_2pi_accumulation_3"
+  ],
+  "changed_fail_orig": [],
+  "new_fail_strict": 2,
+  "fix_old_fail_orig": [],
+  "reached_tests": [],
+  "phases": []
+ },
+ "16362": {
+  "old_tests": 195,
+  "call_component": 11,
+  "reach": 0,
+  "phase_deviation_also_after_fix": [],
+  "reach_passed_orig": 0,
+  "old_failing_orig": [],
+  "strict_exposes": 0,
+  "strict_exposes_tests": [],
+  "strict_exposes_reached": 0,
+  "clean_failures": 0,
+  "clean_tests": [],
+  "new_tests": 4,
+  "new_fail_orig": [
+   "test_basic_swap.py::TestBasicSwap::test_preserves_global_phase",
+   "test_basic_swap.py::TestBasicSwap::test_preserves_global_phase_when_swaps_inserted",
+   "test_dagcircuit.py::TestDagLayers::test_layers_do_not_copy_global_phase",
+   "test_dagcircuit.py::TestDagLayers::test_serial_layers_do_not_copy_global_phase"
+  ],
+  "changed_fail_orig": [],
+  "new_fail_strict": 4,
+  "fix_old_fail_orig": [],
+  "reached_tests": [],
+  "phases": []
+ },
+ "15943": {
+  "old_tests": 25,
+  "call_component": 21,
+  "reach": 0,
+  "phase_deviation_also_after_fix": [
+   "test_template_matching.py::TestTemplateMatching::test_template_match_multiparameter"
+  ],
+  "reach_passed_orig": 0,
+  "old_failing_orig": [],
+  "strict_exposes": 0,
+  "strict_exposes_tests": [],
+  "strict_exposes_reached": 0,
+  "clean_failures": 1,
+  "clean_tests": [
+   "test_template_matching.py::TestTemplateMatching::test_unbound_parameters_in_rzx_template"
+  ],
+  "new_tests": 3,
+  "new_fail_orig": [
+   "test_template_matching.py::TestTemplateMatching::test_circuit_and_template_both_have_nonzero_global_phase",
+   "test_template_matching.py::TestTemplateMatching::test_circuit_global_phase_preserved_after_single_and_multiple_template_match",
+   "test_template_matching.py::TestTemplateMatching::test_template_nonzero_global_phase_applied_to_circuit"
+  ],
+  "changed_fail_orig": [],
+  "new_fail_strict": 3,
+  "fix_old_fail_orig": [],
+  "reached_tests": [],
+  "phases": []
+ }
+}

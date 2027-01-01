@@ -1,0 +1,28 @@
+2.5.2 1203 blocks/61600 8 qubits route None
+ref compile 0.0 gates 1100 tool's own run 0.1 strict accept 0.1 probe accept 0.2 qcec accept 0.2 
+r0 compile 0.0 gates 6437 tool's own run 0.1 strict accept 0.2 probe accept 0.5 qcec accept 4.0 
+r1 compile 0.0 gates 3594 tool's own run 0.1 strict accept 0.1 probe accept 0.3 qcec no_information 20.1 
+r2 compile 0.1 gates 2397 tool's own run 0.1 strict phase 0.1 probe phase 0.2 qcec no_information 20.1 
+r3 compile 0.1 gates 2272 tool's own run 0.1 strict phase 0.1 probe phase 0.2 qcec phase 10.3 
+all steps 57.2 s
+2.0.0 1203 blocks/61600 8 qubits route None
+ref compile 0.0 gates 1100 tool's own run 0.1 strict semantic 0.1 probe accept 0.1 qcec accept 0.2 
+r0 compile 0.0 gates 6074 tool's own run 0.2 strict semantic 0.2 probe accept 0.4 qcec accept 0.9 
+r1 compile 0.1 gates 4137 tool's own run 0.2 strict semantic 0.1 probe accept 0.3 qcec accept 0.4 
+r2 compile 0.3 gates 2916 tool's own run 0.3 strict semantic 0.1 probe accept 0.2 qcec no_information 20.1 
+r3 compile 0.4 gates 2847 tool's own run 0.4 strict semantic 0.1 probe accept 0.2 qcec no_information 20.1 
+all steps 45.4 s
+2.0.0 1700 annot/84000 5 qubits route None
+ref compile 0.2 gates 11580 tool's own run 0.4 strict accept 0.3 probe accept 0.6 qcec unsupported: no definition: an 0.0 
+r0 compile 0.4 gates 52671 tool's own run 1.3 strict accept 1.8 probe accept 2.8 qcec unsupported: no definition: an 0.0 
+r1 compile 0.7 gates 37501 tool's own run 1.2 strict accept 0.9 probe accept 1.9 qcec unsupported: no definition: an 0.0 
+r2 compile 2.1 gates 24391 tool's own run 2.3 strict accept 0.5 probe accept 1.1 qcec unsupported: no definition: an 0.0 
+r3 compile 2.7 gates 24391 tool's own run 3.0 strict accept 0.5 probe accept 1.1 qcec unsupported: no definition: an 0.0 
+all steps 25.9 s
+2.6.3 1203 blocks/61600 8 qubits route None
+ref compile 0.0 gates 1332 tool's own run 0.0 strict accept 0.0 probe accept 0.1 qcec accept 0.2 
+r0 compile 0.0 gates 7032 tool's own run 0.1 strict accept 0.2 probe accept 0.4 qcec no_information 20.2 
+r1 compile 0.0 gates 3642 tool's own run 0.1 strict accept 0.1 probe accept 0.2 qcec no_information 20.2 
+r2 compile 0.0 gates 2281 tool's own run 0.1 strict accept 0.1 probe accept 0.1 qcec no_information 20.1 
+r3 compile 0.1 gates 2266 tool's own run 0.1 strict accept 0.1 probe accept 0.1 qcec no_information 20.1 
+all steps 82.8 s

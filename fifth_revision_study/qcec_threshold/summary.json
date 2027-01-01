@@ -1,0 +1,44 @@
+{
+ "boundary": {
+  "pi|1e-8": {
+   "frobenius": 56,
+   "trace": 28,
+   "bound": 55.15
+  },
+  "pi|1e-12": {
+   "frobenius": 82,
+   "trace": 41,
+   "bound": 81.73
+  },
+  "0.01|1e-8": {
+   "frobenius": 40,
+   "trace": 20,
+   "bound": 39.86
+  },
+  "0.01|1e-12": {
+   "frobenius": 67,
+   "trace": 34,
+   "bound": 66.44
+  }
+ },
+ "ghz": {
+  "rows": 42,
+  "frobenius_agrees": 42,
+  "trace_agrees": 20,
+  "first_accept": {
+   "pi": 56,
+   "0.01": 40
+  },
+  "last_reject": {
+   "pi": 54,
+   "0.01": 38
+  }
+ },
+ "six_types": {
+  "rows": 840,
+  "decided": 828,
+  "frobenius_agrees": 828,
+  "trace_agrees": 680
+ },
+ "approximation": 0.0019549875409924367
+}
